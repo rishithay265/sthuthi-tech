@@ -218,7 +218,11 @@ export function ClaudeCodeTeamsPage() {
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
               Judgment calls, not a quiz about the tool. Each engineer works in a real repository while an assessor
-              watches how they scope, review and control the agent.
+              watches how they scope, review and control the agent. Want to practise first? Use our{" "}
+              <Link to="/blog/claude-code-review-checklist" className="text-brand-orange underline underline-offset-4">
+                Claude Code review checklist
+              </Link>
+              .
             </p>
 
             <p className="mt-8 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">

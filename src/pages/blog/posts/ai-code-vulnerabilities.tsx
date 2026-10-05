@@ -282,6 +282,10 @@ export function AiCodeVulnerabilitiesPost() {
         <Link to="/certifications/claude-code" className="text-brand-orange underline underline-offset-4">Claude Code certification track</Link>{" "}
         assesses diff review and permissions on a live repository task.
       </p>
+      <p>
+        For a practical review routine, see our{" "}
+        <Link to="/blog/claude-code-review-checklist" className="text-brand-orange underline underline-offset-4">Claude Code review checklist</Link>.
+      </p>
     </>
   )
 }

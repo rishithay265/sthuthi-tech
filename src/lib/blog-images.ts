@@ -3,6 +3,13 @@ import { OCTOBER_BLOG_IMAGES } from "./blog-images-october"
 
 export const BLOG_IMAGES: Record<string, { src: string; alt: string; width: number; height: number }> = {
   ...FOLLOWUP_BLOG_IMAGES,
+  // Placeholder: reuses the vibe coding tax hero until a dedicated image is made.
+  "claude-code-review-checklist/featured": {
+    "src": "/blog/vibe-coding-tax/featured.png",
+    "alt": "A review checkpoint interrupts rapid AI code generation before changes ship.",
+    "width": 1200,
+    "height": 630
+  },
   // Placeholder: reuses the Claude Code certification hero until a dedicated image is made.
   "claude-certified-developer-foundations/featured": {
     "src": "/blog/claude-code-certification/featured.png",

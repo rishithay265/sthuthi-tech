@@ -15,6 +15,37 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "claude-code-review-checklist",
+    title: "Claude Code review checklist: how to review an agent-written diff before you merge",
+    description:
+      "A 10-point Claude Code review checklist for scope, evidence, tests, dependencies, permissions, security and the real git diff, based on Anthropic's own guidance. Copy it into your PR template.",
+    pillar: "The Vibe Coding Tax",
+    publishedAt: "2026-10-06",
+    readingMinutes: 8,
+    faq: [
+      {
+        question: "What should I check first when reviewing a Claude Code diff?",
+        answer:
+          "The file list. Confirm every changed file belongs to the task you asked for before reading any code. Unrelated refactors, renames and formatting changes are the most common way an agent-written diff grows beyond its task.",
+      },
+      {
+        question: "Is it enough that Claude says the tests pass?",
+        answer:
+          "No. Anthropic's best practices recommend having Claude show evidence, such as the command it ran and its output, rather than asserting success. Also check that no tests were deleted, skipped or loosened to get a pass.",
+      },
+      {
+        question: "Which files need extra scrutiny in an AI-written change?",
+        answer:
+          "Anything that changes what the agent or your pipeline can do next time: .claude/settings.json (permissions and hooks), CLAUDE.md, .mcp.json, CI workflows, deployment config and anything handling secrets.",
+      },
+      {
+        question: "Does Claude Code have a built-in review command?",
+        answer:
+          "Yes. The bundled /code-review skill reviews the current diff for bugs in a fresh subagent, and /security-review runs an on-demand security pass over your branch's changes. Use them as a second check, not a replacement for your own review.",
+      },
+    ],
+  },
+  {
     slug: "claude-certified-developer-foundations",
     title: "Claude Certified Developer (CCDV-F): format, domains, cost and what it doesn't test",
     description:

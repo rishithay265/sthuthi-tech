@@ -101,6 +101,11 @@ export function VibeCodingTaxPost() {
         <Link to="/blog/should-companies-certify-claude-code-teams" className="text-brand-orange underline underline-offset-4">whether companies should certify their Claude Code teams</Link>{" "}
         before you fund a pilot.
       </p>
+      <p>
+        Want a concrete starting point? Use our{" "}
+        <Link to="/blog/claude-code-review-checklist" className="text-brand-orange underline underline-offset-4">Claude Code review checklist</Link>{" "}
+        in your pull request template.
+      </p>
     </>
   )
 }
