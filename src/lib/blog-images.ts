@@ -1,7 +1,21 @@
 import { FOLLOWUP_BLOG_IMAGES } from "./blog-images-followup"
+import { OCTOBER_BLOG_IMAGES } from "./blog-images-october"
 
 export const BLOG_IMAGES: Record<string, { src: string; alt: string; width: number; height: number }> = {
   ...FOLLOWUP_BLOG_IMAGES,
+  ...OCTOBER_BLOG_IMAGES,
+  "should-companies-certify-claude-code-teams/featured": {
+    "src": "/blog/business-case-for-certification/featured-teams-2027.png",
+    "alt": "The Sthuthi guide moves a reviewed Claude Code change toward release while assessing team judgment.",
+    "width": 1200,
+    "height": 630
+  },
+  "claude-code-certification-class-of-2027/featured": {
+    "src": "/blog/claude-code-certification/featured-2027.png",
+    "alt": "The Sthuthi guide assembles reviewed code, tests and explanations for a Class of 2027 Claude Code portfolio.",
+    "width": 1200,
+    "height": 630
+  },
   "vibe-coding-tax/featured": {
     "src": "/blog/vibe-coding-tax/featured.png",
     "alt": "The Sthuthi guide interrupts rapid AI code generation to review a growing backlog of duplicated code.",

@@ -17,6 +17,8 @@ import { CustomCertificationCostPost } from "@/pages/blog/posts/custom-certifica
 import { CodexCertificationPost } from "@/pages/blog/posts/codex-certification"
 import { CursorCertificationPost } from "@/pages/blog/posts/cursor-certification"
 import { GeminiCertificationPost } from "@/pages/blog/posts/gemini-certification"
+import { ShouldCompaniesCertifyClaudeCodeTeamsPost } from "@/pages/blog/posts/should-companies-certify-claude-code-teams"
+import { ClaudeCodeCertificationClassOf2027Post } from "@/pages/blog/posts/claude-code-certification-class-of-2027"
 
 const POST_COMPONENTS: Record<string, ComponentType> = {
   "vibe-coding-tax": VibeCodingTaxPost,
@@ -30,6 +32,8 @@ const POST_COMPONENTS: Record<string, ComponentType> = {
   "gemini-certification": GeminiCertificationPost,
   "self-assessment-accuracy": SelfAssessmentAccuracyPost,
   "custom-certification-cost": CustomCertificationCostPost,
+  "should-companies-certify-claude-code-teams": ShouldCompaniesCertifyClaudeCodeTeamsPost,
+  "claude-code-certification-class-of-2027": ClaudeCodeCertificationClassOf2027Post,
 }
 
 export function BlogPostPage() {

@@ -15,6 +15,68 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "should-companies-certify-claude-code-teams",
+    title: "Should companies certify their Claude Code teams in 2026-27?",
+    description:
+      "Yes, as a measured pilot, not a promise of faster releases or protected jobs. What an independent Claude Code assessment checks, what the productivity and layoff evidence really says, and how to budget it.",
+    pillar: "Building the Business Case",
+    publishedAt: "2026-10-05",
+    readingMinutes: 19,
+    faq: [
+      {
+        question: "Is Sthuthi's certificate an official Anthropic certification?",
+        answer:
+          "No. Sthuthi calls it an independent assessment. Anthropic's own program has separate exams and partner-access rules.",
+      },
+      {
+        question: "Will it get an engineer hired or promoted?",
+        answer:
+          "A practical, reviewable task gives a manager more evidence than an unsupported skills claim, but no study establishes a hiring or promotion lift caused by this credential. Assess the engineer's work as well as the certificate.",
+      },
+      {
+        question: "Will clients pay a higher rate or accept it in an RFP?",
+        answer:
+          "That has not been established. Anthropic's partner program and other vendor programs have their own recognized credentials and requirements, so ask each buyer which issuer and evidence it accepts.",
+      },
+      {
+        question: "Does AI proficiency prevent layoffs?",
+        answer:
+          "No such claim is supported. Gallup reports an association between more frequent AI use and lower observed layoff incidence among tech workers, but that is neither a certification trial nor proof of causation, and employer-reported AI-related cut totals cannot separate proficient workers from others.",
+      },
+      {
+        question: "How should we budget it?",
+        answer:
+          "Request Sthuthi's cohort fee and assessment terms, add paid staff time, then price the actual Claude plan and expected usage. Do not substitute Anthropic's exam price or a Claude seat price for assessment tuition.",
+      },
+    ],
+  },
+  {
+    slug: "claude-code-certification-class-of-2027",
+    title: "Will Claude Code certification help the Class of 2027 get hired?",
+    description:
+      "It can help a graduate get noticed, but mainly as evidence of work they can explain and defend. What the hiring and layoff data supports, what it doesn't, and how to use a credential well.",
+    pillar: "Tool-Specific Playbooks",
+    publishedAt: "2026-10-05",
+    readingMinutes: 15,
+    faq: [
+      {
+        question: "Is a Sthuthi Claude Code certification the same as an Anthropic certification?",
+        answer:
+          "No. Sthuthi's credential is independent and Anthropic does not issue it. Don't label it \"Anthropic certified\" on a resume.",
+      },
+      {
+        question: "Does a Claude Code certification guarantee a job or protect against layoffs?",
+        answer:
+          "No. No published placement data shows how much any Claude Code credential improves hiring outcomes, and no dataset follows certificate holders through layoffs. Treat it as one piece of evidence next to projects and fundamentals.",
+      },
+      {
+        question: "What should a graduate do before paying for an assessment?",
+        answer:
+          "Start with Anthropic's free Claude Code courses, build a contained project with tests and a reviewed diff, and ask the provider who can register, what it costs and what graduate-outcome evidence exists.",
+      },
+    ],
+  },
+  {
     slug: "vibe-coding-tax",
     title: "The vibe coding tax: what unmeasured AI usage is actually costing engineering teams",
     description:

@@ -656,6 +656,208 @@
         "/Users/vikky/Desktop/skill-dev/public/blog/custom-certification-cost/featured.png",
         "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
       ]
+    },
+    {
+      "slug": "claude-code-certification-class-of-2027",
+      "name": "featured",
+      "tool": "claude-code",
+      "mascot": "sthuthi-guide-teaching.png",
+      "scene": "Wide editorial cover. Guide in three-quarter profile standing behind an open portfolio case, carefully laying a reviewed code-diff sheet next to tests and an explanation card; encouraging focused smile, hands active arranging evidence, no clipboard. A discreet blank credential peeks out behind the work, not dominant. Headline exactly \"CLASS OF 2027\" and \"SHOW THE WORK.\" Small supplied Claude Code wordmark on the portfolio case. No hiring guarantees or job-offer imagery.",
+      "alt": "The Sthuthi guide assembles reviewed code, tests and explanations for a Class of 2027 Claude Code portfolio.",
+      "prompt": "Use case: illustration-story. Final Sthuthi Technologies professional blog PNG, 1200x630 wide 1.905:1 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; mascot identity sheet; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. Preserve exact guide face, warm brown skin, shoulder-length dark wavy hair, orange blazer with small dark S pin, bluegrey blouse, charcoal trousers, dark heels. Change expression and action as brief specifies. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Wide editorial cover. Guide in three-quarter profile standing behind an open portfolio case, carefully laying a reviewed code-diff sheet next to tests and an explanation card; encouraging focused smile, hands active arranging evidence, no clipboard. A discreet blank credential peeks out behind the work, not dominant. Headline exactly \"CLASS OF 2027\" and \"SHOW THE WORK.\" Small supplied Claude Code wordmark on the portfolio case. No hiring guarantees or job-offer imagery.",
+      "path": "public/blog/claude-code-certification/featured-2027.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-b2a41753-3eaa-40b2-9721-101149a10f1d.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-31aeb890-ab4c-4232-8425-c5dfccb674f9.png",
+      "editPrompt": "Change ONLY the green and salmon colored diff rows/glyphs in the Code Diff sheet to Sthuthi brand colors: additions orange #E6501F, deletions grey-blue #5B6570. Keep plus/minus symbols. Preserve every other element exactly: all text \"CLASS OF 2027\", \"SHOW THE WORK.\", logo lockups, guide face/pose/clothes, tests/explanation papers, portfolio case, layout, shading, and solid paper background. No green/yellow UI. No new objects or text.",
+      "references": [
+        "/private/tmp/sthuthi-claude-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "Featured cover"
+    },
+    {
+      "slug": "claude-code-certification-class-of-2027",
+      "name": "04-portfolio-evidence",
+      "tool": "claude-code",
+      "mascot": null,
+      "scene": "Top-down opened repository evidence dossier, five connected labeled documents. Heading \"A PORTFOLIO YOU CAN DEFEND\". Documents \"SCOPE\", \"PERMISSIONS\", \"DIFF\", \"TESTS\", \"MISTAKE + FIX\". A small Claude Code wordmark on central repository tab. Bottom caption \"Keep the decisions behind the demo.\" Show clean conceptual code lines, no invented numbers, no person.",
+      "alt": "A Claude Code portfolio records scope, permissions, reviewed changes, tests, and a mistake the student fixed.",
+      "prompt": "Use case: infographic-diagram. Final Sthuthi Technologies professional blog PNG, 1000x750 4:3 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. No mascot/person in this diagram. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Top-down opened repository evidence dossier, five connected labeled documents. Heading \"A PORTFOLIO YOU CAN DEFEND\". Documents \"SCOPE\", \"PERMISSIONS\", \"DIFF\", \"TESTS\", \"MISTAKE + FIX\". A small Claude Code wordmark on central repository tab. Bottom caption \"Keep the decisions behind the demo.\" Show clean conceptual code lines, no invented numbers, no person.",
+      "path": "public/blog/claude-code-certification/04-portfolio-evidence.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-370904aa-44db-48ae-822d-0e5c199c0575.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-0fca7cb1-d105-4cae-ad88-72c1e3dd078e.png",
+      "editPrompt": "Correct only two details in this existing illustration. 1. Recolor ALL green diff additions and green fix rows to brand orange #E6501F; recolor salmon deletion rows to muted grey-blue #5B6570. No green/yellow/red UI; keep plus/minus meaning with glyphs. 2. In the PERMISSIONS paper, replace the admin-allow example with legible simple lines exactly \"Read: scoped\", \"Write: approved\", \"Admin: blocked\". This illustrates bounded permissions. Preserve all other text verbatim, Sthuthi logo, Claude Code wordmark, dossier composition, document positions, colors/background, layout and drawing style. Do not add any person or other elements.",
+      "references": [
+        "/private/tmp/sthuthi-claude-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "What Sthuthi's Claude Code track offers a 2027 graduate"
+    },
+    {
+      "slug": "claude-code-certification-class-of-2027",
+      "name": "05-credential-routes",
+      "tool": "claude-code",
+      "mascot": null,
+      "scene": "Three parallel equal pathways arranged horizontally, no mascot. Heading \"CHOOSE WHAT YOU NEED TO SHOW\". Three sharp boxes labeled \"LEARN\", \"DEMONSTRATE\", \"CERTIFY\". Inside: open course book; human-reviewed repository with Sthuthi mark; supervised exam document. Under each exactly \"Free training\", \"Independent Sthuthi assessment\", \"Anthropic partner exam\". Footer \"Different scope. Different access.\" Small Claude Code logo in upper corner. Do not imply equivalence or accessible student signup; no badges pretending official exam seal.",
+      "alt": "Free training, Sthuthi repository assessment and the Anthropic partner exam have different scopes and access.",
+      "prompt": "Use case: infographic-diagram. Final Sthuthi Technologies professional blog PNG, 1000x750 4:3 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. No mascot/person in this diagram. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Three parallel equal pathways arranged horizontally, no mascot. Heading \"CHOOSE WHAT YOU NEED TO SHOW\". Three sharp boxes labeled \"LEARN\", \"DEMONSTRATE\", \"CERTIFY\". Inside: open course book; human-reviewed repository with Sthuthi mark; supervised exam document. Under each exactly \"Free training\", \"Independent Sthuthi assessment\", \"Anthropic partner exam\". Footer \"Different scope. Different access.\" Small Claude Code logo in upper corner. Do not imply equivalence or accessible student signup; no badges pretending official exam seal.",
+      "path": "public/blog/claude-code-certification/05-credential-routes.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-2ddacaa4-eb5b-4351-91ef-7d9b2e0ca4b9.png",
+      "references": [
+        "/private/tmp/sthuthi-claude-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "Anthropic's official exam and Sthuthi's assessment test different things"
+    },
+    {
+      "slug": "claude-code-certification-class-of-2027",
+      "name": "06-interview-defense",
+      "tool": "claude-code",
+      "mascot": "sthuthi-guide-teaching.png",
+      "scene": "Guide at standing interview review board, side view with one palm open toward three oversized repository artifacts, other holding a slim orange pen low at her side; calm engaged expression. No other detailed person needed. Header \"EXPLAIN YOUR DECISIONS\". Artifacts \"ALLOWED SCOPE\", \"CHECKED DIFF\", \"FAILURE + FIX\". Small Claude Code wordmark on diff artifact. Footer \"What did you decide when the tool was wrong?\" Do not depict job offer, guaranteed pass, graduationcap, or clipboard.",
+      "alt": "The Sthuthi guide reviews the scope, diff and failure handling a graduate should explain in an interview.",
+      "prompt": "Use case: illustration-story. Final Sthuthi Technologies professional blog PNG, 1000x750 4:3 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; mascot identity sheet; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. Preserve exact guide face, warm brown skin, shoulder-length dark wavy hair, orange blazer with small dark S pin, bluegrey blouse, charcoal trousers, dark heels. Change expression and action as brief specifies. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Guide at standing interview review board, side view with one palm open toward three oversized repository artifacts, other holding a slim orange pen low at her side; calm engaged expression. No other detailed person needed. Header \"EXPLAIN YOUR DECISIONS\". Artifacts \"ALLOWED SCOPE\", \"CHECKED DIFF\", \"FAILURE + FIX\". Small Claude Code wordmark on diff artifact. Footer \"What did you decide when the tool was wrong?\" Do not depict job offer, guaranteed pass, graduationcap, or clipboard.",
+      "path": "public/blog/claude-code-certification/06-interview-defense.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-94705a1c-86bb-4b38-8268-1c671a96c871.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-b628fbb7-accf-4df9-a33b-e491f8d8f988.png",
+      "editPrompt": "Edit this illustration only to correct its off-palette green and salmon status/diff colors. Change ALL green diff rows, green check circle, green code accent to Sthuthi orange #E6501F or muted grey-blue #5B6570; replace salmon deletion backgrounds with pale brand paper/greyblue and orange minus marks. Keep EVERY text string verbatim, logos, guide identity, pose, layout, background and all other pixels/design exactly unchanged. This is one palette correction, not a new scene. No green/yellow/red status UI anywhere. Retain shaded orange/charcoal/navy/paper palette.",
+      "references": [
+        "/private/tmp/sthuthi-claude-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "What a student should be ready to defend in an interview"
+    },
+    {
+      "slug": "claude-code-certification-class-of-2027",
+      "name": "07-graduate-preparation-plan",
+      "tool": "claude-code",
+      "mascot": "sthuthi-guide-teaching.png",
+      "scene": "Guide crouching beside a low horizontal path of four large sharp stepping panels, setting the final portfolio evidence folder onto last panel, looking across path with quietly confident smile. Header \"BUILD EVIDENCE BEFORE GRADUATION\". Panels exactly \"LEARN\", \"BUILD\", \"GET REVIEW\", \"APPLY\". Small Claude Code wordmark on BUILD panel; source Sthuthi logo upper corner. Footer \"Projects and feedback make the credential useful.\" No guaranteed job, upward salary arrow, academic gown, or mascot repeated standingpresentation pose.",
+      "alt": "A graduate preparation plan connects Claude Code learning, a project, human feedback and job applications.",
+      "prompt": "Use case: illustration-story. Final Sthuthi Technologies professional blog PNG, 1000x750 4:3 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; mascot identity sheet; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. Preserve exact guide face, warm brown skin, shoulder-length dark wavy hair, orange blazer with small dark S pin, bluegrey blouse, charcoal trousers, dark heels. Change expression and action as brief specifies. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Guide crouching beside a low horizontal path of four large sharp stepping panels, setting the final portfolio evidence folder onto last panel, looking across path with quietly confident smile. Header \"BUILD EVIDENCE BEFORE GRADUATION\". Panels exactly \"LEARN\", \"BUILD\", \"GET REVIEW\", \"APPLY\". Small Claude Code wordmark on BUILD panel; source Sthuthi logo upper corner. Footer \"Projects and feedback make the credential useful.\" No guaranteed job, upward salary arrow, academic gown, or mascot repeated standingpresentation pose.",
+      "path": "public/blog/claude-code-certification/07-graduate-preparation-plan.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-bc2915c8-bde6-400a-bf9f-6634d3f15c0e.png",
+      "references": [
+        "/private/tmp/sthuthi-claude-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "A 2027 plan that makes the credential useful"
+    },
+    {
+      "slug": "should-companies-certify-claude-code-teams",
+      "name": "featured",
+      "tool": "claude-code",
+      "mascot": "sthuthi-guide-teaching.png",
+      "scene": "Wide cover. Guide full body in side-profile walking beside a large sharp task delivery board, moving one reviewed change card from \"REVIEW\" toward \"RELEASE\"; focused decisive expression, both arms engaged in moving card, no clipboard/no meetingtable. Small Claude Code wordmark on board. Main headline exactly \"CERTIFY THE JUDGMENT.\" smaller line \"Measure the team outcome.\" Show a few scoped taskcards, testcheck and orange permissionlock, no invented stats, no guaranteed growth.",
+      "alt": "The Sthuthi guide moves a reviewed Claude Code change toward release while assessing team judgment.",
+      "prompt": "Use case: illustration-story. Final Sthuthi Technologies professional blog PNG, 1200x630 wide 1.905:1 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; mascot identity sheet; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. Preserve exact guide face, warm brown skin, shoulder-length dark wavy hair, orange blazer with small dark S pin, bluegrey blouse, charcoal trousers, dark heels. Change expression and action as brief specifies. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Wide cover. Guide full body in side-profile walking beside a large sharp task delivery board, moving one reviewed change card from \"REVIEW\" toward \"RELEASE\"; focused decisive expression, both arms engaged in moving card, no clipboard/no meetingtable. Small Claude Code wordmark on board. Main headline exactly \"CERTIFY THE JUDGMENT.\" smaller line \"Measure the team outcome.\" Show a few scoped taskcards, testcheck and orange permissionlock, no invented stats, no guaranteed growth.",
+      "path": "public/blog/business-case-for-certification/featured-teams-2027.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-be084691-ffc6-4232-9692-4e421d47ddf1.png",
+      "references": [
+        "/private/tmp/sthuthi-business-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "Featured cover"
+    },
+    {
+      "slug": "should-companies-certify-claude-code-teams",
+      "name": "04-delivery-bottleneck",
+      "tool": "claude-code",
+      "mascot": null,
+      "scene": "Conceptual delivery pipeline, many paper code strips at left pass toward a visibly narrow reviewer checkpoint and a few release packages at right. Heading \"CODE OUTPUT IS NOT DELIVERY\". Three stages exactly \"DRAFT\", \"REVIEW + TEST\", \"RELEASE\". Small Claude Code wordmark on drafting terminal. Footer \"Measure accepted, deployed changes.\" Make graphic conceptual, no numeric bars/percentages/fabricated data. No mascot. Use orange reviewgate and navy releaseblocks.",
+      "alt": "AI code drafts pass through review and tests before release, showing why code volume differs from delivery.",
+      "prompt": "Use case: infographic-diagram. Final Sthuthi Technologies professional blog PNG, 1000x750 4:3 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. No mascot/person in this diagram. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Conceptual delivery pipeline, many paper code strips at left pass toward a visibly narrow reviewer checkpoint and a few release packages at right. Heading \"CODE OUTPUT IS NOT DELIVERY\". Three stages exactly \"DRAFT\", \"REVIEW + TEST\", \"RELEASE\". Small Claude Code wordmark on drafting terminal. Footer \"Measure accepted, deployed changes.\" Make graphic conceptual, no numeric bars/percentages/fabricated data. No mascot. Use orange reviewgate and navy releaseblocks.",
+      "path": "public/blog/business-case-for-certification/04-delivery-bottleneck.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-03764957-f8ca-42c5-a032-d2afbb71f527.png",
+      "references": [
+        "/private/tmp/sthuthi-business-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "AI coding can save time; shipping the change is harder"
+    },
+    {
+      "slug": "should-companies-certify-claude-code-teams",
+      "name": "05-review-control-checkpoint",
+      "tool": "claude-code",
+      "mascot": "sthuthi-guide-teaching.png",
+      "scene": "Guide viewed from slightly overhead reaching into an open repository tray, lifting one out-of-scope dependency tile away from an otherwise bounded diff; concentrated raisedeyebrow expression. Large header \"REVIEW THE CHANGE\". Three sharp labels around tray \"SCOPE\", \"DEPENDENCIES\", \"PERMISSIONS\". Small Claude Code logo on trayedge. Footer \"Explain what is allowed before merge.\" No clipboard or chinrest, no plant, no greenchecks. Orange marks and graphite scopedboundary.",
+      "alt": "The Sthuthi guide catches an out-of-scope dependency while checking a Claude Code diff and permissions.",
+      "prompt": "Use case: illustration-story. Final Sthuthi Technologies professional blog PNG, 1000x750 4:3 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; mascot identity sheet; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. Preserve exact guide face, warm brown skin, shoulder-length dark wavy hair, orange blazer with small dark S pin, bluegrey blouse, charcoal trousers, dark heels. Change expression and action as brief specifies. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Guide viewed from slightly overhead reaching into an open repository tray, lifting one out-of-scope dependency tile away from an otherwise bounded diff; concentrated raisedeyebrow expression. Large header \"REVIEW THE CHANGE\". Three sharp labels around tray \"SCOPE\", \"DEPENDENCIES\", \"PERMISSIONS\". Small Claude Code logo on trayedge. Footer \"Explain what is allowed before merge.\" No clipboard or chinrest, no plant, no greenchecks. Orange marks and graphite scopedboundary.",
+      "path": "public/blog/business-case-for-certification/05-review-control-checkpoint.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-b8ad6d73-5f6a-4df5-8d6b-2b5f56143854.png",
+      "references": [
+        "/private/tmp/sthuthi-business-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "Review discipline is part of the return"
+    },
+    {
+      "slug": "should-companies-certify-claude-code-teams",
+      "name": "06-full-training-budget",
+      "tool": "claude-code",
+      "mascot": null,
+      "scene": "Premium editorial accounting still-life infographic, no mascot. Header \"BUDGET THE WHOLE PROGRAM\". Three sharp navy cost ledgers sidebyside \"COHORT + ASSESSMENT\", \"PAID STAFF TIME\", \"TOOL + USAGE\". Orange plus signs between, joined to wide totalrule labeled \"FULL INCREMENTAL COST\". Footer \"Count useful time recovered after review and rework.\" Use calculator and time icon discreetly, no prices or numeric returns. Small Claude Code wordmark only on toolledger; issuerSthuthilogo uppercorner.",
+      "alt": "A Claude Code training budget combines cohort fees, paid employee time, and incremental tool and usage costs.",
+      "prompt": "Use case: infographic-diagram. Final Sthuthi Technologies professional blog PNG, 1000x750 4:3 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. No mascot/person in this diagram. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Premium editorial accounting still-life infographic, no mascot. Header \"BUDGET THE WHOLE PROGRAM\". Three sharp navy cost ledgers sidebyside \"COHORT + ASSESSMENT\", \"PAID STAFF TIME\", \"TOOL + USAGE\". Orange plus signs between, joined to wide totalrule labeled \"FULL INCREMENTAL COST\". Footer \"Count useful time recovered after review and rework.\" Use calculator and time icon discreetly, no prices or numeric returns. Small Claude Code wordmark only on toolledger; issuerSthuthilogo uppercorner.",
+      "path": "public/blog/business-case-for-certification/06-full-training-budget.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-49c90e0a-62f5-4c3a-a792-4d83cdb32b77.png",
+      "references": [
+        "/private/tmp/sthuthi-business-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "Put a price on training before claiming savings"
+    },
+    {
+      "slug": "should-companies-certify-claude-code-teams",
+      "name": "07-measured-team-pilot",
+      "tool": "claude-code",
+      "mascot": "sthuthi-guide-teaching.png",
+      "scene": "Guide seated on a low navy assessment bench, leaning forward to place an evidence folder into a compare tray, attentive analytical expression, full body and heels visible. Behind a large sharp board shows four sequential stages \"BASELINE\", \"ASSESS\", \"COMPARE\", \"DECIDE\". Under board three metric labels \"DELIVERY\", \"REWORK\", \"STABILITY\"; small Claude Code wordmark on assessmentstage. Header \"RUN A MEASURED PILOT\". Footer \"Expand when comparable work improves.\" No fabricated metrics, officialendorsement, greenchecksymbols, clipboardorlecturepose.",
+      "alt": "The Sthuthi guide compares a team pilot with baseline delivery, rework and stability before expansion.",
+      "prompt": "Use case: illustration-story. Final Sthuthi Technologies professional blog PNG, 1000x750 4:3 composition. References in order: finished Sthuthi blog artwork for exact drawing/rendering style only; original Sthuthi logo; mascot identity sheet; supplied real Claude Code wordmark. Create a new scene from brief, never reuse reference pose or layout. Flat clean charcoal ink outlines, restrained cel shading, generous whitespace, adult professional editorial quality. OPAQUE solid paper #F5F3EE background edge to edge, orange #E6501F accent, charcoal #14181C, navy #121B23/#0D1318, offwhite #ECEDE7 on dark, muted greyblue #5B6570 secondary. No green/yellow UI, tan desks, plants, decorative gradients, glow, glass, 3D, photography. Cards and panels sharp 90 degree corners. Include a modest clean original Sthuthi logo lockup at an upper corner, omit source checkerboard. Include supplied Claude Code logo exactly where brief specifies, small editorial use, no partnership implication. Preserve exact guide face, warm brown skin, shoulder-length dark wavy hair, orange blazer with small dark S pin, bluegrey blouse, charcoal trousers, dark heels. Change expression and action as brief specifies. Clear large sans serif typography, every quoted text string verbatim and legible, no fake fine print, invented numbers or extra copy. Scene: Guide seated on a low navy assessment bench, leaning forward to place an evidence folder into a compare tray, attentive analytical expression, full body and heels visible. Behind a large sharp board shows four sequential stages \"BASELINE\", \"ASSESS\", \"COMPARE\", \"DECIDE\". Under board three metric labels \"DELIVERY\", \"REWORK\", \"STABILITY\"; small Claude Code wordmark on assessmentstage. Header \"RUN A MEASURED PILOT\". Footer \"Expand when comparable work improves.\" No fabricated metrics, officialendorsement, greenchecksymbols, clipboardorlecturepose.",
+      "path": "public/blog/business-case-for-certification/07-measured-team-pilot.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-b2877028-1419-41ab-830a-b214f4e28917.png",
+      "references": [
+        "/private/tmp/sthuthi-business-reference.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "placement": "Roll out a cohort that produces evidence, not just badges"
     }
   ]
 }
