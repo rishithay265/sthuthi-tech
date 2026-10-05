@@ -1,0 +1,62 @@
+{
+  "cache_type": "google",
+  "analyzed_at": "2026-10-05T23:01:27.944Z",
+  "domain": "sthuthi-tech.com",
+  "data_sources": [
+    "Search Console URL Inspection in user's Safari session",
+    "Live sitemap.xml",
+    "Local legal-page noIndex settings"
+  ],
+  "findings": {
+    "requested_and_confirmed": [
+      "https://sthuthi-tech.com/certifications",
+      "https://sthuthi-tech.com/certifications/claude-code"
+    ],
+    "pending": [
+      "https://sthuthi-tech.com/",
+      "https://sthuthi-tech.com/certifications/claude-code-students",
+      "https://sthuthi-tech.com/certifications/codex",
+      "https://sthuthi-tech.com/certifications/microsoft-copilot",
+      "https://sthuthi-tech.com/certifications/gemini",
+      "https://sthuthi-tech.com/certifications/cursor",
+      "https://sthuthi-tech.com/custom-certification",
+      "https://sthuthi-tech.com/about",
+      "https://sthuthi-tech.com/clients",
+      "https://sthuthi-tech.com/clients/shelvey-ai",
+      "https://sthuthi-tech.com/clients/amro-agentic-ai",
+      "https://sthuthi-tech.com/clients/kenect-ai",
+      "https://sthuthi-tech.com/clients/the-payzon",
+      "https://sthuthi-tech.com/blog",
+      "https://sthuthi-tech.com/blog/should-companies-certify-claude-code-teams",
+      "https://sthuthi-tech.com/blog/claude-code-certification-class-of-2027",
+      "https://sthuthi-tech.com/blog/vibe-coding-tax",
+      "https://sthuthi-tech.com/blog/claude-code-certification",
+      "https://sthuthi-tech.com/blog/microsoft-copilot-certification",
+      "https://sthuthi-tech.com/blog/usage-vs-proficiency",
+      "https://sthuthi-tech.com/blog/ai-code-vulnerabilities",
+      "https://sthuthi-tech.com/blog/business-case-for-certification",
+      "https://sthuthi-tech.com/blog/self-assessment-accuracy",
+      "https://sthuthi-tech.com/blog/custom-certification-cost",
+      "https://sthuthi-tech.com/blog/codex-certification",
+      "https://sthuthi-tech.com/blog/cursor-certification",
+      "https://sthuthi-tech.com/blog/gemini-certification",
+      "https://sthuthi-tech.com/contact"
+    ],
+    "excluded_noindex": [
+      "/legal/privacy-policy",
+      "/legal/terms-of-service",
+      "/legal/cookie-policy"
+    ],
+    "sitemap_candidate_count": 30
+  },
+  "issues": [
+    "Safari computer-use actions repeatedly blocked by concurrent user activity after two confirmed requests."
+  ],
+  "recommendations": [
+    "Resume when the Safari window is left untouched."
+  ],
+  "limitations": [
+    "Indexing requests are confirmed, not actual indexing.",
+    "No API used; Safari UI workflow only."
+  ]
+}
