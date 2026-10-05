@@ -64,7 +64,12 @@ export function ClaudeCodeCertificationPost() {
         context engineering, security, and MCP servers. It's a proctored
         exam delivered through Pearson VUE's OnVUE system, aimed
         at engineers with one to five years of experience and at least six
-        months of hands-on work with Claude or a comparable LLM.
+        months of hands-on work with Claude or a comparable LLM. For the full
+        format, domain weights and costs, see our{" "}
+        <Link to="/blog/claude-certified-developer-foundations" className="text-brand-orange underline underline-offset-4">
+          Claude Certified Developer (CCDV-F) guide
+        </Link>
+        .
       </p>
 
       <h2>The catch: it's gated to the Claude Partner Network</h2>

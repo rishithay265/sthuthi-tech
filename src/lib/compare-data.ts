@@ -185,6 +185,7 @@ export const COMPARE_PAGES: ComparePage[] = [
     ],
     related: [
       { to: "/compare/sthuthi-vs-anthropic-claude-certification", label: "Sthuthi vs Anthropic's certification" },
+      { to: "/blog/claude-certified-developer-foundations", label: "Claude Certified Developer (CCDV-F) exam guide" },
       { to: "/blog/claude-code-certification", label: "Is there a Claude Code certification?" },
       { to: "/certifications/claude-code", label: "The Claude Code track for teams" },
     ],
@@ -267,7 +268,7 @@ export const COMPARE_PAGES: ComparePage[] = [
     ],
     related: [
       { to: "/compare/claude-code-certification-alternatives", label: "All Claude Code certification alternatives" },
-      { to: "/blog/claude-code-certification", label: "Is there a Claude Code certification?" },
+      { to: "/blog/claude-certified-developer-foundations", label: "Claude Certified Developer (CCDV-F) exam guide" },
       { to: "/blog/should-companies-certify-claude-code-teams", label: "Should companies certify their Claude Code teams?" },
     ],
     sources: [PEARSON, PARTNER_ACADEMY, PARTNER_BADGE, ANTHROPIC_FREE, ANTHROPIC_IN_ACTION],

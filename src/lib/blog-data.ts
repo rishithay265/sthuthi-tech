@@ -15,6 +15,42 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "claude-certified-developer-foundations",
+    title: "Claude Certified Developer (CCDV-F): format, domains, cost and what it doesn't test",
+    description:
+      "Anthropic's CCDV-F exam: 53 items, 120 minutes, $125, a 720 pass mark and 12-month validity. Who can book it, the eight domains, how to prepare, and why Claude Code is only 3.1% of it.",
+    pillar: "Tool-Specific Playbooks",
+    publishedAt: "2026-10-06",
+    readingMinutes: 7,
+    faq: [
+      {
+        question: "How many questions are on the Claude Certified Developer exam?",
+        answer:
+          "53 multiple-choice and multiple-response items, with a 120-minute time limit, according to Anthropic's CCDV-F exam guide (version 1.0, July 2026).",
+      },
+      {
+        question: "What is the passing score for CCDV-F?",
+        answer:
+          "A scaled score of 720 on a 100–1,000 scale. The result is reported as pass or fail, with a percent-correct breakdown by domain.",
+      },
+      {
+        question: "Can an individual take the Claude Certified Developer exam?",
+        answer:
+          "Not on their own at the moment. Pearson VUE states that certification is open to organisations in the Claude Partner Network, and registration runs through the Anthropic Partner Academy.",
+      },
+      {
+        question: "How long is the Claude Certified Developer credential valid?",
+        answer:
+          "12 months. On-time renewal is free through a non-proctored assessment on the Anthropic Partner Academy; if it lapses you retake the full exam at the full fee.",
+      },
+      {
+        question: "How much of CCDV-F is about Claude Code?",
+        answer:
+          "The Claude Code domain is 3.1% of the exam. Related topics also appear under Configuration Management (CLAUDE.md, settings.json) and Security (hooks), but most of the exam covers the Claude API, models and agents.",
+      },
+    ],
+  },
+  {
     slug: "should-companies-certify-claude-code-teams",
     title: "Should companies certify their Claude Code teams in 2026-27?",
     description:

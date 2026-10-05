@@ -17,6 +17,7 @@ import { CustomCertificationCostPost } from "@/pages/blog/posts/custom-certifica
 import { CodexCertificationPost } from "@/pages/blog/posts/codex-certification"
 import { CursorCertificationPost } from "@/pages/blog/posts/cursor-certification"
 import { GeminiCertificationPost } from "@/pages/blog/posts/gemini-certification"
+import { ClaudeCertifiedDeveloperFoundationsPost } from "@/pages/blog/posts/claude-certified-developer-foundations"
 import { ShouldCompaniesCertifyClaudeCodeTeamsPost } from "@/pages/blog/posts/should-companies-certify-claude-code-teams"
 import { ClaudeCodeCertificationClassOf2027Post } from "@/pages/blog/posts/claude-code-certification-class-of-2027"
 
@@ -32,6 +33,7 @@ const POST_COMPONENTS: Record<string, ComponentType> = {
   "gemini-certification": GeminiCertificationPost,
   "self-assessment-accuracy": SelfAssessmentAccuracyPost,
   "custom-certification-cost": CustomCertificationCostPost,
+  "claude-certified-developer-foundations": ClaudeCertifiedDeveloperFoundationsPost,
   "should-companies-certify-claude-code-teams": ShouldCompaniesCertifyClaudeCodeTeamsPost,
   "claude-code-certification-class-of-2027": ClaudeCodeCertificationClassOf2027Post,
 }

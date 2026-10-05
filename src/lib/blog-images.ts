@@ -3,6 +3,13 @@ import { OCTOBER_BLOG_IMAGES } from "./blog-images-october"
 
 export const BLOG_IMAGES: Record<string, { src: string; alt: string; width: number; height: number }> = {
   ...FOLLOWUP_BLOG_IMAGES,
+  // Placeholder: reuses the Claude Code certification hero until a dedicated image is made.
+  "claude-certified-developer-foundations/featured": {
+    "src": "/blog/claude-code-certification/featured.png",
+    "alt": "Claude Code certification options, from Anthropic's exams to an observed repository task.",
+    "width": 1200,
+    "height": 630
+  },
   ...OCTOBER_BLOG_IMAGES,
   "should-companies-certify-claude-code-teams/featured": {
     "src": "/blog/business-case-for-certification/featured-teams-2027.png",
