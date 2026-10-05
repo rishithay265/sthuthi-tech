@@ -5,6 +5,8 @@ import { ScrollToTop } from "@/components/site/scroll-to-top"
 import { HomePage } from "@/pages/home"
 import { CertificationsIndexPage } from "@/pages/certifications-index"
 import { CertificationDetailPage } from "@/pages/certification-detail"
+import { ClaudeCodeTeamsPage } from "@/pages/claude-code-teams"
+import { ClaudeCodeStudentsPage } from "@/pages/claude-code-students"
 import { CustomCertificationPage } from "@/pages/custom-certification"
 import { AboutPage } from "@/pages/about"
 import { ClientsPage } from "@/pages/clients"
@@ -26,6 +28,8 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/certifications" element={<CertificationsIndexPage />} />
+          <Route path="/certifications/claude-code" element={<ClaudeCodeTeamsPage />} />
+          <Route path="/certifications/claude-code-students" element={<ClaudeCodeStudentsPage />} />
           <Route path="/certifications/:slug" element={<CertificationDetailPage />} />
           <Route path="/custom-certification" element={<CustomCertificationPage />} />
           <Route path="/about" element={<AboutPage />} />

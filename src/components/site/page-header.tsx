@@ -7,9 +7,10 @@ interface PageHeaderProps {
   description?: string
   logo?: ReactNode
   children?: ReactNode
+  illustration?: ReactNode
 }
 
-export function PageHeader({ kicker, title, description, logo, children }: PageHeaderProps) {
+export function PageHeader({ kicker, title, description, logo, children, illustration }: PageHeaderProps) {
   return (
     <section className="relative overflow-hidden border-b border-border">
       <div
@@ -41,6 +42,7 @@ export function PageHeader({ kicker, title, description, logo, children }: PageH
           )}
           {children}
         </Reveal>
+        {illustration && <div className="mt-10 sm:mt-12">{illustration}</div>}
       </div>
     </section>
   )

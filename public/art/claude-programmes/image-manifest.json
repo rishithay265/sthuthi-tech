@@ -1,0 +1,111 @@
+{
+  "mode": "built-in imagegen",
+  "images": [
+    {
+      "key": "teams-hero",
+      "alt": "Sthuthi guide reviewing Claude Code repository changes with an engineer before human assessment.",
+      "caption": "Engineering-team cohorts focus on directing and checking work in real repositories.",
+      "scene": "Hero for engineering teams. Mascot seated on a high stool in side profile leaning forward attentively, using an orange pencil to mark a printed change alongside one understated adult engineer at a review table; she is reviewing, not pushing cards on a board. Behind the table a large stylized repository panel split into task scope, diff and tests. Text exactly: \"REAL REPOSITORIES.\" \"HUMAN JUDGMENT.\" and small labels \"SCOPE\" \"DIFF\" \"TESTS\". Small footer \"Independent training and assessment\". Keep scene central-right and headline left. No actual issued certificate.",
+      "prompt": "Use case: illustration-story. Create a NEW professional editorial PNG illustration for Sthuthi Technologies. Landscape 1200:630 composition. Reference 1 STYLE AND MASCOT IDENTITY ONLY, do not repeat its scene or pose. Reference 2 exact mascot face, hair and outfit only, discard its glow/background. Reference 3 original Sthuthi Technologies logo; reproduce the logo cleanly, omit baked checkerboard. Reference 4 actual Claude Code logo, reproduce accurately in a small charcoal plate. Include both logos tastefully, not endorsement. Same woman mascot: warm brown skin, shoulder length dark wavy hair, orange blazer, grey-blue blouse, charcoal trousers, dark heels, S lapel pin. Crisp ink outlines, flat restrained cel shading, professional editorial design, strong readable typography, ample whitespace, sharp geometry. Opaque paper #F5F3EE background. Palette orange #E6501F and #FF6B3D, charcoal #14181C, navy #121B23, muted grey-blue #5B6570, off-white; natural mascot skin/hair permitted. NO green/yellow/blue accent colors, gradients, glow, confetti, glass, 3D. Code additions orange, deletions grey-blue, never green or red. No fake statistics, official certification claims, job guarantees or invented clients. Hero for engineering teams. Mascot seated on a high stool in side profile leaning forward attentively, using an orange pencil to mark a printed change alongside one understated adult engineer at a review table; she is reviewing, not pushing cards on a board. Behind the table a large stylized repository panel split into task scope, diff and tests. Text exactly: \"REAL REPOSITORIES.\" \"HUMAN JUDGMENT.\" and small labels \"SCOPE\" \"DIFF\" \"TESTS\". Small footer \"Independent training and assessment\". Keep scene central-right and headline left. No actual issued certificate.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/blog/business-case-for-certification/featured-teams-2027.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/art/claude-programmes/teams-hero.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-f3991eaa-acd1-4946-b2d0-ea965c84d640.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-e045609c-b0ec-4044-a65d-94808a891a2b.png",
+      "correctionPrompt": "Use case: precise-object-edit. Edit target is this completed team hero illustration. Change ONLY the large tan wood tabletop to matte muted grey-blue #5B6570 with restrained cel shading, remove woodgrain. Preserve geometry, all objects, mascot face pose outfit, engineer, original logos, exact typography, repository panel, paper background and composition. No other changes or new elements. This is palette-only cleanup."
+    },
+    {
+      "key": "teams-assessment",
+      "alt": "Claude Code team assessment showing scoped tasks, diff review, permissions and human sign-off.",
+      "caption": "The assessment checks scope, changes and permissions before a human assessor signs off.",
+      "scene": "Assessment close-up editorial scene. Mascot standing behind a large horizontal inspection desk, serious focused expression, lifting a grey-blue out-of-scope dependency strip away with one hand and resting the other hand on a bounded task brief. Four clearly separated artifacts across desk: scope brief, orange/grey diff, permissions lock, human sign-off sheet. Text exactly \"CHECK BEFORE ACCEPTING.\" Labels exactly \"SCOPE\" \"DIFF REVIEW\" \"PERMISSIONS\" \"HUMAN SIGN-OFF\". No reward badge or actual credential. Avoid seated pose and clipboard.",
+      "prompt": "Use case: illustration-story. Create a NEW professional editorial PNG illustration for Sthuthi Technologies. Landscape 1200:630 composition. Reference 1 STYLE AND MASCOT IDENTITY ONLY, do not repeat its scene or pose. Reference 2 exact mascot face, hair and outfit only, discard its glow/background. Reference 3 original Sthuthi Technologies logo; reproduce the logo cleanly, omit baked checkerboard. Reference 4 actual Claude Code logo, reproduce accurately in a small charcoal plate. Include both logos tastefully, not endorsement. Same woman mascot: warm brown skin, shoulder length dark wavy hair, orange blazer, grey-blue blouse, charcoal trousers, dark heels, S lapel pin. Crisp ink outlines, flat restrained cel shading, professional editorial design, strong readable typography, ample whitespace, sharp geometry. Opaque paper #F5F3EE background. Palette orange #E6501F and #FF6B3D, charcoal #14181C, navy #121B23, muted grey-blue #5B6570, off-white; natural mascot skin/hair permitted. NO green/yellow/blue accent colors, gradients, glow, confetti, glass, 3D. Code additions orange, deletions grey-blue, never green or red. No fake statistics, official certification claims, job guarantees or invented clients. Assessment close-up editorial scene. Mascot standing behind a large horizontal inspection desk, serious focused expression, lifting a grey-blue out-of-scope dependency strip away with one hand and resting the other hand on a bounded task brief. Four clearly separated artifacts across desk: scope brief, orange/grey diff, permissions lock, human sign-off sheet. Text exactly \"CHECK BEFORE ACCEPTING.\" Labels exactly \"SCOPE\" \"DIFF REVIEW\" \"PERMISSIONS\" \"HUMAN SIGN-OFF\". No reward badge or actual credential. Avoid seated pose and clipboard.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/blog/business-case-for-certification/featured-teams-2027.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/art/claude-programmes/teams-assessment.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-02dc1700-2e12-42ce-b4f5-ad4793b8f446.png"
+    },
+    {
+      "key": "teams-pilot",
+      "alt": "Sthuthi guide scoping a Claude Code pilot through roster, cohort, assessment and credential records.",
+      "caption": "Scope the roster, run the cohort, assess the work and record each credential.",
+      "scene": "Team programme planning scene distinct from assessment. Mascot standing upright at the end of a long folded accordion timeline, holding its orange roster tab with both hands, composed welcoming expression. Timeline pages show a small roster grid, instructor session board, assessor desk, credential record without real names or numbers. Header exactly \"A SCOPED TEAM PILOT.\" Four labels exactly \"ROSTER\" \"COHORT\" \"ASSESSMENT\" \"CREDENTIAL RECORD\". Footer exactly \"Record a baseline before the cohort.\" Professional clean narrative, no graphs implying improvement, no classroom students.",
+      "prompt": "Use case: illustration-story. Create a NEW professional editorial PNG illustration for Sthuthi Technologies. Landscape 1200:630 composition. Reference 1 STYLE AND MASCOT IDENTITY ONLY, do not repeat its scene or pose. Reference 2 exact mascot face, hair and outfit only, discard its glow/background. Reference 3 original Sthuthi Technologies logo; reproduce the logo cleanly, omit baked checkerboard. Reference 4 actual Claude Code logo, reproduce accurately in a small charcoal plate. Include both logos tastefully, not endorsement. Same woman mascot: warm brown skin, shoulder length dark wavy hair, orange blazer, grey-blue blouse, charcoal trousers, dark heels, S lapel pin. Crisp ink outlines, flat restrained cel shading, professional editorial design, strong readable typography, ample whitespace, sharp geometry. Opaque paper #F5F3EE background. Palette orange #E6501F and #FF6B3D, charcoal #14181C, navy #121B23, muted grey-blue #5B6570, off-white; natural mascot skin/hair permitted. NO green/yellow/blue accent colors, gradients, glow, confetti, glass, 3D. Code additions orange, deletions grey-blue, never green or red. No fake statistics, official certification claims, job guarantees or invented clients. Team programme planning scene distinct from assessment. Mascot standing upright at the end of a long folded accordion timeline, holding its orange roster tab with both hands, composed welcoming expression. Timeline pages show a small roster grid, instructor session board, assessor desk, credential record without real names or numbers. Header exactly \"A SCOPED TEAM PILOT.\" Four labels exactly \"ROSTER\" \"COHORT\" \"ASSESSMENT\" \"CREDENTIAL RECORD\". Footer exactly \"Record a baseline before the cohort.\" Professional clean narrative, no graphs implying improvement, no classroom students.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/blog/business-case-for-certification/featured-teams-2027.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/art/claude-programmes/teams-pilot.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-29322148-d4c2-4d34-9ac9-41e5de9cc9ef.png"
+    },
+    {
+      "key": "students-hero",
+      "alt": "Sthuthi guide helping students frame a Claude Code Foundations scenario and explain their decisions.",
+      "caption": "Foundations helps students direct Claude Code, review its work and explain their choices.",
+      "scene": "Student Foundations hero. Mascot kneeling on one knee next to a large open portfolio-like scenario workbook, engaged encouraging face, one hand turning a task page, other hand indicating an orange annotated line. Two understated university-age student figures behind workbook discussing notes, not graduation ceremony. Headline exactly \"DIRECT. CHECK. EXPLAIN.\" Small subheading exactly \"Claude Code Foundations for student batches\". Workbook tabs exactly \"TASK\" \"REVIEW\" \"DECISIONS\". Small footer \"Independent credential from Sthuthi Technologies\". No production deployment, job offer, official Anthropic badge or mortarboard.",
+      "prompt": "Use case: illustration-story. Create a NEW professional editorial PNG illustration for Sthuthi Technologies. Landscape 1200:630 composition. Reference 1 STYLE AND MASCOT IDENTITY ONLY, do not repeat its scene or pose. Reference 2 exact mascot face, hair and outfit only, discard its glow/background. Reference 3 original Sthuthi Technologies logo; reproduce the logo cleanly, omit baked checkerboard. Reference 4 actual Claude Code logo, reproduce accurately in a small charcoal plate. Include both logos tastefully, not endorsement. Same woman mascot: warm brown skin, shoulder length dark wavy hair, orange blazer, grey-blue blouse, charcoal trousers, dark heels, S lapel pin. Crisp ink outlines, flat restrained cel shading, professional editorial design, strong readable typography, ample whitespace, sharp geometry. Opaque paper #F5F3EE background. Palette orange #E6501F and #FF6B3D, charcoal #14181C, navy #121B23, muted grey-blue #5B6570, off-white; natural mascot skin/hair permitted. NO green/yellow/blue accent colors, gradients, glow, confetti, glass, 3D. Code additions orange, deletions grey-blue, never green or red. No fake statistics, official certification claims, job guarantees or invented clients. Student Foundations hero. Mascot kneeling on one knee next to a large open portfolio-like scenario workbook, engaged encouraging face, one hand turning a task page, other hand indicating an orange annotated line. Two understated university-age student figures behind workbook discussing notes, not graduation ceremony. Headline exactly \"DIRECT. CHECK. EXPLAIN.\" Small subheading exactly \"Claude Code Foundations for student batches\". Workbook tabs exactly \"TASK\" \"REVIEW\" \"DECISIONS\". Small footer \"Independent credential from Sthuthi Technologies\". No production deployment, job offer, official Anthropic badge or mortarboard.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/blog/business-case-for-certification/featured-teams-2027.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/art/claude-programmes/students-hero.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-f570a300-598f-41d3-941b-23d4d299ce44.png"
+    },
+    {
+      "key": "students-assessment",
+      "alt": "Claude Code Foundations scenario showing a scoped request, reviewed diff and explained decisions.",
+      "caption": "Students demonstrate judgment through a lighter, scenario-based Foundations task.",
+      "scene": "Student assessment instructional editorial image, mostly top-down tabletop composition, mascot visible waist-up at upper right with thoughtful raised eyebrow, holding a pencil above an explanation card rather than laptop or clipboard. Three large scenario sheets arranged left to right with orange connector lines: task brief bounded by scope, reviewed diff with orange additions and grey-blue removals, student explanation notes. Heading exactly \"SHOW YOUR REASONING.\" Sheet titles exactly \"FRAME THE TASK\" \"CHECK THE CHANGE\" \"EXPLAIN THE CHOICE\". Footer exactly \"Foundations • Scenario-based assessment\". No live production repo assessment or human signoff claim in this student graphic.",
+      "prompt": "Use case: illustration-story. Create a NEW professional editorial PNG illustration for Sthuthi Technologies. Landscape 1200:630 composition. Reference 1 STYLE AND MASCOT IDENTITY ONLY, do not repeat its scene or pose. Reference 2 exact mascot face, hair and outfit only, discard its glow/background. Reference 3 original Sthuthi Technologies logo; reproduce the logo cleanly, omit baked checkerboard. Reference 4 actual Claude Code logo, reproduce accurately in a small charcoal plate. Include both logos tastefully, not endorsement. Same woman mascot: warm brown skin, shoulder length dark wavy hair, orange blazer, grey-blue blouse, charcoal trousers, dark heels, S lapel pin. Crisp ink outlines, flat restrained cel shading, professional editorial design, strong readable typography, ample whitespace, sharp geometry. Opaque paper #F5F3EE background. Palette orange #E6501F and #FF6B3D, charcoal #14181C, navy #121B23, muted grey-blue #5B6570, off-white; natural mascot skin/hair permitted. NO green/yellow/blue accent colors, gradients, glow, confetti, glass, 3D. Code additions orange, deletions grey-blue, never green or red. No fake statistics, official certification claims, job guarantees or invented clients. Student assessment instructional editorial image, mostly top-down tabletop composition, mascot visible waist-up at upper right with thoughtful raised eyebrow, holding a pencil above an explanation card rather than laptop or clipboard. Three large scenario sheets arranged left to right with orange connector lines: task brief bounded by scope, reviewed diff with orange additions and grey-blue removals, student explanation notes. Heading exactly \"SHOW YOUR REASONING.\" Sheet titles exactly \"FRAME THE TASK\" \"CHECK THE CHANGE\" \"EXPLAIN THE CHOICE\". Footer exactly \"Foundations • Scenario-based assessment\". No live production repo assessment or human signoff claim in this student graphic.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/blog/business-case-for-certification/featured-teams-2027.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/art/claude-programmes/students-assessment.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-bbb04137-2070-4126-849b-d566e674738a.png"
+    },
+    {
+      "key": "students-batch",
+      "alt": "Sthuthi guide planning an institution-led Claude Code student cohort around the academic calendar.",
+      "caption": "Institutions agree the batch, timetable and assessment plan before the programme begins.",
+      "scene": "Institution batch planning illustration. Mascot standing reaching upward to pin an orange session card to a large minimalist semester planning wall; three-quarter back-facing pose with recognizable face turned toward viewer, calm smile, different from all other scenes. Board has three zones with abstract timeless calendar squares and no dates, price or student count. Headline exactly \"BUILT AROUND YOUR BATCH.\" Labels exactly \"ACADEMIC CALENDAR\" \"COHORT SESSIONS\" \"FOUNDATIONS ASSESSMENT\". Footer exactly \"Offered through institutions\". No individual signup, placement guarantee, graduation gown or corporate live production task.",
+      "prompt": "Use case: illustration-story. Create a NEW professional editorial PNG illustration for Sthuthi Technologies. Landscape 1200:630 composition. Reference 1 STYLE AND MASCOT IDENTITY ONLY, do not repeat its scene or pose. Reference 2 exact mascot face, hair and outfit only, discard its glow/background. Reference 3 original Sthuthi Technologies logo; reproduce the logo cleanly, omit baked checkerboard. Reference 4 actual Claude Code logo, reproduce accurately in a small charcoal plate. Include both logos tastefully, not endorsement. Same woman mascot: warm brown skin, shoulder length dark wavy hair, orange blazer, grey-blue blouse, charcoal trousers, dark heels, S lapel pin. Crisp ink outlines, flat restrained cel shading, professional editorial design, strong readable typography, ample whitespace, sharp geometry. Opaque paper #F5F3EE background. Palette orange #E6501F and #FF6B3D, charcoal #14181C, navy #121B23, muted grey-blue #5B6570, off-white; natural mascot skin/hair permitted. NO green/yellow/blue accent colors, gradients, glow, confetti, glass, 3D. Code additions orange, deletions grey-blue, never green or red. No fake statistics, official certification claims, job guarantees or invented clients. Institution batch planning illustration. Mascot standing reaching upward to pin an orange session card to a large minimalist semester planning wall; three-quarter back-facing pose with recognizable face turned toward viewer, calm smile, different from all other scenes. Board has three zones with abstract timeless calendar squares and no dates, price or student count. Headline exactly \"BUILT AROUND YOUR BATCH.\" Labels exactly \"ACADEMIC CALENDAR\" \"COHORT SESSIONS\" \"FOUNDATIONS ASSESSMENT\". Footer exactly \"Offered through institutions\". No individual signup, placement guarantee, graduation gown or corporate live production task.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/blog/business-case-for-certification/featured-teams-2027.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/art/claude-programmes/students-batch.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-5c65e081-f3a2-4feb-92d0-1120193b359e.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-a55d5438-80e2-4e16-9234-20c52f123453.png",
+      "correctionPrompt": "Use case: precise-object-edit. This illustration is the edit target. Change ONLY the small tan/wood-coloured tabletop at the lower left to solid muted grey-blue #5B6570, keeping its geometry and shading restrained. Keep EVERYTHING else identical: mascot face pose clothing, all typography and exact words, both logos, calendar board, paper background, dark plant, chairs and books, composition and resolution. No new elements. Palette cleanup only; do not reimagine."
+    }
+  ]
+}
