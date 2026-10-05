@@ -6,7 +6,12 @@ const COLUMNS = [
   {
     title: "Certification",
     links: [
-      ...TRACKS.map((t) => ({ label: `${t.tool} track`, to: `/certifications/${t.slug}` })),
+      ...TRACKS.flatMap((t) => [
+        { label: `${t.tool} track`, to: `/certifications/${t.slug}` },
+        ...(t.slug === "claude-code"
+          ? [{ label: "Claude Code for students", to: "/certifications/claude-code-students" }]
+          : []),
+      ]),
       { label: "Custom programs", to: "/custom-certification" },
     ],
   },

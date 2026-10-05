@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import { ArrowRight, ArrowUpRight, Briefcase, CheckCircle, Warning } from "@phosphor-icons/react"
+import { ArrowLeft, ArrowRight, ArrowUpRight, Briefcase, CheckCircle, Warning } from "@phosphor-icons/react"
 import { Seo, SITE_URL } from "@/lib/seo"
 import { PageHeader } from "@/components/site/page-header"
 import { ProgrammeIllustration } from "@/components/site/programme-illustration"
@@ -148,6 +148,13 @@ export function ClaudeCodeStudentsPage() {
         <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">
           Independent credential · Not issued by Anthropic
         </p>
+        <Link
+          to="/certifications"
+          className="mt-3 inline-flex items-center gap-1.5 text-[12px] font-semibold text-muted-foreground hover:text-foreground"
+        >
+          <ArrowLeft weight="bold" className="size-3" />
+          All certification tracks
+        </Link>
       </PageHeader>
 
       <CohortProof />

@@ -2,6 +2,7 @@ import { Seo, SITE_URL } from "@/lib/seo"
 import { Hero } from "@/components/site/hero"
 import { HowItWorks } from "@/components/site/how-it-works"
 import { Programs } from "@/components/site/programs"
+import { ClaudeCodePaths } from "@/components/site/claude-code-paths"
 import { ClientsSection } from "@/components/site/clients-section"
 import { CertificateShowcase } from "@/components/site/certificate-showcase"
 import { CustomCertification } from "@/components/site/custom-certification"
@@ -29,6 +30,7 @@ export function HomePage() {
       <ClientsSection />
       <HowItWorks />
       <Programs />
+      <ClaudeCodePaths />
       <CertificateShowcase />
       <CustomCertification />
       <LatestFromBlog />

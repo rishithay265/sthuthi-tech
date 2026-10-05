@@ -80,6 +80,26 @@ export function CertificationsIndexPage() {
           </div>
 
           <Reveal
+            delayMs={200}
+            className="mt-6 flex flex-col items-start justify-between gap-4 border border-border bg-secondary/40 p-6 sm:flex-row sm:items-center"
+          >
+            <div>
+              <p className="font-heading font-bold">Training students instead of employees?</p>
+              <p className="mt-1 text-[13px] text-muted-foreground">
+                There's a Foundations-level Claude Code programme for colleges and universities, with a lighter
+                assessment so a whole batch can go through it.
+              </p>
+            </div>
+            <Link
+              to="/certifications/claude-code-students"
+              className="inline-flex shrink-0 items-center gap-1.5 text-[13px] font-semibold text-brand-orange"
+            >
+              See the student programme
+              <ArrowUpRight weight="bold" className="size-3.5" />
+            </Link>
+          </Reveal>
+
+          <Reveal
             delayMs={240}
             className="mt-6 flex flex-col items-start justify-between gap-4 border border-dashed border-border p-6 sm:flex-row sm:items-center"
           >

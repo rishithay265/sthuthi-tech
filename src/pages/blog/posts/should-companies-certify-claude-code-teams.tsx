@@ -80,7 +80,8 @@ export function ShouldCompaniesCertifyClaudeCodeTeamsPost() {
   Ready to scope a pilot? See the{" "}
   <Link to="/certifications/claude-code" className="text-brand-orange underline underline-offset-4">Claude Code certification track</Link>, read{" "}
   <Link to="/blog/claude-code-certification" className="text-brand-orange underline underline-offset-4">what Claude Code certifications actually exist</Link>, or{" "}
-  <Link to="/blog/business-case-for-certification" className="text-brand-orange underline underline-offset-4">how to build the business case</Link>.
+  <Link to="/blog/business-case-for-certification" className="text-brand-orange underline underline-offset-4">how to build the business case</Link>. Training students rather than employees? See the{" "}
+  <Link to="/certifications/claude-code-students" className="text-brand-orange underline underline-offset-4">student programme</Link>.
 </p>
 <h2>Sources</h2>
 <ol className="list-decimal space-y-1.5 pl-5 text-[13px]">
