@@ -13,14 +13,15 @@ import { trackEvent } from "@/lib/analytics"
 
 const CONTACT = "/contact?reason=book-track&track=Claude%20Code%20(students)"
 
-const WHY = [
+type WhyLink = { label: string; to: string } | { label: string; href: string }
+
+const WHY: { title: string; body: string; link?: WhyLink }[] = [
   {
     title: "Employers are asking for AI skills",
     body: "NACE's spring 2026 employer survey found AI skills in 16.5% of entry-level job descriptions, up from 10.5% in its fall survey.",
     link: {
       href: "https://www.naceweb.org/about-us/press/2026/ready-or-reluctant-employer-expectations-for-ai-skills-meet-student-skepticism",
       label: "NACE survey",
-      external: true,
     },
   },
   {
