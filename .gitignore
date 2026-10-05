@@ -20,6 +20,9 @@ dist-ssr
 # Vercel
 .vercel
 
+# Local SEO inspection records
+.seo-cache/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
