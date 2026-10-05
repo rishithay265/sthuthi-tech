@@ -109,6 +109,10 @@ export function ClaudeCodeCertificationClassOf2027Post() {
 <li id="ref-20"><a href="https://s29.q4cdn.com/628966176/files/doc_financials/2025/q4/Q4-2025-Shareholder-Letter_Block.pdf" target="_blank" rel="noreferrer" className="underline underline-offset-4">Block Q4 2025 Shareholder Letter</a></li>
 <li id="ref-21"><a href="https://aboutamazon.com/news/company-news/amazon-workforce-reduction" target="_blank" rel="noreferrer" className="underline underline-offset-4">An update from SVP Beth Galetti on Amazon workforce reduction</a></li>
 </ol>
+      <p>
+        Comparing student routes? See{" "}
+        <Link to="/compare/claude-code-courses-for-students" className="text-brand-orange underline underline-offset-4">Claude Code courses for students, compared</Link>.
+      </p>
     </>
   )
 }

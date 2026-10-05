@@ -4,6 +4,7 @@ import App from "./App"
 import { SSR_JSON_LD_ATTR, type SeoTags } from "@/lib/seo"
 import { CLIENTS, TRACKS } from "@/lib/site-data"
 import { BLOG_POSTS } from "@/lib/blog-data"
+import { COMPARE_SLUGS } from "@/lib/compare-data"
 
 /** Every URL the site serves. Mirrors the <Routes> in App.tsx. */
 export function getRoutes(): string[] {
@@ -13,6 +14,8 @@ export function getRoutes(): string[] {
     "/certifications/claude-code-students",
     ...TRACKS.map((t) => `/certifications/${t.slug}`),
     "/custom-certification",
+    "/compare",
+    ...COMPARE_SLUGS.map((s) => `/compare/${s}`),
     "/about",
     "/clients",
     ...CLIENTS.map((c) => `/clients/${c.slug}`),

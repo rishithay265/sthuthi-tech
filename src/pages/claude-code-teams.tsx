@@ -321,6 +321,12 @@ export function ClaudeCodeTeamsPage() {
               </Reveal>
             ))}
           </div>
+          <p className="mt-8 text-[14px] leading-relaxed text-muted-foreground">
+            Want the full picture? See{" "}
+            <Link to="/compare/sthuthi-vs-anthropic-claude-certification" className="text-brand-orange underline underline-offset-4">Sthuthi vs Anthropic's certification</Link>,{" "}
+            <Link to="/compare/assessed-certification-vs-claude-code-workshops" className="text-brand-orange underline underline-offset-4">assessed certification vs workshops</Link>, or{" "}
+            <Link to="/compare/claude-code-certification-alternatives" className="text-brand-orange underline underline-offset-4">all Claude Code certification alternatives</Link>.
+          </p>
         </div>
       </section>
 

@@ -266,6 +266,10 @@ export function ClaudeCodeStudentsPage() {
               </Reveal>
             ))}
           </div>
+          <p className="mt-8 text-[14px] leading-relaxed text-muted-foreground">
+            More options, with sources:{" "}
+            <Link to="/compare/claude-code-courses-for-students" className="text-brand-orange underline underline-offset-4">Claude Code courses for students, compared</Link>.
+          </p>
         </div>
       </section>
 

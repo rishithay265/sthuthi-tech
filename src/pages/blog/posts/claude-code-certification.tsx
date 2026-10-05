@@ -218,6 +218,12 @@ export function ClaudeCodeCertificationPost() {
         <Link to="/certifications/claude-code-students" className="text-brand-orange underline underline-offset-4">Claude Code programme for colleges and universities</Link>, or read{" "}
         <Link to="/blog/claude-code-certification-class-of-2027" className="text-brand-orange underline underline-offset-4">whether certification helps the Class of 2027 get hired</Link>.
       </p>
+      <p>
+        Comparing every route side by side? See{" "}
+        <Link to="/compare/claude-code-certification-alternatives" className="text-brand-orange underline underline-offset-4">Claude Code certification alternatives</Link>{" "}
+        and{" "}
+        <Link to="/compare/sthuthi-vs-anthropic-claude-certification" className="text-brand-orange underline underline-offset-4">Sthuthi vs Anthropic's certification</Link>.
+      </p>
     </>
   )
 }

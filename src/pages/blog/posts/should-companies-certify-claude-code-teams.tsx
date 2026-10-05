@@ -113,6 +113,12 @@ export function ShouldCompaniesCertifyClaudeCodeTeamsPost() {
 <li id="ref-26"><a href="https://www.weforum.org/press/2025/01/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces/" target="_blank" rel="noreferrer" className="underline underline-offset-4">Future of Jobs Report 2025: 78 Million New Job Opportunities by 2030 but Urgent Upskilling Needed to Prepare Workforces &gt; Press releases | World Economic Forum</a></li>
 <li id="ref-27"><a href="https://claude.com/pricing" target="_blank" rel="noreferrer" className="underline underline-offset-4">Claude pricing</a></li>
 </ol>
+      <p>
+        Weighing training options? See{" "}
+        <Link to="/compare/assessed-certification-vs-claude-code-workshops" className="text-brand-orange underline underline-offset-4">Claude Code workshops vs assessed certification</Link>{" "}
+        and{" "}
+        <Link to="/compare/claude-code-certification-alternatives" className="text-brand-orange underline underline-offset-4">all Claude Code certification alternatives</Link>.
+      </p>
     </>
   )
 }

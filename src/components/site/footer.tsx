@@ -12,6 +12,7 @@ const COLUMNS = [
           ? [{ label: "Claude Code for students", to: "/certifications/claude-code-students" }]
           : []),
       ]),
+      { label: "Compare Claude Code options", to: "/compare" },
       { label: "Custom programs", to: "/custom-certification" },
     ],
   },
