@@ -18,7 +18,7 @@ export function ClientsPage() {
       <PageHeader
         kicker="On record"
         title="Who's run a cohort with us."
-        description="Listed with the organisation's consent. We don't publish pass rates, headcounts, or internal feedback without separate sign-off."
+        description="Listed with the organisation's consent. We publish the combined number of people trained across all clients, but not per-client cohort sizes, pass rates, or internal feedback without separate sign-off."
       />
 
       <section className="py-16 sm:py-20">
@@ -65,8 +65,8 @@ export function ClientsPage() {
           <Reveal delayMs={CLIENTS.length * 60} className="mt-10 max-w-2xl text-[13px] leading-relaxed text-muted-foreground">
             Company descriptions above are drawn from each organisation's own
             site, not from their engagement with us — we don't publish which
-            track a client ran, cohort size, or outcomes without their
-            separate sign-off. Ask on the contact page below if you need a
+            track a client ran, their individual cohort size, or outcomes
+            without their separate sign-off. Ask on the contact page below if you need a
             fuller reference.
           </Reveal>
         </div>

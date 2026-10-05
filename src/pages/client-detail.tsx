@@ -103,8 +103,8 @@ export function ClientDetailPage() {
             </ul>
             <p className="mt-6 text-[13px] leading-relaxed text-muted-foreground">
               Drawn from {hostname}'s own site, not from {client.name}'s engagement with us — we
-              don't publish which track a client ran, cohort size, or outcomes without their
-              separate sign-off.
+              don't publish which track a client ran, their individual cohort size, or outcomes
+              without their separate sign-off.
             </p>
           </div>
 

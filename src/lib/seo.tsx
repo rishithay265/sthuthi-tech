@@ -4,7 +4,7 @@ const SITE_NAME = "Sthuthi Technologies"
 const SITE_URL = "https://sthuthi-tech.com"
 const DEFAULT_IMAGE = `${SITE_URL}/brand/logo-horizontal.png`
 
-interface SeoProps {
+export interface SeoProps {
   title: string
   description: string
   path: string
@@ -14,6 +14,76 @@ interface SeoProps {
   image?: string
   imageAlt?: string
   type?: "website" | "article"
+}
+
+export interface SeoMeta {
+  attr: "name" | "property"
+  key: string
+  content: string
+}
+
+export interface SeoTags {
+  title: string
+  canonical: string
+  metas: SeoMeta[]
+  /** meta keys that must not exist for this page (removed on the client) */
+  removeKeys: { attr: "name" | "property"; key: string }[]
+  jsonLd: object[]
+}
+
+/** Attribute on JSON-LD scripts written at build time, so the client can swap them out. */
+export const SSR_JSON_LD_ATTR = "data-seo-ssr"
+
+/**
+ * Pure function: every page-level head tag in one place. Used by the client
+ * effect below and by the build-time prerender (src/entry-server.tsx), so the
+ * HTML served to crawlers matches what the browser ends up with.
+ */
+export function buildSeoTags({
+  title,
+  description,
+  path,
+  structuredData,
+  noIndex,
+  image = DEFAULT_IMAGE,
+  imageAlt = SITE_NAME,
+  type = "website",
+}: SeoProps): SeoTags {
+  const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`
+  const canonical = `${SITE_URL}${path}`
+
+  const metas: SeoMeta[] = [
+    { attr: "name", key: "description", content: description },
+    { attr: "name", key: "robots", content: noIndex ? "noindex, nofollow" : "index, follow" },
+    { attr: "property", key: "og:title", content: fullTitle },
+    { attr: "property", key: "og:description", content: description },
+    { attr: "property", key: "og:url", content: canonical },
+    { attr: "property", key: "og:type", content: type },
+    { attr: "property", key: "og:site_name", content: SITE_NAME },
+    { attr: "property", key: "og:image", content: image },
+    { attr: "property", key: "og:image:alt", content: imageAlt },
+    { attr: "name", key: "twitter:card", content: "summary_large_image" },
+    { attr: "name", key: "twitter:title", content: fullTitle },
+    { attr: "name", key: "twitter:description", content: description },
+    { attr: "name", key: "twitter:image", content: image },
+    { attr: "name", key: "twitter:image:alt", content: imageAlt },
+  ]
+  const removeKeys: SeoTags["removeKeys"] = []
+  if (type === "article") {
+    metas.push(
+      { attr: "property", key: "og:image:width", content: "1200" },
+      { attr: "property", key: "og:image:height", content: "630" }
+    )
+  } else {
+    removeKeys.push(
+      { attr: "property", key: "og:image:width" },
+      { attr: "property", key: "og:image:height" }
+    )
+  }
+
+  const jsonLd = structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : []
+
+  return { title: fullTitle, canonical, metas, removeKeys, jsonLd }
 }
 
 function setMeta(attr: "name" | "property", key: string, content: string) {
@@ -26,14 +96,25 @@ function setMeta(attr: "name" | "property", key: string, content: string) {
   el.setAttribute("content", content)
 }
 
-export function Seo({ title, description, path, structuredData, noIndex, image = DEFAULT_IMAGE, imageAlt = SITE_NAME, type = "website" }: SeoProps) {
-  useEffect(() => {
-    const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`
-    const canonical = `${SITE_URL}${path}`
+type SeoCollector = (tags: SeoTags) => void
 
-    document.title = fullTitle
-    setMeta("name", "description", description)
-    setMeta("name", "robots", noIndex ? "noindex, nofollow" : "index, follow")
+export function Seo(props: SeoProps) {
+  // Build-time render: effects don't run, so hand the tags to the prerender script.
+  if (typeof document === "undefined") {
+    const collect = (globalThis as { __SEO_COLLECT__?: SeoCollector }).__SEO_COLLECT__
+    collect?.(buildSeoTags(props))
+  }
+
+  const { title, description, path, structuredData, noIndex, image, imageAlt, type } = props
+
+  useEffect(() => {
+    const tags = buildSeoTags({ title, description, path, structuredData, noIndex, image, imageAlt, type })
+
+    document.title = tags.title
+    for (const meta of tags.metas) setMeta(meta.attr, meta.key, meta.content)
+    for (const { attr, key } of tags.removeKeys) {
+      document.head.querySelector(`meta[${attr}="${key}"]`)?.remove()
+    }
 
     let link = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]')
     if (!link) {
@@ -41,38 +122,17 @@ export function Seo({ title, description, path, structuredData, noIndex, image =
       link.setAttribute("rel", "canonical")
       document.head.appendChild(link)
     }
-    link.setAttribute("href", canonical)
+    link.setAttribute("href", tags.canonical)
 
-    setMeta("property", "og:title", fullTitle)
-    setMeta("property", "og:description", description)
-    setMeta("property", "og:url", canonical)
-    setMeta("property", "og:type", type)
-    setMeta("property", "og:site_name", SITE_NAME)
-    setMeta("property", "og:image", image)
-    setMeta("property", "og:image:alt", imageAlt)
-    if (type === "article") {
-      setMeta("property", "og:image:width", "1200")
-      setMeta("property", "og:image:height", "630")
-    } else {
-      document.head.querySelector('meta[property="og:image:width"]')?.remove()
-      document.head.querySelector('meta[property="og:image:height"]')?.remove()
-    }
-    setMeta("name", "twitter:card", "summary_large_image")
-    setMeta("name", "twitter:title", fullTitle)
-    setMeta("name", "twitter:description", description)
-    setMeta("name", "twitter:image", image)
-    setMeta("name", "twitter:image:alt", imageAlt)
-
+    // Drop JSON-LD written at build time before adding this page's own copy.
+    document.head.querySelectorAll(`script[${SSR_JSON_LD_ATTR}]`).forEach((s) => s.remove())
     const scripts: HTMLScriptElement[] = []
-    if (structuredData) {
-      const items = Array.isArray(structuredData) ? structuredData : [structuredData]
-      for (const item of items) {
-        const script = document.createElement("script")
-        script.type = "application/ld+json"
-        script.textContent = JSON.stringify(item)
-        document.head.appendChild(script)
-        scripts.push(script)
-      }
+    for (const item of tags.jsonLd) {
+      const script = document.createElement("script")
+      script.type = "application/ld+json"
+      script.textContent = JSON.stringify(item)
+      document.head.appendChild(script)
+      scripts.push(script)
     }
 
     return () => {

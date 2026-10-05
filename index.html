@@ -4,22 +4,30 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/brand/logo-mark-round.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Apply the saved or system theme before first paint (same logic as src/hooks/use-theme.ts).
+      try {
+        var stored = localStorage.getItem("sthuthi-theme");
+        var dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.classList.add("dark");
+      } catch (e) {}
+    </script>
     <meta
       name="description"
-      content="Sthuthi Technologies trains and certifies employees on Claude Code, Codex, Microsoft Copilot, Gemini, and custom internal AI tools — with a proctored assessment and a verifiable credential."
+      content="Proctored, verifiable AI-tool certification for engineering teams and students: Claude Code, Codex, Microsoft Copilot, Gemini, Cursor and custom tools."
     />
     <link rel="canonical" href="https://sthuthi-tech.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Sthuthi Technologies" />
-    <meta property="og:title" content="Sthuthi Technologies — AI Tool Certification for Teams" />
+    <meta property="og:title" content="Claude Code & AI Tool Certification | Sthuthi Technologies" />
     <meta
       property="og:description"
-      content="Sthuthi Technologies trains and certifies employees on Claude Code, Codex, Microsoft Copilot, Gemini, and custom internal AI tools — with a proctored assessment and a verifiable credential."
+      content="Proctored, verifiable AI-tool certification for engineering teams and students: Claude Code, Codex, Microsoft Copilot, Gemini, Cursor and custom tools."
     />
     <meta property="og:image" content="https://sthuthi-tech.com/brand/logo-horizontal.png" />
     <meta property="og:url" content="https://sthuthi-tech.com/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <title>Sthuthi Technologies — AI Tool Certification for Teams</title>
+    <title>Claude Code & AI Tool Certification | Sthuthi Technologies</title>
   </head>
   <body>
     <div id="root"></div>

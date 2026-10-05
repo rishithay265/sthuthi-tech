@@ -277,6 +277,11 @@ export function AiCodeVulnerabilitiesPost() {
         and we'll help you figure out which track actually matches the risk
         you're trying to close.
       </p>
+      <p>
+        For a Claude Code-specific route, the{" "}
+        <Link to="/certifications/claude-code" className="text-brand-orange underline underline-offset-4">Claude Code certification track</Link>{" "}
+        assesses diff review and permissions on a live repository task.
+      </p>
     </>
   )
 }

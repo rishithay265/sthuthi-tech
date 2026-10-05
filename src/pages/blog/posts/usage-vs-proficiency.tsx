@@ -221,6 +221,10 @@ export function UsageVsProficiencyPost() {
         </Link>{" "}
         around it.
       </p>
+      <p>
+        For a worked example of how to pilot this, read{" "}
+        <Link to="/blog/should-companies-certify-claude-code-teams" className="text-brand-orange underline underline-offset-4">should companies certify their Claude Code teams</Link>.
+      </p>
     </>
   )
 }

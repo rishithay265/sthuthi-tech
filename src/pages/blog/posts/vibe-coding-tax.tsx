@@ -95,6 +95,12 @@ export function VibeCodingTaxPost() {
         at Sthuthi: a credential that means someone was actually checked, not
         just logged in.
       </p>
+      <p>
+        If your team already uses Claude Code, see the{" "}
+        <Link to="/certifications/claude-code" className="text-brand-orange underline underline-offset-4">Claude Code certification programme</Link>, or read{" "}
+        <Link to="/blog/should-companies-certify-claude-code-teams" className="text-brand-orange underline underline-offset-4">whether companies should certify their Claude Code teams</Link>{" "}
+        before you fund a pilot.
+      </p>
     </>
   )
 }

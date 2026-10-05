@@ -238,6 +238,10 @@ export function BusinessCaseForCertificationPost() {
         </Link>{" "}
         and we'll help you size it.
       </p>
+      <p>
+        For a Claude Code-specific version of this argument, with budget arithmetic and the evidence on productivity and layoffs, read{" "}
+        <Link to="/blog/should-companies-certify-claude-code-teams" className="text-brand-orange underline underline-offset-4">should companies certify their Claude Code teams in 2026-27</Link>.
+      </p>
     </>
   )
 }

@@ -306,6 +306,11 @@ export function SelfAssessmentAccuracyPost() {
         </a>
         .
       </p>
+      <p>
+        If you want to check how well your own engineers use an AI coding tool, the{" "}
+        <Link to="/certifications/claude-code" className="text-brand-orange underline underline-offset-4">Claude Code certification track</Link>{" "}
+        replaces self-rating with an observed, assessed task.
+      </p>
     </>
   )
 }

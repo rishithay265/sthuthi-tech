@@ -14,12 +14,22 @@ function getInitialTheme(): Theme {
 }
 
 export function useTheme() {
-  const [theme, setTheme] = useState<Theme>(getInitialTheme)
+  // Start as "light" so the first client render matches the prerendered HTML;
+  // the real preference is read right after mount (the inline script in
+  // index.html already put the "dark" class on <html> before first paint).
+  const [theme, setTheme] = useState<Theme>("light")
+  const [ready, setReady] = useState(false)
 
   useEffect(() => {
+    setTheme(getInitialTheme())
+    setReady(true)
+  }, [])
+
+  useEffect(() => {
+    if (!ready) return
     const root = document.documentElement
     root.classList.toggle("dark", theme === "dark")
-  }, [theme])
+  }, [theme, ready])
 
   useEffect(() => {
     const media = window.matchMedia("(prefers-color-scheme: dark)")

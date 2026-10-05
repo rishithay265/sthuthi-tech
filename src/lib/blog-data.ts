@@ -95,6 +95,11 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     readingMinutes: 8,
     faq: [
       {
+        question: "What does the Claude Certified Developer – Foundations (CCDV-F) exam cover?",
+        answer:
+          "It validates engineers building with the Claude API, the Agent SDK, Model Context Protocol and Claude Code, including model selection, cost management, prompt and context engineering and security. It is aimed at engineers with one to five years of experience and at least six months of hands-on work with Claude or a comparable LLM.",
+      },
+      {
         question: "Is the Claude Certified Developer exam free?",
         answer:
           "No. Claude Certified Developer – Foundations (CCDV-F) costs $125 USD, proctored through Pearson VUE (OnVUE).",

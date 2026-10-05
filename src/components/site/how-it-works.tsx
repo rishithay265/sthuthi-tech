@@ -13,7 +13,7 @@ const STEPS = [
   {
     n: "02",
     title: "Run the cohort",
-    body: "Live, instructor-led blocks of 90 minutes, capped at 20 seats so the instructor is looking at real code, not reading slides. Async modules cover the parts that genuinely don't need a room.",
+    body: "Live, instructor-led blocks of 90 minutes, run in small groups so the instructor is looking at real code, not reading slides. Async modules cover the parts that genuinely don't need a room.",
     img: "/art/sthuthi-guide-teaching.png",
     imgLabel: "Instructor · Cohort session",
   },

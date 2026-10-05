@@ -21,7 +21,7 @@ export function ClaudeCodeCertificationPost() {
         actually want to know.
       </p>
 
-      <h2>What Anthropic actually offers</h2>
+      <h2>Claude Certified Developer (CCDV-F) and Anthropic's other certifications</h2>
       <p>
         Anthropic launched its Claude Certification Program in March 2026,
         alongside the{" "}
@@ -61,8 +61,8 @@ export function ClaudeCodeCertificationPost() {
         The Developer exam is the one that actually names Claude Code in its
         syllabus — alongside API mechanics, building agents and workflows
         with the Agent SDK, model selection and cost management, prompt and
-        context engineering, security, and MCP servers. It's a 60-question,
-        proctored exam delivered through Pearson VUE's OnVUE system, aimed
+        context engineering, security, and MCP servers. It's a proctored
+        exam delivered through Pearson VUE's OnVUE system, aimed
         at engineers with one to five years of experience and at least six
         months of hands-on work with Claude or a comparable LLM.
       </p>
@@ -148,7 +148,7 @@ export function ClaudeCodeCertificationPost() {
         If what you actually need is proof that specific people on your
         team can use Claude Code well — not a partner-network credential
         about the broader Claude platform — the assessment should look
-        different from a 60-question multiple-choice exam. It should cover:
+        different from a multiple-choice exam. It should cover:
       </p>
       <ul className="list-disc space-y-2 pl-5">
         <li>
@@ -212,6 +212,11 @@ export function ClaudeCodeCertificationPost() {
         </a>
         , if you're evaluating the official program for your consulting or
         implementation partners.
+      </p>
+      <p>
+        Training students rather than employees? See the{" "}
+        <Link to="/certifications/claude-code-students" className="text-brand-orange underline underline-offset-4">Claude Code programme for colleges and universities</Link>, or read{" "}
+        <Link to="/blog/claude-code-certification-class-of-2027" className="text-brand-orange underline underline-offset-4">whether certification helps the Class of 2027 get hired</Link>.
       </p>
     </>
   )

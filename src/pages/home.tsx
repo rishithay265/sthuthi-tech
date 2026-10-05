@@ -13,18 +13,31 @@ export function HomePage() {
   return (
     <>
       <Seo
-        title="Sthuthi Technologies — AI Tool Certification for Teams"
-        description="Sthuthi Technologies trains and certifies employees on Claude Code, Codex, Microsoft Copilot, Gemini, and custom internal AI tools — with a proctored assessment and a verifiable credential."
+        title="Claude Code & AI Tool Certification | Sthuthi Technologies"
+        description="Proctored, verifiable AI-tool certification for engineering teams and students: Claude Code, Codex, Microsoft Copilot, Gemini, Cursor and custom tools."
         path="/"
-        structuredData={{
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          name: "Sthuthi Technologies",
-          url: SITE_URL,
-          logo: `${SITE_URL}/brand/logo-mark-round.png`,
-          description:
-            "Enterprise training and certification for AI coding and productivity tools.",
-        }}
+        structuredData={[
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": `${SITE_URL}/#organization`,
+            name: "Sthuthi Technologies",
+            alternateName: ["Sthuthi Tech", "sthuthi-tech.com"],
+            url: SITE_URL,
+            logo: `${SITE_URL}/brand/logo-mark-round.png`,
+            description:
+              "Training and independent, proctored certification for AI coding and productivity tools such as Claude Code, Codex, Microsoft Copilot, Gemini and Cursor, for engineering teams and students.",
+            knowsAbout: ["Claude Code certification", "AI coding tool training", "AI tool proficiency assessment"],
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": `${SITE_URL}/#website`,
+            name: "Sthuthi Technologies",
+            url: SITE_URL,
+            publisher: { "@id": `${SITE_URL}/#organization` },
+          },
+        ]}
       />
       <Hero />
       <ClientsSection />
