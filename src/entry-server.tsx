@@ -5,6 +5,7 @@ import { SSR_JSON_LD_ATTR, type SeoTags } from "@/lib/seo"
 import { CLIENTS, TRACKS } from "@/lib/site-data"
 import { BLOG_POSTS } from "@/lib/blog-data"
 import { COMPARE_SLUGS } from "@/lib/compare-data"
+import { CASE_STUDIES } from "@/lib/case-studies"
 
 /** Every URL the site serves. Mirrors the <Routes> in App.tsx. */
 export function getRoutes(): string[] {
@@ -19,6 +20,7 @@ export function getRoutes(): string[] {
     "/about",
     "/clients",
     ...CLIENTS.map((c) => `/clients/${c.slug}`),
+    ...CASE_STUDIES.map((c) => `/case-studies/${c.slug}`),
     "/contact",
     "/blog",
     ...BLOG_POSTS.map((p) => `/blog/${p.slug}`),

@@ -21,7 +21,12 @@ export function CohortProof() {
               second batch.{" "}
               <Link to="/clients" className="font-semibold text-foreground underline underline-offset-4">
                 See the clients
+              </Link>{" "}
+              or{" "}
+              <Link to="/case-studies/the-payzon" className="font-semibold text-foreground underline underline-offset-4">
+                read the Payzon case study
               </Link>
+              .
             </p>
           </div>
           <div className="grid grid-cols-2 gap-px overflow-hidden border border-border bg-border sm:grid-cols-4">

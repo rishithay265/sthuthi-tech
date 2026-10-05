@@ -7,6 +7,7 @@ import { LogoTile } from "@/components/site/logo-tile"
 import { ClosingCta } from "@/components/site/closing-cta"
 import { Button } from "@/components/ui/button"
 import { CLIENTS } from "@/lib/site-data"
+import { getCaseStudyForClient } from "@/lib/case-studies"
 
 export function ClientDetailPage() {
   const { slug } = useParams()
@@ -15,6 +16,7 @@ export function ClientDetailPage() {
   if (!client) return <Navigate to="/clients" replace />
 
   const hostname = new URL(client.url).hostname.replace("www.", "")
+  const caseStudy = getCaseStudyForClient(client.slug)
   const certificateSrc = `/clients/certificates/${client.slug}.png`
   const certificateAlt = client.certificateRecipient
     ? `Certificate of completion for ${client.certificateRecipient} at ${client.name}, issued by Sthuthi Technologies.`
@@ -72,6 +74,15 @@ export function ClientDetailPage() {
               </a>
             }
           />
+          {caseStudy && (
+            <Button
+              variant="outline"
+              size="lg"
+              className="h-11 border-brand-orange px-5 text-[13px] font-semibold text-brand-orange"
+              nativeButton={false}
+              render={<Link to={`/case-studies/${caseStudy.slug}`}>Read the case study</Link>}
+            />
+          )}
           <Button
             variant="outline"
             size="lg"

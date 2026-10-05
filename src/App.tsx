@@ -9,6 +9,7 @@ import { ClaudeCodeTeamsPage } from "@/pages/claude-code-teams"
 import { ClaudeCodeStudentsPage } from "@/pages/claude-code-students"
 import { CompareIndexPage } from "@/pages/compare"
 import { ComparePage } from "@/pages/compare/compare-page"
+import { CaseStudyPage } from "@/pages/case-study"
 import { CustomCertificationPage } from "@/pages/custom-certification"
 import { AboutPage } from "@/pages/about"
 import { ClientsPage } from "@/pages/clients"
@@ -38,6 +39,7 @@ function App() {
           <Route path="/custom-certification" element={<CustomCertificationPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/clients" element={<ClientsPage />} />
+          <Route path="/case-studies/:slug" element={<CaseStudyPage />} />
           <Route path="/clients/:slug" element={<ClientDetailPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/blog" element={<BlogIndexPage />} />

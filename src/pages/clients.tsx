@@ -6,6 +6,7 @@ import { LogoTile } from "@/components/site/logo-tile"
 import { Reveal } from "@/components/site/reveal"
 import { ClosingCta } from "@/components/site/closing-cta"
 import { CLIENTS } from "@/lib/site-data"
+import { getCaseStudyForClient } from "@/lib/case-studies"
 
 export function ClientsPage() {
   return (
@@ -54,7 +55,7 @@ export function ClientsPage() {
                   </div>
 
                   <div className="flex items-center justify-between border-t border-border pt-4 font-mono text-[10px] uppercase tracking-[0.12em] text-muted-foreground">
-                    <span className="text-brand-orange">View profile & certificate</span>
+                    <span className="text-brand-orange">{getCaseStudyForClient(client.slug) ? "Profile & case study" : "View profile & certificate"}</span>
                     <span>{new URL(client.url).hostname.replace("www.", "")}</span>
                   </div>
                 </Link>
