@@ -214,6 +214,10 @@ export function CodexCertificationPost() {
         it.
       </p>
       <BlogImage imageKey="codex-certification/03-preserve-tests" />
+      <p>
+        Choosing between tools? Read{" "}
+        <Link to="/blog/cursor-vs-claude-code-vs-codex-for-teams" className="text-brand-orange underline underline-offset-4">Cursor vs Claude Code vs Codex for teams</Link>.
+      </p>
     </>
   )
 }

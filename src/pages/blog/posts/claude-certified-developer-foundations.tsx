@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom"
+import { BlogImage } from "@/components/site/blog-image"
 
 const EXAM_GUIDE =
   "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542875%2FClaude+Certified+Developer+%E2%80%93+Foundations+Exam+Guide.pdf"
@@ -79,6 +80,7 @@ export function ClaudeCertifiedDeveloperFoundationsPost() {
         it yourself.
       </p>
 
+      <BlogImage imageKey="claude-certified-developer-foundations/01-access-and-fit" />
       <h2>What the exam covers: the eight domains</h2>
       <p>
         The blueprint splits the exam into eight weighted domains. The weights
@@ -100,6 +102,7 @@ export function ClaudeCertifiedDeveloperFoundationsPost() {
           </tbody>
         </table>
       </div>
+      <BlogImage imageKey="claude-certified-developer-foundations/02-eight-domain-blueprint" />
       <p>
         The biggest single domain, Applications and Integration at 33.1%, is
         about building on the Claude API. Together with Model Selection and
@@ -152,6 +155,7 @@ export function ClaudeCertifiedDeveloperFoundationsPost() {
         including Claude 101, Claude Code 101 and Claude Platform 101.
       </p>
 
+      <BlogImage imageKey="claude-certified-developer-foundations/03-build-to-prepare" />
       <h2>What CCDV-F doesn't test</h2>
       <p>
         This is the part most exam guides skip. CCDV-F is a good test of
@@ -193,6 +197,7 @@ export function ClaudeCertifiedDeveloperFoundationsPost() {
         doesn't count toward partner tiers.
       </p>
 
+      <BlogImage imageKey="claude-certified-developer-foundations/04-exam-versus-repository" />
       <h2>Is the Claude Certified Developer exam worth it?</h2>
       <p>It's a strong choice if:</p>
       <ul className="list-disc space-y-2 pl-5">

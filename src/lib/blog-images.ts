@@ -1,22 +1,12 @@
 import { FOLLOWUP_BLOG_IMAGES } from "./blog-images-followup"
 import { OCTOBER_BLOG_IMAGES } from "./blog-images-october"
+import { CLAUDE_GUIDE_IMAGES } from "./blog-images-claude-guides"
+import { TEAM_PLAYBOOK_IMAGES } from "./blog-images-team-playbooks"
 
 export const BLOG_IMAGES: Record<string, { src: string; alt: string; width: number; height: number }> = {
   ...FOLLOWUP_BLOG_IMAGES,
-  // Placeholder: reuses the vibe coding tax hero until a dedicated image is made.
-  "claude-code-review-checklist/featured": {
-    "src": "/blog/vibe-coding-tax/featured.png",
-    "alt": "A review checkpoint interrupts rapid AI code generation before changes ship.",
-    "width": 1200,
-    "height": 630
-  },
-  // Placeholder: reuses the Claude Code certification hero until a dedicated image is made.
-  "claude-certified-developer-foundations/featured": {
-    "src": "/blog/claude-code-certification/featured.png",
-    "alt": "Claude Code certification options, from Anthropic's exams to an observed repository task.",
-    "width": 1200,
-    "height": 630
-  },
+  ...TEAM_PLAYBOOK_IMAGES,
+  ...CLAUDE_GUIDE_IMAGES,
   ...OCTOBER_BLOG_IMAGES,
   "should-companies-certify-claude-code-teams/featured": {
     "src": "/blog/business-case-for-certification/featured-teams-2027.png",

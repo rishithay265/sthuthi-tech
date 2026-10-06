@@ -119,6 +119,12 @@ export function ShouldCompaniesCertifyClaudeCodeTeamsPost() {
         and{" "}
         <Link to="/compare/claude-code-certification-alternatives" className="text-brand-orange underline underline-offset-4">all Claude Code certification alternatives</Link>.
       </p>
+      <p>
+        Planning the rollout itself? Use our{" "}
+        <Link to="/blog/claude-code-rollout-playbook" className="text-brand-orange underline underline-offset-4">90-day Claude Code rollout playbook</Link>{" "}
+        or, for Indian delivery teams, see{" "}
+        <Link to="/india/it-services-companies" className="text-brand-orange underline underline-offset-4">Claude Code certification for IT services companies</Link>.
+      </p>
     </>
   )
 }

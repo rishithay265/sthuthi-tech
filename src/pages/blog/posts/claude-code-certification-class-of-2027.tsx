@@ -113,6 +113,10 @@ export function ClaudeCodeCertificationClassOf2027Post() {
         Comparing student routes? See{" "}
         <Link to="/compare/claude-code-courses-for-students" className="text-brand-orange underline underline-offset-4">Claude Code courses for students, compared</Link>.
       </p>
+      <p>
+        In India? See our page for{" "}
+        <Link to="/india/engineering-colleges" className="text-brand-orange underline underline-offset-4">Claude Code certification for engineering colleges</Link>.
+      </p>
     </>
   )
 }

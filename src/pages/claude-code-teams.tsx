@@ -377,7 +377,8 @@ export function ClaudeCodeTeamsPage() {
               <div>
                 <h2 className="font-heading text-lg font-bold tracking-tight">Training students, not employees?</h2>
                 <p className="mt-1 text-[14px] leading-relaxed text-muted-foreground">
-                  There's a separate Foundations programme for colleges and universities.
+                  There's a separate Foundations programme for colleges and universities. In India? See our page for{" "}
+                  <Link to="/india/it-services-companies" className="text-brand-orange underline underline-offset-4">IT services companies</Link>.
                 </p>
               </div>
             </div>
