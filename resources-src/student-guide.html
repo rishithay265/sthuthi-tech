@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Build a Claude Code Portfolio Project · Sthuthi Technologies</title>
+<link rel="stylesheet" href="brand.css">
+<style>.cover h1{font-size:28pt} .cover .text{width:112mm}</style>
+</head>
+<body>
+
+<section class="cover">
+  <img class="logo" src="img/logo-dark.png" alt="Sthuthi Technologies">
+  <div class="text">
+    <div class="kicker">Student guide · Free resource</div>
+    <h1>Build a Claude Code<br>portfolio project<br><em>you can defend.</em></h1>
+    <p>A step-by-step guide for engineering students: learn the tool for free, build one small project properly, keep the evidence recruiters look for, and describe it honestly.</p>
+  </div>
+  <img class="art" src="img/sthuthi-guide-laptop.jpg" alt="">
+  <div class="meta">Edition 1 · October 2026 · sthuthi-tech.com</div>
+</section>
+
+<div class="band"><a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a><div class="tag">Student guide<br>Why it matters</div></div>
+
+<div class="kicker">Start here</div>
+<h2 style="margin-top:4pt">Employers want AI skills. They also want proof.</h2>
+<p>Almost every student can say they've "used AI." Far fewer can show a project where they directed an AI coding tool, checked what it did and explained their decisions. That's the gap this guide helps you close.</p>
+
+<div class="grid3">
+  <div class="card"><div class="stat">16.5%</div><p class="small" style="margin-top:5pt">of entry-level job descriptions mentioned AI skills in NACE's spring 2026 employer survey, up from 10.5% in fall 2025.<span class="cite">[1]</span></p></div>
+  <div class="card"><div class="stat">85%</div><p class="small" style="margin-top:5pt">of Indian employers prefer graduates with GenAI skills, though only 12% make it a mandatory hiring criterion.<span class="cite">[2]</span></p></div>
+  <div class="card"><div class="stat">9%</div><p class="small" style="margin-top:5pt">of Indian employers say fresh graduates are job-ready from day one, while 68% of students believe they are.<span class="cite">[2]</span></p></div>
+</div>
+
+<h3>What the data says, and what it doesn't</h3>
+<ul>
+  <li>NACE found nearly 60% of employers give interns projects that use AI tools, yet 50.5% of graduating students said they weren't building AI skills.<span class="cite">[1]</span></li>
+  <li>Stanford's Digital Economy Lab finds employment for 22- to 25-year-olds in highly AI-exposed occupations about 19% below trend, mainly through reduced hiring rather than layoffs. Where AI complements workers rather than automating tasks, employment is flat or rising. The authors stress this isn't definitive evidence of AI's effects.<span class="cite">[3]</span></li>
+  <li>No published study shows that any single AI certificate raises your chance of being hired. A project you can explain is stronger evidence than a badge on its own.</li>
+</ul>
+
+<div class="card accent">
+  <h3 style="margin-top:0">The goal of this guide</h3>
+  <p style="margin:0">Finish one small, real project where you can show <b>what you asked the tool to do, what you checked, what went wrong and how you fixed it.</b> That is what an interviewer will probe, and what a recruiter can verify.</p>
+</div>
+
+<div class="pb"></div>
+<div class="band"><a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a><div class="tag">Student guide<br>Steps 1–2</div></div>
+
+<div class="kicker">Step 1</div>
+<h2 style="margin-top:4pt">Learn the tool for free</h2>
+<table>
+  <thead><tr><th style="width:120pt">Course</th><th>What you get</th><th style="width:150pt">Before you start</th></tr></thead>
+  <tbody>
+    <tr><td><b><a href="https://academy.claude.com/courses/claude-code-101">Claude Code 101</a></b><br><span class="small muted">Anthropic Academy</span></td><td>12 lessons in four sections (what Claude Code is, your first prompt, daily workflows, customising Claude Code), about 1.5 hours, one quiz and a completion badge.<span class="cite">[4]</span></td><td>Basic familiarity with a code editor and the command line, plus a Claude account (Pro, Max or Enterprise) or an API key.<span class="cite">[4]</span></td></tr>
+    <tr><td><b><a href="https://anthropic.skilljar.com/claude-code-in-action">Claude Code in Action</a></b><br><span class="small muted">Anthropic Academy</span></td><td>For people who already use Claude Code: steering longer sessions, CLAUDE.md, permission modes, hooks, automation and verifying work.<span class="cite">[5]</span></td><td>Some prior use of Claude Code.<span class="cite">[5]</span></td></tr>
+  </tbody>
+</table>
+<p class="small muted">A course badge shows you finished a course. It isn't a proctored assessment, so treat it as learning, not proof of skill.</p>
+
+<div class="kicker" style="margin-top:14pt">Step 2</div>
+<h2 style="margin-top:4pt">Choose a project worth defending</h2>
+<p>Pick something small enough to finish in two to three weeks and real enough that a mistake would matter. Good projects have:</p>
+<ul class="check">
+  <li><b>Behaviour you can test:</b> inputs and outputs you can check automatically.</li>
+  <li><b>An existing codebase to change,</b> even a small open-source one, so you practise working inside someone else's structure.</li>
+  <li><b>One external dependency,</b> such as an API or database, so you have to think about failures and secrets.</li>
+  <li><b>A clear "done":</b> one sentence that says what the finished change does.</li>
+</ul>
+
+<h3>Three project ideas</h3>
+<table>
+  <thead><tr><th style="width:150pt">Idea</th><th>What it lets you show</th></tr></thead>
+  <tbody>
+    <tr><td><b>Add a feature to an open-source project</b></td><td>Reading an unfamiliar codebase, keeping changes in scope, writing tests that fit the project's style, a real pull request and review.</td></tr>
+    <tr><td><b>A small API with a database</b></td><td>Planning before coding, input validation, error handling, tests, and keeping keys out of the repository.</td></tr>
+    <tr><td><b>Fix and test a known bug</b></td><td>Reproducing the bug with a failing test first, finding the root cause, and proving the fix.</td></tr>
+  </tbody>
+</table>
+
+<div class="pb"></div>
+<div class="band"><a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a><div class="tag">Student guide<br>Step 3</div></div>
+
+<div class="kicker">Step 3</div>
+<h2 style="margin-top:4pt">Work the way professionals do</h2>
+<p>Anthropic's own best-practice guide recommends a four-phase workflow: <b>explore, plan, implement, commit.</b><span class="cite">[6]</span> Follow it, and keep notes as you go.</p>
+
+<table>
+  <thead><tr><th style="width:80pt">Phase</th><th>What to do</th><th style="width:150pt">Note down</th></tr></thead>
+  <tbody>
+    <tr><td><b>Explore</b></td><td>Use plan mode so Claude reads the code and answers questions without making changes.<span class="cite">[6]</span></td><td>What you learned about the codebase</td></tr>
+    <tr><td><b>Plan</b></td><td>Ask for a plan: which files change and why. Edit the plan before any code is written.<span class="cite">[6]</span></td><td>The plan, and anything you changed in it</td></tr>
+    <tr><td><b>Implement</b></td><td>Give Claude a check it can run, such as tests or a build, and ask it to run them and fix failures. Anthropic advises having Claude "show evidence rather than asserting success."<span class="cite">[6]</span></td><td>The test output, and any wrong turns</td></tr>
+    <tr><td><b>Commit</b></td><td>Read the whole diff yourself before committing. Check scope, new dependencies, and anything that touches secrets or configuration.</td><td>What you changed, removed or rejected</td></tr>
+  </tbody>
+</table>
+
+<img class="banner" src="img/04-portfolio-evidence.jpg" alt="A Claude Code portfolio records scope, permissions, reviewed changes, tests and a mistake the student fixed." style="height:200pt; object-fit:cover; object-position: center 100%;">
+
+<h3>Habits that make the project credible</h3>
+<ul>
+  <li><b>Add a short CLAUDE.md</b> with build and test commands and your style rules. Anthropic suggests keeping it brief and checking it into git.<span class="cite">[6]</span></li>
+  <li><b>Use git, not just the tool's undo.</b> Claude Code's checkpoints only track edits made through its own file tools and aren't a replacement for git.<span class="cite">[6]</span></li>
+  <li><b>Never paste real keys</b> into prompts or code. Use environment variables and keep them out of the repository.</li>
+  <li><b>Keep one mistake.</b> When the tool gets something wrong and you catch it, write it down. It's the most useful thing you'll have in an interview.</li>
+</ul>
+
+<div class="pb"></div>
+<div class="band"><a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a><div class="tag">Student guide<br>Step 4</div></div>
+
+<div class="kicker">Step 4</div>
+<h2 style="margin-top:4pt">Keep the evidence in your README</h2>
+<p>Recruiters and interviewers rarely run your code. They read your README and your commit history. Copy this structure into your project:</p>
+<pre>## What this change does
+One sentence. Link to the issue or task.
+
+## Scope
+Files and areas I allowed the tool to change, and what was off-limits.
+
+## How I used Claude Code
+What I delegated, what I wrote myself, and how I planned it.
+
+## How I checked it
+Tests added or run, with the command and result.
+What I looked for in the diff (scope, dependencies, config, secrets).
+
+## A mistake I caught
+What the tool got wrong, how I noticed, and how I fixed it.
+
+## What I'd do next
+Limits of this version and the next improvement.</pre>
+
+<h3>What a reviewer looks for in your repository</h3>
+<ul class="check">
+  <li>Steady, descriptive commits rather than one large upload</li>
+  <li>Tests that would fail if the feature broke</li>
+  <li>A pull request with a clear description, even if you merged it yourself</li>
+  <li>No secrets, generated junk or unrelated files in the history</li>
+  <li>A README that matches what the code actually does</li>
+</ul>
+
+<div class="card dark" style="display:grid; grid-template-columns: 1fr 96pt; gap:14pt; align-items:center; margin-top:16pt">
+  <div>
+    <div class="kicker">For your college or placement cell</div>
+    <h3 style="margin:4pt 0 6pt">Claude Code Foundations for student batches</h3>
+    <p class="small" style="margin:0 0 6pt">Sthuthi runs a Foundations-level programme through colleges and universities, ending in an assessed task and an independent credential with a verifiable ID. It isn't an Anthropic certification and doesn't guarantee a job; it works best alongside a project like this one.</p>
+    <p class="mono small" style="margin:0"><a href="https://sthuthi-tech.com/certifications/claude-code-students?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=cta-link">sthuthi-tech.com/certifications/claude-code-students</a></p><div class="nextlinks"><a href="https://sthuthi-tech.com/blog/claude-code-certification-class-of-2027?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=cta-will-certification-help-the-class-of-2027">Will certification help the Class of 2027?</a><a href="https://sthuthi-tech.com/compare/claude-code-courses-for-students?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=cta-compare-student-courses">Compare student courses</a><a href="https://sthuthi-tech.com/india/engineering-colleges?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=cta-for-colleges-in-india">For colleges in India</a></div>
+  </div>
+  <a class="qrbox" href="https://sthuthi-tech.com/certifications/claude-code-students?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=cta-qr"><img src="img/qr-student-cta.png" alt="QR code"><span>Scan to see the programme</span></a>
+</div>
+
+<div class="pb"></div>
+<div class="band"><a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=student-portfolio-guide&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a><div class="tag">Student guide<br>Step 5</div></div>
+
+<div class="kicker">Step 5</div>
+<h2 style="margin-top:4pt">Describe it honestly on your résumé</h2>
+<table>
+  <thead><tr><th style="width:50%">Weak or risky</th><th>Strong and accurate</th></tr></thead>
+  <tbody>
+    <tr><td><span class="bad">✕</span> "Expert in AI and Claude"</td><td><span class="good">✓</span> "Built [feature] in [project] using Claude Code for a scoped change; reviewed the diff and added [n] tests"</td></tr>
+    <tr><td><span class="bad">✕</span> "Anthropic Certified" (unless Anthropic actually issued your credential)</td><td><span class="good">✓</span> Name the real issuer, such as "Claude Code 101 (Anthropic Academy, course completion)"</td></tr>
+    <tr><td><span class="bad">✕</span> "Improved productivity by 300%"</td><td><span class="good">✓</span> Only numbers you measured, such as "test coverage from 40% to 72% on the module I changed"</td></tr>
+    <tr><td><span class="bad">✕</span> A list of tools with no evidence</td><td><span class="good">✓</span> One line with a link to the repository and pull request</td></tr>
+  </tbody>
+</table>
+
+<h3>Be ready for these interview questions</h3>
+<div class="grid2" style="grid-template-columns: 1fr 150pt; align-items:start">
+<ol>
+  <li>What did you ask the tool to do, and how did you scope it?</li>
+  <li>Which files was it allowed to change, and why?</li>
+  <li>Walk me through the diff. What did you reject or change?</li>
+  <li>How do you know it works? Show me the tests.</li>
+  <li>Tell me about a time the tool was wrong. How did you notice?</li>
+  <li>What would break if a dependency or API failed?</li>
+  <li>Which part did you write yourself, and why?</li>
+</ol>
+<img src="img/06-interview-defense.jpg" alt="" style="width:150pt; border:.6pt solid var(--line)">
+</div>
+
+
+
+<h3>Sources</h3>
+<ol class="sources">
+  <li>NACE, "Ready or Reluctant? Employer Expectations for AI Skills Meet Student Skepticism" (2026; Job Outlook 2026 Spring Update, 185 employers, Feb–Mar 2026; 2026 Student Survey, 17,000+ students). <a href="https://www.naceweb.org/about-us/press/2026/ready-or-reluctant-employer-expectations-for-ai-skills-meet-student-skepticism">https://www.naceweb.org/about-us/press/2026/ready-or-reluctant-employer-expectations-for-ai-skills-meet-student-skepticism</a></li>
+  <li>HirePro, "Only 9% of corporates say fresh college graduates are job-ready on Day 1, while 68% of students believe they are" (State of College Hiring in India 2026; 10,000+ students, 80+ corporates, 100+ colleges; 3 August 2026). <a href="https://hirepro.in/resources/news/only-9-of-corporates-say-fresh-college-graduates-are-job-ready-on-day-1-while-68-of-students-believe-they-are-hirepro-report">https://hirepro.in/resources/news/only-9-of-corporates-say-fresh-college-graduates-are-job-ready-on-day-1-while-68-of-students-believe-they-are-hirepro-report</a></li>
+  <li>Stanford Digital Economy Lab, "No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19%" (12 August 2026). <a href="https://digitaleconomy.stanford.edu/news/canariesaug26/">https://digitaleconomy.stanford.edu/news/canariesaug26/</a></li>
+  <li>Anthropic Academy, "Claude Code 101." <a href="https://academy.claude.com/courses/claude-code-101">https://academy.claude.com/courses/claude-code-101</a></li>
+  <li>Anthropic Academy, "Claude Code in Action." <a href="https://anthropic.skilljar.com/claude-code-in-action">https://anthropic.skilljar.com/claude-code-in-action</a></li>
+  <li>Anthropic, "Best practices for Claude Code." <a href="https://code.claude.com/docs/en/best-practices">https://code.claude.com/docs/en/best-practices</a></li>
+</ol>
+<p class="foot-note">Sources checked 6 October 2026. Project ideas, the README template and interview questions are Sthuthi Technologies' recommendations. Sthuthi Technologies is independent and not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. © 2026 Sthuthi Technologies. Free to share unmodified with attribution.</p>
+
+</body>
+</html>
