@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom"
+import { BlogImage } from "@/components/site/blog-image"
 
 const link = "text-brand-orange underline underline-offset-4"
 const DOCS = "https://code.claude.com/docs/en"
@@ -70,6 +71,7 @@ export function ClaudeCodeReviewChecklistPost() {
         error", which is exactly the habit a reviewer should check for.
       </p>
 
+      <BlogImage imageKey="claude-code-review-checklist/02-verification-evidence" />
       <h2>3. Treat new dependencies as a decision</h2>
       <p>
         Look at <code>package.json</code>, <code>requirements.txt</code>, lockfiles and
@@ -83,6 +85,7 @@ export function ClaudeCodeReviewChecklistPost() {
         used in the codebase."
       </p>
 
+      <BlogImage imageKey="claude-code-review-checklist/01-scope-and-dependencies" />
       <h2>4. Check permissions and configuration changes</h2>
       <p>
         Some files change what the agent, or your pipeline, is allowed to do
@@ -111,6 +114,7 @@ export function ClaudeCodeReviewChecklistPost() {
         and sandboxing, rather than relying on review afterwards.
       </p>
 
+      <BlogImage imageKey="claude-code-review-checklist/03-permissions-and-config" />
       <h2>5. Look for the usual security problems</h2>
       <p>
         AI-written code needs the same security review as any other code, and
@@ -127,6 +131,7 @@ export function ClaudeCodeReviewChecklistPost() {
         useful second check rather than a replacement for yours.
       </p>
 
+      <BlogImage imageKey="claude-code-review-checklist/04-security-review" />
       <h2>6. Review the real diff, not the summary</h2>
       <p>
         Claude's end-of-task summary describes what it believes it changed.
@@ -147,6 +152,7 @@ export function ClaudeCodeReviewChecklistPost() {
         review of an agent's diff to a human assessor before it merges.
       </p>
 
+      <BlogImage imageKey="claude-code-review-checklist/05-real-diff-and-explanation" />
       <h2>Tools that make review easier</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
@@ -222,6 +228,12 @@ export function ClaudeCodeReviewChecklistPost() {
           Veracode 2025 GenAI Code Security Report
         </a>
         . Anthropic documentation checked 6 October 2026.
+      </p>
+      <p>
+        Rolling this out across a team? See the{" "}
+        <Link to="/blog/claude-code-rollout-playbook" className="text-brand-orange underline underline-offset-4">Claude Code rollout playbook</Link>{" "}
+        and{" "}
+        <Link to="/blog/measure-claude-code-impact" className="text-brand-orange underline underline-offset-4">how to measure Claude Code impact</Link>.
       </p>
     </>
   )

@@ -225,6 +225,10 @@ export function UsageVsProficiencyPost() {
         For a worked example of how to pilot this, read{" "}
         <Link to="/blog/should-companies-certify-claude-code-teams" className="text-brand-orange underline underline-offset-4">should companies certify their Claude Code teams</Link>.
       </p>
+      <p>
+        For a practical measurement setup, see{" "}
+        <Link to="/blog/measure-claude-code-impact" className="text-brand-orange underline underline-offset-4">how to measure Claude Code impact</Link>.
+      </p>
     </>
   )
 }

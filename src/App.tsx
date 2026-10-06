@@ -11,6 +11,8 @@ import { CompareIndexPage } from "@/pages/compare"
 import { ComparePage } from "@/pages/compare/compare-page"
 import { CaseStudyPage } from "@/pages/case-study"
 import { CaseStudiesIndexPage } from "@/pages/case-studies-index"
+import { IndiaIndexPage } from "@/pages/india-index"
+import { IndiaPageView } from "@/pages/india-page"
 import { CustomCertificationPage } from "@/pages/custom-certification"
 import { AboutPage } from "@/pages/about"
 import { ClientsPage } from "@/pages/clients"
@@ -37,6 +39,8 @@ function App() {
           <Route path="/certifications/:slug" element={<CertificationDetailPage />} />
           <Route path="/compare" element={<CompareIndexPage />} />
           <Route path="/compare/:slug" element={<ComparePage />} />
+          <Route path="/india" element={<IndiaIndexPage />} />
+          <Route path="/india/:slug" element={<IndiaPageView />} />
           <Route path="/custom-certification" element={<CustomCertificationPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/clients" element={<ClientsPage />} />

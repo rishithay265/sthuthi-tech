@@ -1,0 +1,228 @@
+{
+  "mode": "built-in image generation",
+  "images": [
+    {
+      "key": "claude-certified-developer-foundations/featured",
+      "slug": "claude-certified-developer-foundations",
+      "name": "featured",
+      "type": "hero",
+      "alt": "Sthuthi guide exploring Claude platform applications, agents, tools and the CCDV-F exam blueprint.",
+      "placement": "Above the article introduction.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. Wide 1200:630 hero. Mascot in three-quarter profile standing reading a large open technical blueprint held between both hands, thoughtful gaze toward four interconnected architectural modules: API application, agent, tool, evaluation. Headline exactly \"CLAUDE DEVELOPER FOUNDATIONS.\" Small subtitle \"Understand the platform. Check the exam scope.\" Label modules \"API\" \"AGENTS\" \"TOOLS\" \"EVALUATION\". Small footer \"An independent Sthuthi Technologies exam guide\". Do not make Claude Code logo the title or imply this guide issues official certification.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-certified-developer-foundations/featured.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-0c9d4a85-52c9-4681-b8fa-88b89ac5de43.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-0c9d4a85-52c9-4681-b8fa-88b89ac5de43.png"
+    },
+    {
+      "key": "claude-certified-developer-foundations/01-access-and-fit",
+      "slug": "claude-certified-developer-foundations",
+      "name": "01-access-and-fit",
+      "type": "inline",
+      "alt": "The Sthuthi guide separates technical preparation from checking eligibility to book the CCDV-F exam.",
+      "placement": "After the eligibility section, before the eight exam domains.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. 4:3 landscape. Mascot seated sideways on a charcoal bench looking from an open engineering portfolio toward a booking gate, one hand marking a path on a paper map. Two parallel lanes, NOT a flow that guarantees booking: \"TECHNICAL READINESS\" contains API application and engineering notes; \"BOOKING ELIGIBILITY\" contains an employer organization and gate to a proctored exam. Headline \"READINESS AND ACCESS ARE DIFFERENT.\" Small note \"Check the current official registration rules.\" No invented names, exam fees, exact access rules or guaranteed registration.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-certified-developer-foundations/01-access-and-fit.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-a0b36df9-2185-484d-9d43-6742e67cb9d7.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-b178e70a-6398-4a70-a768-f87f4f381d4d.png",
+      "correctionPrompt": "Use case: precise-object-edit. Edit this image only to correct the EXAM GATE label at upper right. Replace the large CLAUDE CODE wording on the gate with exact readable 'CCDV-F', same charcoal sign orange typography. The official exam is a Claude PLATFORM exam, not a Claude Code exam. Add the original Claude Code wordmark much smaller in the lower right blank margin as an editorial tool reference, away from the gate; it must not label the exam. Preserve EVERY other element exactly: all other text, Sthuthi logo, mascot face hair clothing pose, two paths, bench, paper palette, framing. No other changes."
+    },
+    {
+      "key": "claude-certified-developer-foundations/02-eight-domain-blueprint",
+      "slug": "claude-certified-developer-foundations",
+      "name": "02-eight-domain-blueprint",
+      "type": "inline",
+      "alt": "Eight CCDV-F domains span applications, models, agents, prompting, tools, security, Claude Code and evaluation.",
+      "placement": "Immediately after the eight-domain table.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. 4:3 landscape. Editorial atlas spread with eight labeled tabbed sheets in two organized rows, no mascot required on this dense educational image. Header \"EIGHT DOMAINS. A PLATFORM EXAM.\" Labels exactly \"APPLICATIONS\" \"MODELS\" \"AGENTS\" \"PROMPT & CONTEXT\" \"TOOLS & MCP\" \"SECURITY\" \"CLAUDE CODE\" \"EVAL & DEBUGGING\". Simple object illustrations per sheet. Applications sheet visually largest. No numeric weights, percentages or invented ninth domain. Both original logos small footer.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-certified-developer-foundations/02-eight-domain-blueprint.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-7c01e57f-7db7-4f8f-8ca1-247e17970db1.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-7c01e57f-7db7-4f8f-8ca1-247e17970db1.png"
+    },
+    {
+      "key": "claude-certified-developer-foundations/03-build-to-prepare",
+      "slug": "claude-certified-developer-foundations",
+      "name": "03-build-to-prepare",
+      "type": "inline",
+      "alt": "The Sthuthi guide assembles a Claude API application with a tool, context, security checks and evaluation.",
+      "placement": "After the exam preparation section.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. 4:3 landscape. Mascot crouching beside an application workbench, carefully slotting a charcoal tool module into a simple API application model with context document, shield and evaluation notebook nearby. This is stylized software architecture, not toys or production machinery. Headline \"PREPARE BY BUILDING.\" Four concise callouts \"API APPLICATION\" \"ONE TOOL\" \"CONTEXT & SECURITY\" \"EVALUATE\". Focused expression, a genuinely distinct hands-on pose. No certificate badge or promised pass.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-certified-developer-foundations/03-build-to-prepare.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-c24b2650-a6da-43c1-bd0e-871dd3527778.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-292e13be-62db-49fc-b15e-b99fdf33996a.png",
+      "correctionPrompt": "Use case: precise-object-edit. Correct ONLY the label on the charcoal module held by the mascot: replace large CLAUDE CODE lettering with exact readable 'TOOL'. It represents an application tool, not Claude Code itself. Place the original Claude Code wordmark much smaller as an editorial tool-reference plate in the lower left empty paper margin, away from the application diagram. Preserve all other content EXACTLY: Sthuthi logo, all other headings and labels, mascot identity pose clothing, API application and context/security/evaluation artifacts, proportions, outlines, palette, composition. No additional edits."
+    },
+    {
+      "key": "claude-certified-developer-foundations/04-exam-versus-repository",
+      "slug": "claude-certified-developer-foundations",
+      "name": "04-exam-versus-repository",
+      "type": "inline",
+      "alt": "Question-based Claude platform knowledge and an observed Claude Code repository task provide different evidence.",
+      "placement": "After what CCDV-F does not test, before the worth-it section.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. 4:3 landscape. Mascot standing centrally viewed slightly from above, balancing two open evidence folders at waist height, calm evaluative expression. Left folder \"PLATFORM EXAM\" contains multiple-choice answer grid and architecture blueprint; right \"OBSERVED REPOSITORY TASK\" contains real diff, tests and human reviewer note. Headline \"DIFFERENT QUESTIONS. DIFFERENT EVIDENCE.\" Footer \"Sthuthi assessment is independent, not issued by Anthropic.\" No false equivalence, partner-tier guarantee or official logo seal.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-certified-developer-foundations/04-exam-versus-repository.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-e26e6dd6-62d0-4784-be87-915a0431bb24.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-e26e6dd6-62d0-4784-be87-915a0431bb24.png"
+    },
+    {
+      "key": "claude-code-review-checklist/featured",
+      "slug": "claude-code-review-checklist",
+      "name": "featured",
+      "type": "hero",
+      "alt": "The Sthuthi guide pauses a Claude Code change at a human review gate before approving a merge.",
+      "placement": "Above the article introduction.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. Wide 1200:630 hero. Mascot in profile reaching out with an open stop palm toward an incoming oversized orange change document, while studying a charcoal review gate marked \"MERGE\" at right; other hand holds a pen down by her side, no clipboard. A strip of scope, test output and permissions artifacts between change and gate. Headline \"REVIEW BEFORE MERGE.\" Subtitle \"Scope. Evidence. Permissions. Judgment.\" Mascot serious attentive expression, no celebratory approved stamp, no implication every change passes.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-code-review-checklist/featured.png",
+      "width": 1200,
+      "height": 630,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-527f13ca-beba-4afb-a383-cb071ff3d94d.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-527f13ca-beba-4afb-a383-cb071ff3d94d.png"
+    },
+    {
+      "key": "claude-code-review-checklist/01-scope-and-dependencies",
+      "slug": "claude-code-review-checklist",
+      "name": "01-scope-and-dependencies",
+      "type": "inline",
+      "alt": "A Claude Code reviewer separates an intended login fix from unrelated billing changes and new dependencies.",
+      "placement": "After section 3 on new dependencies, before permissions and configuration.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. 4:3 landscape. Mascot kneeling at a wide repo file drawer sorting three document tabs: \"LOGIN FIX\" inside orange scope boundary, \"BILLING CHANGE\" outside boundary in grey-blue, \"NEW DEPENDENCY\" held aside for review. Headline \"KEEP THE CHANGE IN SCOPE.\" Smaller labels \"TASK FILES\" and \"QUESTION EXTRA CHANGES\". No green or red diffs, no specific actual package logo. Face concentrated, pose sorting sideways not another board presenter.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-code-review-checklist/01-scope-and-dependencies.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-a1d2839b-a9fa-4f3a-b7c3-d464ea2b28a8.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-a1d2839b-a9fa-4f3a-b7c3-d464ea2b28a8.png"
+    },
+    {
+      "key": "claude-code-review-checklist/02-verification-evidence",
+      "slug": "claude-code-review-checklist",
+      "name": "02-verification-evidence",
+      "type": "inline",
+      "alt": "The Sthuthi guide checks test output against unchanged tests and a root-cause fix instead of trusting a summary.",
+      "placement": "After section 2 on evidence, before new dependencies.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. 4:3 landscape. Mascot leaning over a grey-blue desk with magnifying lens in right hand above a test file, left hand holding command output sheet. Three evidence artifacts clearly labeled \"COMMAND OUTPUT\" \"UNCHANGED TESTS\" \"ROOT CAUSE\". A small summary bubble \"Tests pass\" appears crossed by a neutral charcoal line, not a red error icon. Headline \"ASK FOR THE EVIDENCE.\" No made-up test logs, no green checks, desk matte grey-blue not wood.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-code-review-checklist/02-verification-evidence.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-760c1f46-7a49-40ef-ae37-e876febc3d69.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-6c025a9e-36ce-4cd6-9502-476a0f6a63a7.png",
+      "correctionPrompt": "Use case: precise-object-edit. Correct ONLY the two command lines currently reading '$ claude code test', one on the handheld command output sheet and one on the lower-left sheet. Replace BOTH with exact '$ npm test' in the same monospace dark typography and positions. 'claude code test' is not a real command. Preserve ALL other pixels/content as closely as possible: mascot face pose hair clothes, logos, all headings, test/diff sheets, command placeholder lines, desk palette, composition. No other changes."
+    },
+    {
+      "key": "claude-code-review-checklist/03-permissions-and-config",
+      "slug": "claude-code-review-checklist",
+      "name": "03-permissions-and-config",
+      "type": "inline",
+      "alt": "Claude Code review checks settings, CLAUDE.md, MCP configuration and CI for changes to permissions and secrets.",
+      "placement": "After section 4 on permissions and configuration.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. 4:3 landscape. Mascot turning a large charcoal control wheel on a permission boundary beside four exact labeled config folders \".claude/settings.json\" \"CLAUDE.md\" \".mcp.json\" \"CI & SECRETS\". She looks cautiously at the boundary before allowing files through. Headline \"CONFIG CHANGES CHANGE AUTHORITY.\" Small note \"Check the repository and session configuration.\" Lock motifs orange, no actual credentials or secret strings, no claim repository config covers all MCP servers.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-code-review-checklist/03-permissions-and-config.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-28ba8880-3343-436d-827e-b5caebd70cfd.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-28ba8880-3343-436d-827e-b5caebd70cfd.png"
+    },
+    {
+      "key": "claude-code-review-checklist/04-security-review",
+      "slug": "claude-code-review-checklist",
+      "name": "04-security-review",
+      "type": "inline",
+      "alt": "The Sthuthi guide traces untrusted input and checks queries and secrets during a Claude Code security review.",
+      "placement": "After section 5 on security problems.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. 4:3 landscape. Mascot standing leaning sideways and tracing an orange connector with a charcoal pencil from an \"UNTRUSTED INPUT\" document toward two branching artifacts \"QUERY / COMMAND\" and \"SECRETS CHECK\". A second smaller lens labeled \"/security-review\" sits beside a human eye icon; do not show it replacing human review. Headline \"TRACE THE INPUT. CHECK THE DIFF.\" Footer \"Automated review is a second check.\" No injection code, credentials, invented vulnerability rates, green safe badges or tan desk.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-code-review-checklist/04-security-review.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-12b6ff1d-1a48-4f26-b5af-01836dc5bc37.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-12b6ff1d-1a48-4f26-b5af-01836dc5bc37.png"
+    },
+    {
+      "key": "claude-code-review-checklist/05-real-diff-and-explanation",
+      "slug": "claude-code-review-checklist",
+      "name": "05-real-diff-and-explanation",
+      "type": "inline",
+      "alt": "A reviewer uses git diff to inspect tool edits and shell-made changes, then explains every change to a colleague.",
+      "placement": "After section 7 on explaining changes, before review tools.",
+      "prompt": "Use case: illustration-story. NEW editorial PNG illustration for Sthuthi Technologies blog. Reference 1 style and mascot identity ONLY, not its scene. Reference 2 exact mascot identity and clothing ONLY, discard glow/backdrop. Reference 3 supplied original company logo, reproduce cleanly without checkerboard. Reference 4 original Claude Code logo, reproduce accurately on a small dark plate. Logos contextual editorial use, no Anthropic endorsement, no fake official certification seal. Same warm brown skin woman mascot, shoulder-length dark wavy hair, orange blazer with S lapel pin, grey-blue blouse, charcoal trousers, dark shoes, stud earrings. Crisp outlines, restrained flat cel shading, professional minimal composition, legible concise typography, generous whitespace. Opaque paper #F5F3EE backdrop. Orange #E6501F/#FF6B3D, navy #121B23, charcoal #14181C, grey-blue #5B6570. Natural skin and hair allowed; ALL furniture grey-blue or charcoal, NEVER tan wood. No green, yellow, cyan, violet accents; code additions ORANGE, deletions GREY-BLUE. No gradients, glow, glass, 3D, confetti, stars, fabricated statistics. Do not copy prior clipboard/standing presenter pose. 4:3 landscape. Mascot seated upright at a charcoal review bench, showing an open diff folio to one understated adult reviewer. Folio gathers two distinct document streams \"TOOL EDITS\" and \"SHELL CHANGES\" into \"git diff\". At bottom one clear label \"EXPLAIN EVERY CHANGE\". Headline \"THE DIFF IS THE RECORD.\" No claim checkpoint rewind covers shell changes. Expressive thoughtful discussion, no laptops or clipboards, no green code and no wooden furniture.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/claude-programmes/teams-assessment.png",
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-teaching.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png"
+      ],
+      "path": "public/blog/claude-code-review-checklist/05-real-diff-and-explanation.png",
+      "width": 1000,
+      "height": 750,
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-046787dc-5624-4345-872e-1a9992ac16e0.png",
+      "originalGeneratedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-046787dc-5624-4345-872e-1a9992ac16e0.png"
+    }
+  ]
+}

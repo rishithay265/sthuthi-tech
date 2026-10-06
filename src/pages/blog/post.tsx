@@ -19,6 +19,9 @@ import { CursorCertificationPost } from "@/pages/blog/posts/cursor-certification
 import { GeminiCertificationPost } from "@/pages/blog/posts/gemini-certification"
 import { ClaudeCertifiedDeveloperFoundationsPost } from "@/pages/blog/posts/claude-certified-developer-foundations"
 import { ClaudeCodeReviewChecklistPost } from "@/pages/blog/posts/claude-code-review-checklist"
+import { ClaudeCodeRolloutPlaybookPost } from "@/pages/blog/posts/claude-code-rollout-playbook"
+import { MeasureClaudeCodeImpactPost } from "@/pages/blog/posts/measure-claude-code-impact"
+import { CursorVsClaudeCodeVsCodexForTeamsPost } from "@/pages/blog/posts/cursor-vs-claude-code-vs-codex-for-teams"
 import { ShouldCompaniesCertifyClaudeCodeTeamsPost } from "@/pages/blog/posts/should-companies-certify-claude-code-teams"
 import { ClaudeCodeCertificationClassOf2027Post } from "@/pages/blog/posts/claude-code-certification-class-of-2027"
 
@@ -36,6 +39,9 @@ const POST_COMPONENTS: Record<string, ComponentType> = {
   "custom-certification-cost": CustomCertificationCostPost,
   "claude-certified-developer-foundations": ClaudeCertifiedDeveloperFoundationsPost,
   "claude-code-review-checklist": ClaudeCodeReviewChecklistPost,
+  "claude-code-rollout-playbook": ClaudeCodeRolloutPlaybookPost,
+  "measure-claude-code-impact": MeasureClaudeCodeImpactPost,
+  "cursor-vs-claude-code-vs-codex-for-teams": CursorVsClaudeCodeVsCodexForTeamsPost,
   "should-companies-certify-claude-code-teams": ShouldCompaniesCertifyClaudeCodeTeamsPost,
   "claude-code-certification-class-of-2027": ClaudeCodeCertificationClassOf2027Post,
 }

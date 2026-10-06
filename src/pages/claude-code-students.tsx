@@ -316,7 +316,8 @@ export function ClaudeCodeStudentsPage() {
             <div>
               <h2 className="font-heading text-lg font-bold tracking-tight">Training employees, not students?</h2>
               <p className="mt-1 text-[14px] leading-relaxed text-muted-foreground">
-                Our team track assesses engineers in a live repository.
+                Our team track assesses engineers in a live repository. In India? See our page for{" "}
+                <Link to="/india/engineering-colleges" className="text-brand-orange underline underline-offset-4">engineering colleges</Link>.
               </p>
             </div>
             <Link

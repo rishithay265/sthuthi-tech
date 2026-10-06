@@ -15,6 +15,84 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "claude-code-rollout-playbook",
+    title: "Claude Code rollout playbook: a 90-day plan for engineering teams",
+    description:
+      "Roll out Claude Code in 90 days: prepare guardrails and a baseline, pilot with 10\u201320 engineers, run an assessment checkpoint at day 60, then expand. Based on Anthropic's docs, DORA and METR.",
+    pillar: "Building the Business Case",
+    publishedAt: "2026-10-06",
+    readingMinutes: 8,
+    faq: [
+      {
+        question: "What is the best way to roll out Claude Code to a team?",
+        answer:
+          "Prepare guardrails, telemetry and a delivery baseline first, pilot with 10\u201320 engineers on real work with a shared CLAUDE.md and review checklist, run an assessment checkpoint around day 60, then expand by repository and role.",
+      },
+      {
+        question: "Why include an assessment checkpoint?",
+        answer:
+          "Because perceived gains can mislead. METR's 2025 study found experienced developers took 19% longer with AI tools while believing they were 20% faster, and DORA links AI adoption to lower delivery stability. Checking skills and delivery against a baseline gives you evidence before scaling.",
+      },
+      {
+        question: "How do we enforce Claude Code rules across a company?",
+        answer:
+          "Use managed settings, which sit at the top of Claude Code's settings precedence and can't be overridden by individual users apart from a few security-sensitive exceptions, according to Anthropic's documentation.",
+      },
+    ],
+  },
+  {
+    slug: "measure-claude-code-impact",
+    title: "How to measure Claude Code impact: metrics that show shipped value",
+    description:
+      "Measure Claude Code impact across usage and cost, delivery and quality, against a baseline. Which OpenTelemetry metrics Claude Code exports, what to pair them with, and why lines of code mislead.",
+    pillar: "Usage Isn't Proficiency",
+    publishedAt: "2026-10-06",
+    readingMinutes: 7,
+    faq: [
+      {
+        question: "What metrics does Claude Code export?",
+        answer:
+          "Claude Code exports OpenTelemetry metrics including session count, lines of code modified, pull requests and commits created, cost, token usage, code-edit accept or reject decisions and active time. Telemetry is enabled with CLAUDE_CODE_ENABLE_TELEMETRY=1.",
+      },
+      {
+        question: "Is lines of code a good measure of Claude Code productivity?",
+        answer:
+          "No. An NBER study of more than 500,000 GitHub developers found synchronous coding agents raised lines of code by 958% and pull requests by 86%, but releases by only 20%. Measure shipped changes, review time and change failures instead.",
+      },
+      {
+        question: "How long should we measure before judging impact?",
+        answer:
+          "Take a baseline for several weeks before rollout, then read results at 30, 60 and 90 days, comparing like with like under the same release rules.",
+      },
+    ],
+  },
+  {
+    slug: "cursor-vs-claude-code-vs-codex-for-teams",
+    title: "Cursor vs Claude Code vs Codex for teams: how to choose and standardise",
+    description:
+      "Cursor vs Claude Code vs Codex for engineering teams: where each runs, which models, project instructions, extensibility and admin controls, plus how to standardise review if you use more than one.",
+    pillar: "Tool-Specific Playbooks",
+    publishedAt: "2026-10-06",
+    readingMinutes: 8,
+    faq: [
+      {
+        question: "Which is better for teams, Cursor, Claude Code or Codex?",
+        answer:
+          "It depends on where your engineers work and which models you want. Cursor is an AI code editor that supports models from several providers, Claude Code is Anthropic's agentic tool across terminal, IDE, desktop and web, and Codex is OpenAI's agent across ChatGPT, a CLI, an IDE extension and the cloud.",
+      },
+      {
+        question: "Can a team use more than one of them?",
+        answer:
+          "Yes. Claude Code can even be installed as an extension inside Cursor. Codex uses AGENTS.md and Claude Code can read AGENTS.md alongside CLAUDE.md, so one instructions file can serve both.",
+      },
+      {
+        question: "Does Sthuthi certify all three?",
+        answer:
+          "Yes. We run separate, independent tracks for Cursor, Claude Code and Codex, each ending in a proctored task inside the real tool.",
+      },
+    ],
+  },
+  {
     slug: "claude-code-review-checklist",
     title: "Claude Code review checklist: how to review an agent-written diff before you merge",
     description:
