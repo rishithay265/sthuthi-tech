@@ -21,6 +21,7 @@ export function getRoutes(): string[] {
     "/compare",
     ...COMPARE_SLUGS.map((s) => `/compare/${s}`),
     "/about",
+    "/resources",
     "/clients",
     ...CLIENTS.map((c) => `/clients/${c.slug}`),
     "/case-studies",

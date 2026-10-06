@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claude Code Rollout Playbook · Sthuthi Technologies</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  .cover { page: cover; height: 297mm; width: 210mm; background: #0d1115; color: var(--navy-ink); position: relative; overflow: hidden; }
+  .cover .logo { position: absolute; top: 18mm; left: 16mm; height: 34pt; }
+  .cover .text { position: absolute; top: 60mm; left: 16mm; width: 104mm; }
+  .cover h1 { color: #fff; font-size: 34pt; line-height: 1.0; margin: 8pt 0 12pt; }
+  .cover h1 em { font-style: normal; color: var(--orange); }
+  .cover p { font-size: 11.5pt; color: #c9cec8; }
+  .cover .art { position: absolute; right: -16mm; bottom: 0; height: 190mm; mix-blend-mode: lighten; }
+  .cover .meta { position: absolute; left: 16mm; bottom: 16mm; font: 600 7.5pt "JetBrains Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: #8b949c; }
+  .phase-head { display: flex; align-items: baseline; gap: 10pt; border-bottom: 1.4pt solid var(--ink); padding-bottom: 6pt; margin-bottom: 10pt; }
+  .phase-head .days { font: 700 9pt "JetBrains Mono", monospace; color: var(--orange); letter-spacing: .08em; }
+  .phase-head h2 { margin: 0; font-size: 20pt; }
+  td.fill { height: 18pt; }
+  .toc td { border: none; border-bottom: .6pt solid var(--line); }
+  .toc td:last-child { text-align: right; font-family: "JetBrains Mono", monospace; }
+  .logos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 8pt 0; border: .6pt solid var(--line); }
+  .logos div { height: 58pt; display: flex; align-items: center; justify-content: center; background: #fff; border-right: .6pt solid var(--line); }
+  .logos div:last-child { border-right: none; }
+  .logos img { max-height: 40pt; max-width: 78%; object-fit: contain; }
+  blockquote { margin: 8pt 0; padding: 8pt 0 8pt 12pt; border-left: 3pt solid var(--orange); font: 650 10.5pt/1.5 "Archivo", sans-serif; }
+  blockquote cite { display: block; margin-top: 6pt; font: 600 7.5pt "JetBrains Mono", monospace; font-style: normal; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <img class="logo" src="img/logo-dark.png" alt="Sthuthi Technologies">
+  <div class="text">
+    <div class="kicker">Playbook · Free resource</div>
+    <h1>The Claude Code<br>Rollout Playbook<br><em>in 90 days.</em></h1>
+    <p>A phased plan for engineering leaders: set guardrails, pilot on real work, check skills and delivery at an assessment checkpoint, then expand on evidence.</p>
+  </div>
+  <img class="art" src="img/sthuthi-guide-planning.jpg" alt="">
+  <div class="meta">Edition 1 · October 2026 · sthuthi-tech.com</div>
+</section>
+
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Rollout Playbook<br>Overview</div>
+</div>
+
+<div class="kicker">At a glance</div>
+<h2 style="margin-top:4pt">Four phases, one decision point</h2>
+<p>Most Claude Code rollouts start with licences and hope. This playbook treats it like any other engineering change: guardrails first, a measured pilot, an explicit checkpoint, then expansion. The phases and timings are Sthuthi's recommendation. The technical details are taken from Anthropic's Claude Code documentation, and every external figure is cited.</p>
+
+<table>
+  <thead><tr><th style="width:70pt">When</th><th style="width:70pt">Phase</th><th>What happens</th><th style="width:110pt">You leave with</th></tr></thead>
+  <tbody>
+    <tr><td><b>Days 0–14</b></td><td>Prepare</td><td>Usage policy, managed settings, permissions, telemetry and a delivery baseline</td><td>Guardrails and a "before" picture</td></tr>
+    <tr><td><b>Days 15–45</b></td><td>Pilot</td><td>10–20 engineers on real work, a shared CLAUDE.md, one review standard, weekly reviews</td><td>Working practices you can keep</td></tr>
+    <tr><td><b>Days 46–60</b></td><td>Assess</td><td>Check each engineer's skills on a real task and compare delivery with the baseline</td><td>An expand, adjust or pause decision</td></tr>
+    <tr><td><b>Days 61–90</b></td><td>Expand</td><td>Roll out by repository and role, train the next cohort, move rules into managed settings</td><td>A repeatable rollout</td></tr>
+  </tbody>
+</table>
+
+<h3>Who this is for</h3>
+<p>CTOs, engineering managers, platform teams and L&amp;D leads at companies that already use Claude Code, or are about to, and want adoption they can defend to a board, a client or an auditor.</p>
+
+<h3>Contents</h3>
+<table class="toc">
+  <tr><td><a href="#evidence">Why the plan has an assessment checkpoint</a></td><td>3</td></tr>
+  <tr><td><a href="#phase1">Phase 1 · Prepare (days 0–14)</a></td><td>4</td></tr>
+  <tr><td><a href="#phase2">Phase 2 · Pilot (days 15–45)</a></td><td>5</td></tr>
+  <tr><td><a href="#phase3">Phase 3 · The assessment checkpoint (days 46–60)</a></td><td>6</td></tr>
+  <tr><td><a href="#phase4">Phase 4 · Expand (days 61–90)</a></td><td>7</td></tr>
+  <tr><td><a href="#roles">Roles, common mistakes and proof from real cohorts</a></td><td>8</td></tr>
+  <tr><td><a href="#sources">Sources</a></td><td>9</td></tr>
+</table>
+
+<div class="pb"></div>
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Rollout Playbook<br>The evidence</div>
+</div>
+
+<div class="kicker">The evidence</div>
+<h2 id="evidence" style="margin-top:4pt">Why the plan has an assessment checkpoint</h2>
+<p>Three independent findings explain why a rollout should be judged on measured skills and delivery, not on how busy the tool looks or how the pilot felt.</p>
+
+<div class="grid3">
+  <div class="card"><div class="kicker">DORA 2025</div><div class="stat" style="margin-top:6pt">±</div><p class="small" style="margin-top:6pt">AI adoption shows a <b>positive</b> relationship with delivery throughput and product performance, but a <b>negative</b> relationship with delivery stability, across nearly 5,000 technology professionals.<span class="cite">[5]</span></p></div>
+  <div class="card"><div class="kicker">METR 2025</div><div class="stat" style="margin-top:6pt">19%</div><p class="small" style="margin-top:6pt">longer to complete issues when 16 experienced open-source developers used AI tools, across 246 tasks, though they expected a 24% speed-up and still believed afterwards that AI had made them 20% faster.<span class="cite">[6]</span></p></div>
+  <div class="card"><div class="kicker">NBER 2026</div><div class="stat" style="margin-top:6pt">958% → 20%</div><p class="small" style="margin-top:6pt">With synchronous coding agents, lines of code rose 958% and pull requests 86%, but releases rose only 20%, in data on more than 500,000 GitHub developers.<span class="cite">[7]</span></p></div>
+</div>
+
+<h3>What that means for a rollout</h3>
+<ul>
+  <li><b>Speed without control shows up as instability.</b> DORA's own summary: AI "doesn't fix a team; it amplifies what's already there," and without strong automated testing, mature version control and fast feedback loops, more change volume leads to instability.<span class="cite">[5]</span></li>
+  <li><b>Perception isn't measurement.</b> METR cautions that its result doesn't show AI slows most developers, but the gap between expected and measured speed is the reason to measure.<span class="cite">[6]</span></li>
+  <li><b>Activity isn't output.</b> The NBER authors find gains "attenuate sharply" from writing code to shipping it, so lines of code and pull-request counts can't be the success measure.<span class="cite">[7]</span></li>
+  <li><b>Trust is still low.</b> In DORA's survey, 30% of respondents reported little or no trust in AI-generated code.<span class="cite">[5]</span></li>
+</ul>
+
+<div class="card accent">
+  <h3 style="margin-top:0">The checkpoint answers two separate questions</h3>
+  <p style="margin:0"><b>Skills:</b> can each engineer scope a task, direct Claude Code through it, review the diff and explain the permission boundaries? <b>Delivery:</b> did shipped work, review time, rework and change failures improve against the baseline? You need both answers before deciding to expand.</p>
+</div>
+
+<div class="pb"></div>
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Rollout Playbook<br>Phase 1</div>
+</div>
+
+<div class="phase-head"><span class="days">DAYS 0–14</span><h2 id="phase1">Phase 1 · Prepare</h2></div>
+
+<h3>Checklist</h3>
+<ul class="check">
+  <li><b>Write a one-page usage policy:</b> repositories in scope and off-limits, what a person must always review, how secrets are handled, who approves exceptions.</li>
+  <li><b>Put non-negotiable rules in managed settings.</b> They sit at the top of Claude Code's settings precedence and apply to everyone your organisation deploys them to; Anthropic's documentation says nothing a user sets overrides them, apart from a few security-sensitive exceptions.<span class="cite">[2]</span></li>
+  <li><b>Decide permissions up front:</b> the permission mode, an allowlist of trusted commands, and whether to sandbox. Anthropic recommends managed settings to enforce organisational standards and sharing approved permission configurations through version control.<span class="cite">[3][4]</span></li>
+  <li><b>Turn on telemetry for everyone</b> through managed settings, so adoption and cost are visible from day one.<span class="cite">[8]</span></li>
+  <li><b>Record a delivery baseline</b> for at least several weeks of normal work (see Phase 3's worksheet for the measures).</li>
+</ul>
+
+<h3>Where Claude Code reads settings from (highest precedence first)</h3>
+<table>
+  <thead><tr><th style="width:24pt">#</th><th>Level</th><th>Where it lives</th><th>Who it applies to</th></tr></thead>
+  <tbody>
+    <tr><td class="n">1</td><td><b>Managed settings</b></td><td><code>managed-settings.json</code>, MDM, or the claude.ai console</td><td>Your organisation</td></tr>
+    <tr><td class="n">2</td><td>Command line</td><td><code>claude --settings</code></td><td>One person, one session</td></tr>
+    <tr><td class="n">3</td><td>Project local</td><td><code>.claude/settings.local.json</code></td><td>One person, one project</td></tr>
+    <tr><td class="n">4</td><td>Shared project</td><td><code>.claude/settings.json</code></td><td>Everyone in the project</td></tr>
+    <tr><td class="n">5</td><td>User</td><td><code>~/.claude/settings.json</code></td><td>One person, every project</td></tr>
+  </tbody>
+</table>
+<p class="small muted">Source: Anthropic, "Settings files and precedence."<span class="cite">[2]</span> A key set at a higher level overrides the same key set lower down.</p>
+
+<h3>Telemetry: what to switch on</h3>
+<p>Claude Code exports OpenTelemetry metrics once telemetry is enabled. An administrator can set these values for everyone in managed settings:<span class="cite">[8]</span></p>
+<pre>CLAUDE_CODE_ENABLE_TELEMETRY=1
+OTEL_METRICS_EXPORTER=otlp
+OTEL_LOGS_EXPORTER=otlp
+OTEL_EXPORTER_OTLP_PROTOCOL=grpc
+OTEL_EXPORTER_OTLP_ENDPOINT=http://your-collector:4317</pre>
+<p class="small">Metrics include <code>claude_code.session.count</code>, <code>claude_code.cost.usage</code>, <code>claude_code.token.usage</code>, <code>claude_code.pull_request.count</code>, <code>claude_code.commit.count</code>, <code>claude_code.code_edit_tool.decision</code> and <code>claude_code.active_time.total</code>. Treat these as adoption and cost signals, not proof of delivery.<span class="cite">[8]</span></p>
+
+<div class="pb"></div>
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Rollout Playbook<br>Phase 2</div>
+</div>
+
+<div class="phase-head"><span class="days">DAYS 15–45</span><h2 id="phase2">Phase 2 · Pilot</h2></div>
+<img src="img/teams-pilot.jpg" alt="A scoped team pilot: roster, cohort, assessment, credential record" style="width:100%; height:150pt; object-fit:cover; object-position: center 100%; margin: 2pt 0 6pt;">
+
+<h3>Checklist</h3>
+<ul class="check">
+  <li><b>Choose 10 to 20 engineers who work in live repositories,</b> including at least one reviewer per team, not only the most enthusiastic volunteers.</li>
+  <li><b>Agree a shared CLAUDE.md and check it into git.</b> Anthropic recommends keeping it short and including commands Claude can't guess, code style that differs from defaults, testing instructions, repository etiquette and non-obvious gotchas.<span class="cite">[1]</span></li>
+  <li><b>Adopt one review standard</b> for every agent-written pull request, such as the <a href="https://sthuthi-tech.com/blog/claude-code-review-checklist?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=text-review-checklist">Sthuthi Claude Code Review Checklist</a>, and put it in the PR template.</li>
+  <li><b>Use hooks for checks that must always run.</b> Anthropic describes hooks as deterministic, while CLAUDE.md instructions are advisory.<span class="cite">[1]</span></li>
+  <li><b>Use plan mode for multi-file changes,</b> so exploration and planning happen before edits.<span class="cite">[1]</span></li>
+  <li><b>Hold a 30-minute weekly review</b> using the agenda below.</li>
+</ul>
+
+<h3>Weekly pilot review agenda</h3>
+<table>
+  <thead><tr><th style="width:150pt">Question</th><th>Where the answer goes</th></tr></thead>
+  <tbody>
+    <tr><td>What worked well this week?</td><td>Share as an example; consider a skill or CLAUDE.md entry</td></tr>
+    <tr><td>What did the agent get wrong, and who caught it?</td><td>Review checklist, hook or permission rule</td></tr>
+    <tr><td>Did anything slip through review?</td><td>Tighten the review standard; consider a hook</td></tr>
+    <tr><td>Which rule did people keep breaking?</td><td>Move it from CLAUDE.md into a hook or managed setting</td></tr>
+    <tr><td>Is review time growing?</td><td>Check scope discipline and pull request size</td></tr>
+  </tbody>
+</table>
+
+<div class="pb"></div>
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Rollout Playbook<br>Phase 3 worksheet</div>
+</div>
+
+<div class="phase-head"><span class="days">DAYS 46–60</span><h2 id="phase3">Phase 3 · The assessment checkpoint</h2></div>
+<p>Run both parts, then make one decision. Use a real repository task for the skills check, observed by an assessor, not a quiz.</p>
+
+<h3>Part A · Skills, per engineer</h3>
+<table>
+  <thead><tr><th>Engineer</th><th>Task framing</th><th>Diff review</th><th>Guardrails and permissions</th><th>Explains decisions</th><th>Result</th></tr></thead>
+  <tbody>
+    <tr><td class="fill"></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="fill"></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="fill"></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="fill"></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="fill"></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+</table>
+<p class="small muted">Score each column Ready / With support / Not yet. A full worksheet for every engineer is in the companion Claude Code Impact Scorecard spreadsheet.</p>
+
+<h3>Part B · Delivery, against your baseline</h3>
+<table>
+  <thead><tr><th>Measure</th><th>Baseline</th><th>Day 60</th><th>Change</th><th>Better when</th></tr></thead>
+  <tbody>
+    <tr><td>Pull request cycle time</td><td></td><td></td><td></td><td>Lower</td></tr>
+    <tr><td>Review turnaround</td><td></td><td></td><td></td><td>Lower</td></tr>
+    <tr><td>Deployment frequency</td><td></td><td></td><td></td><td>Higher</td></tr>
+    <tr><td>Change failure rate</td><td></td><td></td><td></td><td>Lower</td></tr>
+    <tr><td>Rework (follow-up fixes, reverts)</td><td></td><td></td><td></td><td>Lower</td></tr>
+    <tr><td>Cost per active engineer</td><td></td><td></td><td></td><td>Within budget</td></tr>
+  </tbody>
+</table>
+
+<h3>Part C · The decision</h3>
+<table>
+  <thead><tr><th style="width:70pt">Decision</th><th>When</th><th>Next step</th></tr></thead>
+  <tbody>
+    <tr><td><b>Expand</b></td><td>Most engineers are Ready, and delivery improved without worse stability</td><td>Go to Phase 4</td></tr>
+    <tr><td><b>Adjust</b></td><td>Gains came with more rework, incidents or review time</td><td>Tighten review, permissions or hooks; re-run the checkpoint in 30 days</td></tr>
+    <tr><td><b>Pause</b></td><td>Neither skills nor delivery moved</td><td>Find the cause (task fit, training, tooling) before spending more</td></tr>
+  </tbody>
+</table>
+
+<div class="pb"></div>
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Rollout Playbook<br>Phase 4</div>
+</div>
+
+<div class="phase-head"><span class="days">DAYS 61–90</span><h2 id="phase4">Phase 4 · Expand</h2></div>
+<div class="grid2" style="grid-template-columns: 1fr 140pt; align-items: start">
+<div>
+<h3 style="margin-top:0">Checklist</h3>
+<ul class="check">
+  <li><b>Roll out by repository and role,</b> not by licence count. Start where tests and review practices are strongest.</li>
+  <li><b>Make pilot engineers reviewers and mentors</b> for the next cohort.</li>
+  <li><b>Move proven rules into managed settings</b> so they apply everywhere.</li>
+  <li><b>Monitor usage through telemetry,</b> and audit or block settings changes during sessions with <code>ConfigChange</code> hooks, as Anthropic's team-security guidance suggests.<span class="cite">[4]</span></li>
+  <li><b>Repeat the checkpoint</b> for every new cohort, and re-check your first cohort as the tool changes.</li>
+  <li><b>Report results upward</b> with the scorecard: adoption, cost, delivery, quality and skills, side by side.</li>
+</ul>
+</div>
+<img src="img/teams-assessment.jpg" alt="" style="width:140pt; border:.6pt solid var(--line)">
+</div>
+
+<h3>A 90-day calendar</h3>
+<table>
+  <thead><tr><th style="width:62pt">Week</th><th>Milestone</th><th style="width:120pt">Owner</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Policy agreed; managed settings and telemetry live</td><td>Engineering lead, platform</td></tr>
+    <tr><td>2</td><td>Baseline captured; pilot group chosen</td><td>Engineering lead</td></tr>
+    <tr><td>3</td><td>Pilot starts; shared CLAUDE.md and PR template merged</td><td>Pilot reviewers</td></tr>
+    <tr><td>4–6</td><td>Weekly reviews; rules move into hooks or settings</td><td>Platform, pilot reviewers</td></tr>
+    <tr><td>7–8</td><td>Assessment checkpoint: skills and delivery</td><td>Assessor, engineering lead</td></tr>
+    <tr><td>9</td><td>Decision: expand, adjust or pause</td><td>CTO / head of engineering</td></tr>
+    <tr><td>10–13</td><td>Next cohort; rollout by repository and role</td><td>Engineering lead, L&amp;D</td></tr>
+  </tbody>
+</table>
+
+<div class="pb"></div>
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Rollout Playbook<br>Roles · Mistakes · Proof</div>
+</div>
+
+<h2 id="roles" style="margin-top:0">Who owns what</h2>
+<table>
+  <thead><tr><th style="width:110pt">Role</th><th>Responsible for</th></tr></thead>
+  <tbody>
+    <tr><td><b>CTO / head of engineering</b></td><td>Approves the policy, makes the day-60 decision</td></tr>
+    <tr><td><b>Engineering lead</b></td><td>Runs the pilot, the weekly review and the baseline</td></tr>
+    <tr><td><b>Platform team</b></td><td>Managed settings, permissions, hooks and telemetry</td></tr>
+    <tr><td><b>Security</b></td><td>Reviews the policy, secrets handling and repository scope</td></tr>
+    <tr><td><b>L&amp;D / People</b></td><td>Training plan, assessment logistics, credential records</td></tr>
+  </tbody>
+</table>
+
+<h2>Five common mistakes</h2>
+<ol>
+  <li><b>Buying seats and calling it adoption.</b> Usage shows who opened the tool, not who uses it well.</li>
+  <li><b>Measuring lines of code.</b> The NBER data show code volume grows far faster than releases.<span class="cite">[7]</span></li>
+  <li><b>Skipping the baseline.</b> Without one, every result is a guess.</li>
+  <li><b>Letting each team invent its own rules.</b> Shared settings, one CLAUDE.md and one review standard prevent drift.</li>
+  <li><b>Deciding on how the pilot felt.</b> METR's developers felt faster while measuring slower.<span class="cite">[6]</span></li>
+</ol>
+
+<h2>Proof from real cohorts</h2>
+<p>Sthuthi has certified <b>405 employees</b> on Claude Code across four organisations, including a client that booked a second cohort after the first.</p>
+<div class="logos">
+  <div><img src="img/shelvey-ai-logo.png" alt="ShelVey AI"></div>
+  <div><img src="img/amro-agentic-ai-logo.png" alt="Amro Agentic AI"></div>
+  <div><img src="img/kenect-ai.svg" alt="Kenect AI"></div>
+  <div><img src="img/the-payzon-logo.png" alt="The Payzon"></div>
+</div>
+<blockquote>"We saw immediate uplift in developer velocity and code quality right out of Batch 1, which made expanding the certification to our remaining core teams an easy decision."<cite>Marcus Vance · Vice President of Engineering, The Payzon</cite></blockquote>
+<p class="small muted">Excerpt from an approved testimonial. Full case studies: <a href="https://sthuthi-tech.com/case-studies?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=proof-case-studies">sthuthi-tech.com/case-studies</a></p>
+
+<div class="pb"></div>
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Rollout Playbook<br>Next step · Sources</div>
+</div>
+
+<div class="card dark" style="display:grid; grid-template-columns: 1fr 96pt; gap:14pt; align-items:center">
+  <div>
+    <div class="kicker">Run the checkpoint with us</div>
+    <h2 style="margin:4pt 0 6pt">An independent, proctored skills check for your pilot.</h2>
+    <p style="margin:0 0 6pt">Sthuthi's Claude Code certification is built for the day-60 checkpoint: cohort training, then a proctored task in a live repository reviewed by a human assessor, and a credential with a verifiable ID for every pass. Open to any company; no partner status needed.</p>
+    <p class="mono small" style="margin:0"><a href="https://sthuthi-tech.com/certifications/claude-code?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=cta-link">sthuthi-tech.com/certifications/claude-code</a></p><div class="nextlinks"><a href="https://sthuthi-tech.com/contact?reason=book-track&track=Claude%20Code&utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=cta-book-a-scoping-call">Book a scoping call</a><a href="https://sthuthi-tech.com/blog/claude-code-review-checklist?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=cta-claude-code-review-checklist">Claude Code review checklist</a><a href="https://sthuthi-tech.com/blog/measure-claude-code-impact?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=cta-how-to-measure-impact">How to measure impact</a><a href="https://sthuthi-tech.com/case-studies?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=cta-client-case-studies">Client case studies</a></div>
+  </div>
+  <a class="qrbox" href="https://sthuthi-tech.com/contact?reason=book-track&track=Claude%20Code&utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=rollout-playbook&utm_content=cta-qr"><img src="img/qr-playbook-cta.png" alt="QR code"><span>Scan to book a call</span></a>
+</div>
+
+<h3 id="sources">Sources</h3>
+<ol class="sources">
+  <li>Anthropic, "Best practices for Claude Code." <a href="https://code.claude.com/docs/en/best-practices">https://code.claude.com/docs/en/best-practices</a></li>
+  <li>Anthropic, "Settings files and precedence." <a href="https://code.claude.com/docs/en/settings">https://code.claude.com/docs/en/settings</a></li>
+  <li>Anthropic, "Configure permissions." <a href="https://code.claude.com/docs/en/permissions">https://code.claude.com/docs/en/permissions</a></li>
+  <li>Anthropic, "Security" (team security best practices). <a href="https://code.claude.com/docs/en/security">https://code.claude.com/docs/en/security</a></li>
+  <li>Google Cloud, "Announcing the 2025 DORA Report" (September 2025). <a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report">https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report</a></li>
+  <li>METR, "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity" (10 July 2025). <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/</a></li>
+  <li>Demirer, M., Musolff, L. and Yang, L., "Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools," NBER Working Paper 35275 (May 2026, revised September 2026). <a href="https://www.nber.org/papers/w35275">https://www.nber.org/papers/w35275</a></li>
+  <li>Anthropic, "Monitoring usage" (OpenTelemetry). <a href="https://code.claude.com/docs/en/monitoring-usage">https://code.claude.com/docs/en/monitoring-usage</a></li>
+</ol>
+<p class="foot-note">Sources checked 6 October 2026. Phase timings, roles and decision rules are Sthuthi Technologies' recommendations, not Anthropic guidance. Claude Code features change often; confirm details against Anthropic's current documentation. Sthuthi Technologies is independent and not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Client names, logos and quotation used with written permission. © 2026 Sthuthi Technologies. Free to share unmodified with attribution.</p>
+
+</body>
+</html>

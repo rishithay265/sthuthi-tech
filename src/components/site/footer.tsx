@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom"
+import { InstagramLogo } from "@phosphor-icons/react"
 import { LogoMark } from "@/components/site/logo-mark"
 import { TRACKS } from "@/lib/site-data"
+import { INSTAGRAM_HANDLE, INSTAGRAM_URL } from "@/lib/social"
 
 const COLUMNS = [
   {
@@ -24,6 +26,7 @@ const COLUMNS = [
       { label: "Clients", to: "/clients" },
       { label: "Case studies", to: "/case-studies" },
       { label: "Blog", to: "/blog" },
+      { label: "Free resources", to: "/resources" },
       { label: "Contact", to: "/contact" },
     ],
   },
@@ -53,6 +56,16 @@ export function Footer() {
               Enterprise training and certification for the AI tools your
               engineers already have open.
             </p>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Sthuthi Technologies on Instagram"
+              className="mt-5 inline-flex items-center gap-2 text-[13px] text-foreground/80 transition-colors hover:text-brand-orange"
+            >
+              <InstagramLogo weight="bold" className="size-4" />
+              {INSTAGRAM_HANDLE}
+            </a>
           </div>
 
           {COLUMNS.map((col) => (

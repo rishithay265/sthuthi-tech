@@ -1,4 +1,5 @@
 import { Seo, SITE_URL } from "@/lib/seo"
+import { CEO, INSTAGRAM_URL } from "@/lib/social"
 import { Hero } from "@/components/site/hero"
 import { HowItWorks } from "@/components/site/how-it-works"
 import { Programs } from "@/components/site/programs"
@@ -29,6 +30,14 @@ export function HomePage() {
             description:
               "Training and independent, proctored certification for AI coding and productivity tools such as Claude Code, Codex, Microsoft Copilot, Gemini and Cursor, for engineering teams and students.",
             knowsAbout: ["Claude Code certification", "AI coding tool training", "AI tool proficiency assessment"],
+            sameAs: [INSTAGRAM_URL],
+            founder: {
+              "@type": "Person",
+              "@id": `${SITE_URL}/about#shalini-tomar`,
+              name: CEO.name,
+              jobTitle: CEO.title,
+              sameAs: [CEO.linkedin],
+            },
           },
           {
             "@context": "https://schema.org",

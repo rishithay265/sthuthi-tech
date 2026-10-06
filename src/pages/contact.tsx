@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from "react"
 import { useSearchParams } from "react-router-dom"
-import { CheckCircle, WarningCircle } from "@phosphor-icons/react"
+import { CheckCircle, InstagramLogo, WarningCircle } from "@phosphor-icons/react"
 import { Seo, SITE_URL } from "@/lib/seo"
 import { PageHeader } from "@/components/site/page-header"
 import { Reveal } from "@/components/site/reveal"
@@ -10,6 +10,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { NativeSelect, NativeSelectOption } from "@/components/ui/native-select"
 import { trackEvent } from "@/lib/analytics"
+import { INSTAGRAM_HANDLE, INSTAGRAM_URL } from "@/lib/social"
 
 const REASONS = [
   { value: "book-track", label: "Book a published track" },
@@ -70,6 +71,7 @@ export function ContactPage() {
           "@context": "https://schema.org",
           "@type": "ContactPage",
           url: `${SITE_URL}/contact`,
+          about: { "@id": `${SITE_URL}/#organization` },
         }}
       />
       <PageHeader
@@ -173,6 +175,19 @@ export function ContactPage() {
               </form>
             </Reveal>
           )}
+
+          <p className="mt-10 flex flex-wrap items-center gap-2 border-t border-border pt-6 text-[13px] text-muted-foreground">
+            Prefer a quick message? Find us on Instagram:
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 font-semibold text-brand-orange"
+            >
+              <InstagramLogo weight="bold" className="size-4" />
+              {INSTAGRAM_HANDLE}
+            </a>
+          </p>
         </div>
       </section>
     </>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Claude Code Review Checklist · Sthuthi Technologies</title>
+<link rel="stylesheet" href="brand.css">
+<style>pre{font-size:7.2pt;line-height:1.42;padding:6pt 10pt;margin:4pt 0 8pt} h2{margin-top:10pt} .card.dark{padding:9pt 12pt}</style>
+<style>
+  .hero { display: grid; grid-template-columns: 1fr 92pt; gap: 14pt; align-items: end; margin-bottom: 8pt; }
+  .hero img { width: 92pt; border-radius: 0; }
+  .lede { font-size: 10.4pt; color: var(--ink); }
+  .why td:first-child { width: 120pt; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=review-checklist&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Free resource · October 2026<br>Claude Code · Review</div>
+</div>
+
+<div class="hero">
+  <div>
+    <div class="kicker">Checklist</div>
+    <h1>Claude Code<br>Review Checklist</h1>
+    <p class="lede" style="margin-top:8pt">Ten checks to run before you approve a change written with Claude Code: scope, evidence, tests, root cause, dependencies, permissions and configuration, security, the real diff, and whether you can explain it.</p>
+  </div>
+  <img src="img/claude-code-logo.png" alt="Claude Code">
+</div>
+
+<table>
+  <thead><tr><th>#</th><th style="width:18pt">✓</th><th style="width:150pt">Check</th><th>What to look for</th></tr></thead>
+  <tbody>
+    <tr><td class="n">1</td><td class="box"><span></span></td><td><b>Scope</b></td><td>Every changed file belongs to the task you asked for. Read the file list before any code.</td></tr>
+    <tr><td class="n">2</td><td class="box"><span></span></td><td><b>No drive-by changes</b></td><td>No unrelated refactors, renames or formatting churn that make the change harder to review and revert.</td></tr>
+    <tr><td class="n">3</td><td class="box"><span></span></td><td><b>Evidence, not reassurance</b></td><td>You've seen the actual test, build or lint output, not just a statement that it passed.</td></tr>
+    <tr><td class="n">4</td><td class="box"><span></span></td><td><b>Tests weren't weakened</b></td><td>No tests deleted, skipped, loosened or rewritten to expect the wrong value.</td></tr>
+    <tr><td class="n">5</td><td class="box"><span></span></td><td><b>Root cause</b></td><td>The fix addresses the cause, not just the symptom or the error message.</td></tr>
+    <tr><td class="n">6</td><td class="box"><span></span></td><td><b>Dependencies</b></td><td>Any new package, version change or lockfile change was a deliberate choice: maintained, licensed acceptably, not already covered by an existing library.</td></tr>
+    <tr><td class="n">7</td><td class="box"><span></span></td><td><b>Permissions and configuration</b></td><td>No unexpected changes to <code>.claude/settings.json</code>, <code>CLAUDE.md</code>, <code>.mcp.json</code>, CI workflows, deployment config or anything handling secrets.</td></tr>
+    <tr><td class="n">8</td><td class="box"><span></span></td><td><b>Security</b></td><td>Untrusted input is traced to where it's used; no string-built queries or commands; no keys or tokens in the diff.</td></tr>
+    <tr><td class="n">9</td><td class="box"><span></span></td><td><b>The real diff</b></td><td>You reviewed <code>git diff</code>, including changes made by shell commands, scripts or generators, not only the agent's summary.</td></tr>
+    <tr><td class="n">10</td><td class="box"><span></span></td><td><b>You can explain it</b></td><td>You could walk a colleague through every change, and why it's safe, without asking the agent.</td></tr>
+  </tbody>
+</table>
+
+<div class="card accent">
+  <h3 style="margin-top:0">How to use it</h3>
+  <p style="margin:0">Run checks 1 and 2 before reading any code, 3 to 5 while reading the tests and logic, 6 to 8 on the files listed, and 9 and 10 last. Paste the <a href="#template">pull-request template on page 3</a> into your repository so it appears on every agent-written pull request.</p>
+</div>
+
+<div class="pb"></div>
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=review-checklist&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Review Checklist<br>Why each check matters</div>
+</div>
+
+<div class="grid2" style="grid-template-columns: 1fr 120pt; align-items:start">
+<div>
+<h2 style="margin-top:0">Why each check matters</h2>
+
+<h3>Scope comes first (checks 1–2)</h3>
+<p>Agents often tidy nearby code, rename things or reformat files they opened. Anthropic's own suggested review prompt asks a reviewer to confirm that "nothing outside the task's scope changed."<span class="cite">[1]</span> For multi-file work, plan mode lets Claude explore and propose a plan before it edits anything, so you can compare the diff against the plan.<span class="cite">[1]</span></p>
+
+<h3>Evidence beats reassurance (checks 3–5)</h3>
+<p>Anthropic's guidance is to give Claude a check it can run, such as tests, a build or a linter, and to have it "show evidence rather than asserting success."<span class="cite">[1]</span> Its example prompts also ask Claude to "address the root cause, don't suppress the error."<span class="cite">[1]</span></p>
+
+<h3>Dependencies are decisions (check 6)</h3>
+<p>If you don't want new packages, say so in the task. Anthropic's own example prompt reads: "build from scratch without libraries other than the ones already used in the codebase."<span class="cite">[1]</span></p>
+</div>
+<img src="img/sthuthi-guide-reviewing.jpg" alt="" style="width:120pt; background:#000; margin-top:4pt">
+</div>
+
+<h3>Configuration changes what happens next time (check 7)</h3>
+<p>Anthropic's security guidance says you're responsible for reviewing proposed code and commands before approval, and recommends that you "verify proposed changes to critical files."<span class="cite">[2]</span> It also notes that reviewing <code>.mcp.json</code> doesn't show every MCP server a session can load, because servers can also be configured outside the repository.<span class="cite">[2]</span></p>
+
+<h3>Security still needs a person (check 8)</h3>
+<div class="grid3">
+  <div class="card"><div class="stat">45%</div><p class="small" style="margin:4pt 0 0">of AI-generated code samples failed security tests and introduced OWASP Top 10 vulnerabilities<span class="cite">[4]</span></p></div>
+  <div class="card"><div class="stat">72%</div><p class="small" style="margin:4pt 0 0">security failure rate for Java, the worst of the four languages tested (Python 38%, JavaScript 43%, C# 45%)<span class="cite">[4]</span></p></div>
+  <div class="card"><div class="stat">86%</div><p class="small" style="margin:4pt 0 0">of relevant samples failed to defend against cross-site scripting (CWE-80)<span class="cite">[4]</span></p></div>
+</div>
+<p class="small muted">Veracode, 2025 GenAI Code Security Report (30 July 2025), testing over 100 large language models across Java, Python, C# and JavaScript.</p>
+
+<h3>The summary isn't the change (check 9)</h3>
+<p>Claude Code's checkpoints "only track changes made through Claude's file editing tools," so edits made by Bash commands or external processes aren't captured, and Anthropic notes checkpoints aren't a replacement for git.<span class="cite">[1]</span> Review the version-controlled diff.</p>
+
+
+
+<div class="pb"></div>
+<div class="band">
+  <a href="https://sthuthi-tech.com/?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=review-checklist&utm_content=header-logo"><img src="img/logo-light.png" alt="Sthuthi Technologies"></a>
+  <div class="tag">Claude Code Review Checklist<br>Pull request template</div>
+</div>
+
+<h2 style="margin-top:0">Tools that help</h2>
+<ul>
+  <li><b>A fresh-context reviewer.</b> Anthropic recommends having a subagent review the diff in a fresh context, or running the bundled <code>/code-review</code> skill. It also warns that a reviewer asked to find gaps will usually report some, so ask it to flag only issues that affect correctness or the stated requirements.<span class="cite">[1]</span></li>
+  <li><b><code>/security-review</code></b> runs an on-demand security pass over the changes on your current branch.<span class="cite">[2]</span></li>
+  <li><b>Hooks for non-negotiables.</b> Anthropic describes hooks as deterministic, unlike CLAUDE.md instructions, which are advisory, so use them for checks that must run every time.<span class="cite">[1]</span></li>
+  <li><b>Permissions decided in advance.</b> Allowlists, permission modes and sandboxing limit what the agent can do before review is needed.<span class="cite">[3]</span></li>
+</ul>
+<h2 id="template">Copy into your pull request template</h2>
+<p>Save as <code>.github/pull_request_template.md</code> (GitHub) or your platform's equivalent. An editable copy ships with this checklist.</p>
+<pre>## Agent-written change review
+- [ ] Every changed file is in scope for this task
+- [ ] No unrelated refactors, renames or formatting churn
+- [ ] I saw test/build/lint output (not just "tests pass")
+- [ ] No tests were deleted, skipped or loosened
+- [ ] The fix addresses the root cause
+- [ ] New or changed dependencies were intended
+- [ ] No unexpected changes to .claude/, CLAUDE.md, .mcp.json, CI or secrets
+- [ ] Untrusted input is handled; no keys or tokens in the diff
+- [ ] I reviewed git diff, including shell-made changes
+- [ ] I can explain every change without asking the agent</pre>
+
+<div class="card dark" style="display:grid; grid-template-columns: 1fr 96pt; gap:14pt; align-items:center">
+  <div>
+    <div class="kicker">Sthuthi Technologies</div>
+    <h2 style="margin:4pt 0 6pt">Know who on your team actually does this.</h2>
+    <p style="margin:0 0 6pt">A checklist only works if people apply it under time pressure. Our Claude Code certification ends in a proctored task in a live repository: the engineer directs Claude Code through a scoped change and explains their review of the diff to a human assessor before it merges. Every pass carries a verifiable credential ID.</p>
+    <p class="mono small" style="margin:0"><a href="https://sthuthi-tech.com/certifications/claude-code?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=review-checklist&utm_content=cta-link">sthuthi-tech.com/certifications/claude-code</a></p><div class="nextlinks"><a href="https://sthuthi-tech.com/contact?reason=book-track&track=Claude%20Code&utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=review-checklist&utm_content=cta-book-a-scoping-call">Book a scoping call</a><a href="https://sthuthi-tech.com/blog/claude-code-review-checklist?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=review-checklist&utm_content=cta-read-the-checklist-online">Read the checklist online</a><a href="https://sthuthi-tech.com/blog/claude-code-rollout-playbook?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=review-checklist&utm_content=cta-90-day-rollout-playbook">90-day rollout playbook</a><a href="https://sthuthi-tech.com/case-studies?utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=review-checklist&utm_content=cta-client-case-studies">Client case studies</a></div>
+  </div>
+  <a class="qrbox" href="https://sthuthi-tech.com/contact?reason=book-track&track=Claude%20Code&utm_source=sthuthi-pdf&utm_medium=resource&utm_campaign=review-checklist&utm_content=cta-qr"><img src="img/qr-checklist-cta.png" alt="QR code"><span>Scan to book a call</span></a>
+</div>
+
+<h3>Sources</h3>
+<ol class="sources">
+  <li>Anthropic, "Best practices for Claude Code." <a href="https://code.claude.com/docs/en/best-practices">https://code.claude.com/docs/en/best-practices</a></li>
+  <li>Anthropic, "Security" (Claude Code documentation). <a href="https://code.claude.com/docs/en/security">https://code.claude.com/docs/en/security</a></li>
+  <li>Anthropic, "Configure permissions" (Claude Code documentation). <a href="https://code.claude.com/docs/en/permissions">https://code.claude.com/docs/en/permissions</a></li>
+  <li>Veracode, "We Asked 100+ AI Models to Write Code. Here's How Many Failed Security Tests" (2025 GenAI Code Security Report, 30 July 2025). <a href="https://www.veracode.com/blog/genai-code-security-report/">https://www.veracode.com/blog/genai-code-security-report/</a></li>
+</ol>
+<p class="foot-note">Sources checked 6 October 2026; Claude Code changes often, so confirm against Anthropic's current docs. Sthuthi Technologies is independent and not affiliated with Anthropic. Claude and Claude Code are trademarks of Anthropic. © 2026 Sthuthi Technologies.</p>
+
+</body>
+</html>
