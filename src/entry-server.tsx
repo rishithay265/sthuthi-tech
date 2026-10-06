@@ -20,6 +20,7 @@ export function getRoutes(): string[] {
     "/about",
     "/clients",
     ...CLIENTS.map((c) => `/clients/${c.slug}`),
+    "/case-studies",
     ...CASE_STUDIES.map((c) => `/case-studies/${c.slug}`),
     "/contact",
     "/blog",

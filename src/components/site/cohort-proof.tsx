@@ -23,8 +23,8 @@ export function CohortProof() {
                 See the clients
               </Link>{" "}
               or{" "}
-              <Link to="/case-studies/the-payzon" className="font-semibold text-foreground underline underline-offset-4">
-                read the Payzon case study
+              <Link to="/case-studies" className="font-semibold text-foreground underline underline-offset-4">
+                read the case studies
               </Link>
               .
             </p>

@@ -1,5 +1,5 @@
 import { Link, Navigate, useParams } from "react-router-dom"
-import { ArrowRight, CheckCircle, Quotes } from "@phosphor-icons/react"
+import { ArrowRight, CheckCircle, Info, Quotes } from "@phosphor-icons/react"
 import { Seo, SITE_URL } from "@/lib/seo"
 import { PageHeader } from "@/components/site/page-header"
 import { Reveal } from "@/components/site/reveal"
@@ -41,7 +41,7 @@ export function CaseStudyPage() {
             "@type": "BreadcrumbList",
             itemListElement: [
               { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-              { "@type": "ListItem", position: 2, name: "Clients", item: `${SITE_URL}/clients` },
+              { "@type": "ListItem", position: 2, name: "Case studies", item: `${SITE_URL}/case-studies` },
               { "@type": "ListItem", position: 3, name: `${study.clientName} case study`, item: `${SITE_URL}${path}` },
             ],
           },
@@ -76,6 +76,16 @@ export function CaseStudyPage() {
         </div>
       </section>
 
+      {study.disclosure && (
+        <section className="border-b border-border py-8">
+          <div className="mx-auto flex max-w-4xl gap-3 px-5 sm:px-8">
+            <Info weight="duotone" className="mt-0.5 size-5 shrink-0 text-brand-orange" />
+            <p className="text-[14px] leading-relaxed text-muted-foreground">{study.disclosure}</p>
+          </div>
+        </section>
+      )}
+
+      {study.quote?.confirmed && (
       <section className="border-b border-border py-12 sm:py-16">
         <div className="mx-auto max-w-4xl px-5 sm:px-8">
           <Reveal className="border-l-2 border-brand-orange pl-6">
@@ -89,6 +99,7 @@ export function CaseStudyPage() {
           </Reveal>
         </div>
       </section>
+      )}
 
       <section className="border-b border-border py-12 sm:py-16">
         <div className="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-2">
@@ -109,6 +120,12 @@ export function CaseStudyPage() {
               </Link>
               .
             </p>
+            <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">Focus</p>
+            <ul className="mt-3 list-disc space-y-1.5 pl-5 text-[14px] leading-relaxed text-muted-foreground">
+              {study.focus.map((f) => (
+                <li key={f}>{f}</li>
+              ))}
+            </ul>
           </Reveal>
           <Reveal delayMs={60}>
             <h2 className="font-heading text-2xl font-extrabold tracking-tight">When</h2>
@@ -133,19 +150,23 @@ export function CaseStudyPage() {
       <section className="border-b border-border py-12 sm:py-16">
         <div className="mx-auto max-w-4xl px-5 sm:px-8">
           <Reveal>
-            <h2 className="font-heading text-2xl font-extrabold tracking-tight">What changed, according to Payzon</h2>
-            <ul className="mt-5 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-muted-foreground">
-              {study.results.map((r) => (
-                <li key={r}>{r}</li>
-              ))}
-            </ul>
-            <p className="mt-4 text-[13px] text-muted-foreground">{study.resultsNote}</p>
-            <h2 className="mt-10 font-heading text-2xl font-extrabold tracking-tight">Why they came back</h2>
-            <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">{study.whyReturned}</p>
+            <h2 className="font-heading text-2xl font-extrabold tracking-tight">{study.outcome.heading}</h2>
+            {study.outcome.paragraphs.map((p) => (
+              <p key={p.slice(0, 40)} className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
+                {p}
+              </p>
+            ))}
+            {study.outcome.note && <p className="mt-4 text-[13px] text-muted-foreground">{study.outcome.note}</p>}
+            <h2 className="mt-10 font-heading text-2xl font-extrabold tracking-tight">{study.cohortNote.heading}</h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">{study.cohortNote.text}</p>
             <p className="mt-8 text-[13px] text-muted-foreground">{study.excluded}</p>
             <div className="mt-8 flex flex-wrap gap-6">
               <Link to="/certifications/claude-code" className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-orange">
                 See the Claude Code track
+                <ArrowRight weight="bold" className="size-3.5" />
+              </Link>
+              <Link to="/case-studies" className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-muted-foreground hover:text-foreground">
+                All case studies
                 <ArrowRight weight="bold" className="size-3.5" />
               </Link>
               <Link to={`/clients/${study.clientSlug}`} className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-muted-foreground hover:text-foreground">
