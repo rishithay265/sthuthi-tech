@@ -76,7 +76,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         "A 35% reduction in code review turnaround times on active payment gateway microservices, within 30 days of the first cohort finishing.",
         "A measurable rise in test coverage across the same services.",
       ],
-      note: "These results were measured and reported by The Payzon. Sthuthi did not run the measurement, and results depend on each team's starting point.",
+      note: "These results were reported to us by The Payzon, which authorised their publication. Sthuthi did not run the measurement, and results depend on each team's starting point.",
     },
     cohortNote: {
       heading: "Why they came back",
@@ -95,16 +95,16 @@ export const CASE_STUDIES: CaseStudy[] = [
     slug: "kenect-ai",
     order: 3,
     clientSlug: "kenect-ai",
-    clientName: "Kenect AI",
+    clientName: "Kenect AI (Kenect, LLC)",
     logo: "kenect-ai.svg",
     url: "https://kenectai.com",
-    sector: "Automotive · Dealership software",
+    sector: "Automotive · AI for dealerships",
     metaTitle: "Kenect AI: 129 Employees Certified on Claude Code in One Cohort",
     metaDescription:
       "How Kenect AI certified 129 engineers on Claude Code in a single cohort, focused on consistent, engineer-led use across established repositories and integrations.",
     headline: "Kenect AI certified 129 employees on Claude Code in a single cohort.",
     summary:
-      "Kenect AI, which builds agentic operations software for automotive dealerships, put 129 engineers through the Practitioner level of Sthuthi's Claude Code track in one cohort. At that size, the aim was consistent engineering behaviour across teams rather than each team adopting Claude Code its own way.",
+      "Kenect AI (Kenect, LLC), an AI platform for automotive dealerships, put 129 engineers through the Practitioner level of Sthuthi's Claude Code track in one cohort. At that size, the aim was consistent engineering behaviour across teams rather than each team adopting Claude Code its own way.",
     stats: [
       { value: "129", label: "employees certified" },
       { value: "1", label: "consolidated cohort" },
