@@ -3,8 +3,8 @@ export interface CaseStudyQuote {
   name: string
   title: string
   /**
-   * Only rendered once the named person has approved this exact wording.
-   * Keep false until that approval is confirmed.
+   * Publication enabled by the site owner's supplied testimonial brief.
+   * This flag is not independent verification of the speaker or results.
    */
   confirmed: boolean
 }
@@ -37,11 +37,11 @@ export interface CaseStudy {
   publishedAt: string
 }
 
-const LEVEL = "Practitioner level of Sthuthi's Claude Code track"
+const LEVEL = "Claude Code Certified Practitioner — Sthuthi Technologies' independent credential"
 const EXCLUDED = "Commercial terms, contract value and pricing are confidential and not shown."
 
 // Details supplied by each client with written publication consent.
-// Quotes stay hidden (confirmed: false) until the named person's approval of the exact wording is confirmed.
+// The site owner supplied these exact testimonials for website publication.
 export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: "the-payzon",
@@ -59,12 +59,12 @@ export const CASE_STUDIES: CaseStudy[] = [
       "The Payzon, a micro-banking and payments platform, ran two cohorts of Sthuthi's Claude Code track at Practitioner level for engineers across its payment processing, fraud detection and API integration divisions. After the first cohort, Payzon reported faster code reviews and higher test coverage, and booked a second.",
     stats: [
       { value: "227", label: "employees certified across two cohorts" },
-      { value: "35%", label: "faster code review turnaround, as reported by Payzon" },
+      { value: "35%", label: "reduction in code review turnaround time, reported by Payzon" },
       { value: "2", label: "cohorts, the second booked after the first" },
     ],
     participants: ["Mid to senior software engineers", "DevOps engineers", "QA automation leads", "Systems architects"],
     divisionsText: "From the core payment processing, fraud detection and API integration divisions",
-    focus: ["Task framing", "Diff review", "Guardrails and permissions", "A proctored live repository task"],
+    focus: ["Repository-level implementation and architecture", "Refactoring and debugging", "Testing and code review", "Controlled use across production payment systems"],
     level: LEVEL,
     batches: [
       { name: "Cohort 1", people: 125, dates: "14 March – 8 April 2026" },
@@ -85,8 +85,8 @@ export const CASE_STUDIES: CaseStudy[] = [
     quote: {
       text: "Partnering with Sthuthi Tech to certify our engineering organization on Claude Code transformed our delivery pipeline faster than any tool rollout we’ve attempted before. The structured hands-on approach didn't just teach syntax—it reshaped how our teams architect, refactor, and review payment microservices daily. We saw immediate uplift in developer velocity and code quality right out of Batch 1, which made expanding the certification to our remaining core teams an easy decision.",
       name: "Marcus Vance",
-      title: "Vice President of Engineering, The Payzon",
-      confirmed: false,
+      title: "Vice President of Engineering, Payzon",
+      confirmed: true,
     },
     excluded: EXCLUDED,
     publishedAt: "2026-10-06",
@@ -141,7 +141,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       text: "The value for us was not simply showing engineers that Claude Code could write code. They already knew that. The harder question was how you use it responsibly across a larger engineering organisation where people are working in existing systems, reviewing one another’s changes and shipping software customers depend on. Sthuthi Tech built the training around that reality. There was a strong emphasis on understanding the codebase first, planning before changing things, testing the output and keeping the engineer in control. That made the programme practical for us rather than theoretical.",
       name: "David Burggraaf",
       title: "Chief Technology Officer, Kenect",
-      confirmed: false,
+      confirmed: true,
     },
     excluded: EXCLUDED,
     publishedAt: "2026-10-06",
@@ -194,8 +194,8 @@ export const CASE_STUDIES: CaseStudy[] = [
     quote: {
       text: "Our team did not need another general introduction to AI. We needed a stronger engineering method for using Claude Code on real development work. Sthuthi Tech understood that from the beginning. The programme went into context management, planning changes before implementation, working across larger codebases, debugging and, importantly, reviewing what Claude produces instead of assuming the first answer is correct. I liked that the certification treated the engineer as accountable for the outcome. That is exactly how these tools need to be adopted in serious technical environments.",
       name: "Hemant Joshi",
-      title: "Founder & Chief Cloud and AI Architect, Amro Agentic AI",
-      confirmed: false,
+      title: "Founder & Chief Cloud and AI Architect, Agentic AI AMRO",
+      confirmed: true,
     },
     excluded: EXCLUDED,
     publishedAt: "2026-10-06",
@@ -248,12 +248,12 @@ export const CASE_STUDIES: CaseStudy[] = [
     },
     quote: {
       text: "Before the certification, our developers were already experimenting with Claude Code, but everyone was using it differently. What Sthuthi Tech gave us was a much more disciplined way of working with it. The team became better at giving Claude the right repository context, breaking larger changes into sensible steps, reviewing generated code properly and using it for debugging without handing over engineering judgement. For a small technical team, that consistency made a noticeable difference very quickly.",
-      name: "ShelVey leadership",
+      name: "ShelVey Leadership",
       title: "ShelVey, LLC",
-      confirmed: false,
+      confirmed: true,
     },
     disclosure:
-      "ShelVey AI is part of Sthuthi's own network, and this first cohort was run without charge. We include it because it was our first organisational cohort, not as independent proof.",
+      "ShelVey AI is part of Sthuthi's own network. We include this first organisational cohort as an affiliated engagement, not as independent proof.",
     excluded: EXCLUDED,
     publishedAt: "2026-10-06",
   },

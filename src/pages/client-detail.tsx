@@ -5,6 +5,7 @@ import { PageHeader } from "@/components/site/page-header"
 import { Reveal } from "@/components/site/reveal"
 import { LogoTile } from "@/components/site/logo-tile"
 import { ClosingCta } from "@/components/site/closing-cta"
+import { ClientTestimonial } from "@/components/site/client-testimonials"
 import { Button } from "@/components/ui/button"
 import { CLIENTS } from "@/lib/site-data"
 import { getCaseStudyForClient } from "@/lib/case-studies"
@@ -97,6 +98,14 @@ export function ClientDetailPage() {
           />
         </div>
       </PageHeader>
+      {caseStudy && (
+        <section aria-label={`${client.name} programme testimonial`} className="border-b border-border py-12 sm:py-16">
+          <div className="mx-auto max-w-6xl px-5 sm:px-8">
+            <h2 className="mb-6 font-heading text-2xl font-bold tracking-tight">Their Claude Code cohort</h2>
+            <ClientTestimonial study={caseStudy} />
+          </div>
+        </section>
+      )}
 
       <section className="border-b border-border py-16 sm:py-20">
         <div className="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_0.9fr]">
@@ -113,9 +122,8 @@ export function ClientDetailPage() {
               ))}
             </ul>
             <p className="mt-6 text-[13px] leading-relaxed text-muted-foreground">
-              Drawn from {hostname}'s own site, not from {client.name}'s engagement with us — we
-              don't publish which track a client ran, their individual cohort size, or outcomes
-              without their separate sign-off.
+              Company highlights are drawn from {hostname}'s own site. The cohort details and testimonial
+              above are supplied for publication; commercial terms and pricing remain confidential.
             </p>
           </div>
 

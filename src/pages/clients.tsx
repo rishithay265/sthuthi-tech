@@ -19,7 +19,7 @@ export function ClientsPage() {
       <PageHeader
         kicker="On record"
         title="Who's run a cohort with us."
-        description="Listed with the organisation's consent. We publish the combined number of people trained across all clients, but not per-client cohort sizes, pass rates, or internal feedback without separate sign-off."
+        description="Four organisations, 405 employees certified on Claude Code. Read the supplied client testimonials, cohort sizes, training dates and case studies. Commercial terms and pricing remain confidential."
       />
 
       <section className="py-16 sm:py-20">
@@ -52,6 +52,11 @@ export function ClientsPage() {
                     <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">
                       {client.description}
                     </p>
+                    {getCaseStudyForClient(client.slug) && (
+                      <p className="mt-4 text-sm font-semibold">
+                        {getCaseStudyForClient(client.slug)!.batches.reduce((total, batch) => total + batch.people, 0)} employees certified on Claude Code
+                      </p>
+                    )}
                   </div>
 
                   <div className="flex items-center justify-between border-t border-border pt-4 font-mono text-[10px] uppercase tracking-[0.12em] text-muted-foreground">
@@ -64,11 +69,9 @@ export function ClientsPage() {
           </div>
 
           <Reveal delayMs={CLIENTS.length * 60} className="mt-10 max-w-2xl text-[13px] leading-relaxed text-muted-foreground">
-            Company descriptions above are drawn from each organisation's own
-            site, not from their engagement with us — we don't publish which
-            track a client ran, their individual cohort size, or outcomes
-            without their separate sign-off. Ask on the contact page below if you need a
-            fuller reference.
+            Company descriptions are drawn from each organisation's own site. Programme details and
+            testimonials are published from the supplied client brief. Reported outcomes are attributed
+            to the client, and are not guarantees. Commercial arrangements remain private.
           </Reveal>
         </div>
       </section>

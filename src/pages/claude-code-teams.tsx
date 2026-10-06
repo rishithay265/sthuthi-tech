@@ -2,6 +2,8 @@ import { Link } from "react-router-dom"
 import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle, GraduationCap } from "@phosphor-icons/react"
 import { Seo, SITE_URL } from "@/lib/seo"
 import { PageHeader } from "@/components/site/page-header"
+import { ClientTestimonial } from "@/components/site/client-testimonials"
+import { getCaseStudyForClient } from "@/lib/case-studies"
 import { ProgrammeIllustration } from "@/components/site/programme-illustration"
 import { claudeProgrammeImages } from "@/lib/claude-programme-images"
 import { Reveal } from "@/components/site/reveal"
@@ -12,6 +14,7 @@ import { Button } from "@/components/ui/button"
 import { trackEvent } from "@/lib/analytics"
 
 const CONTACT = "/contact?reason=book-track&track=Claude%20Code"
+const PAYZON_STUDY = getCaseStudyForClient("the-payzon")
 
 const PROBLEMS = [
   {
@@ -179,6 +182,16 @@ export function ClaudeCodeTeamsPage() {
       </PageHeader>
 
       <CohortProof />
+      {PAYZON_STUDY && (
+        <section aria-labelledby="team-testimonial-heading" className="border-b border-border py-16 sm:py-20">
+          <div className="mx-auto max-w-6xl px-5 sm:px-8">
+            <h2 id="team-testimonial-heading" className="mb-8 font-heading text-3xl font-extrabold tracking-tight sm:text-4xl">
+              Why Payzon booked a second cohort.
+            </h2>
+            <ClientTestimonial study={PAYZON_STUDY} />
+          </div>
+        </section>
+      )}
 
       <section className="border-b border-border py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">

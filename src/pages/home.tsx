@@ -4,6 +4,7 @@ import { HowItWorks } from "@/components/site/how-it-works"
 import { Programs } from "@/components/site/programs"
 import { ClaudeCodePaths } from "@/components/site/claude-code-paths"
 import { ClientsSection } from "@/components/site/clients-section"
+import { ClientTestimonials } from "@/components/site/client-testimonials"
 import { CertificateShowcase } from "@/components/site/certificate-showcase"
 import { CustomCertification } from "@/components/site/custom-certification"
 import { LatestFromBlog } from "@/components/site/latest-from-blog"
@@ -44,6 +45,7 @@ export function HomePage() {
       <HowItWorks />
       <Programs />
       <ClaudeCodePaths />
+      <ClientTestimonials />
       <CertificateShowcase />
       <CustomCertification />
       <LatestFromBlog />

@@ -1,11 +1,11 @@
 import { Link } from "react-router-dom"
 import { CLIENTS } from "@/lib/site-data"
+import { CASE_STUDIES } from "@/lib/case-studies"
 import { LogoTile } from "@/components/site/logo-tile"
 import { Reveal } from "@/components/site/reveal"
 
-// Sum of people trained across the four client cohorts (17 + 32 + 129 + 227).
-// Headcounts are published as a total only, never per client.
-const TRAINED_TOTAL = 405
+const TRAINED_TOTAL = CASE_STUDIES.reduce((total, study) =>
+  total + study.batches.reduce((count, batch) => count + batch.people, 0), 0)
 
 export function CohortProof() {
   return (
@@ -17,7 +17,7 @@ export function CohortProof() {
               {TRAINED_TOTAL}
             </p>
             <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">
-              people trained across {CLIENTS.length} organisations, including one client that came back for a
+              employees certified on Claude Code across {CLIENTS.length} organisations, including one client that came back for a
               second batch.{" "}
               <Link to="/clients" className="font-semibold text-foreground underline underline-offset-4">
                 See the clients
