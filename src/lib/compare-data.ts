@@ -10,6 +10,8 @@ export interface CompareSection {
 }
 
 export interface CompareTable {
+  /** Optional H2 shown above the table */
+  heading?: string
   caption?: string
   headers: string[]
   rows: string[][]
@@ -269,15 +271,16 @@ export const COMPARE_PAGES: ComparePage[] = [
     related: [
       { to: "/compare/claude-code-certification-alternatives", label: "All Claude Code certification alternatives" },
       { to: "/blog/claude-certified-developer-foundations", label: "Claude Certified Developer (CCDV-F) exam guide" },
+      { to: "/blog/claude-code-certification", label: "Why the Claude Partner Network gates Anthropic's exams" },
       { to: "/blog/should-companies-certify-claude-code-teams", label: "Should companies certify their Claude Code teams?" },
     ],
     sources: [PEARSON, PARTNER_ACADEMY, PARTNER_BADGE, ANTHROPIC_FREE, ANTHROPIC_IN_ACTION],
   },
   {
     slug: "assessed-certification-vs-claude-code-workshops",
-    metaTitle: "Claude Code Workshops vs Assessed Certification for Teams",
+    metaTitle: "Claude Code Workshop or Certification? What Each One Proves",
     metaDescription:
-      "Should your team do a Claude Code workshop or an assessed certification? How training providers like claudeworkshop.com and claudeimplementation.com compare with Sthuthi's proctored, repository-based track.",
+      "A one-day Claude Code workshop builds momentum. A proctored assessment builds evidence. When to book which, and the cost and outcome of each.",
     kicker: "Compare · Workshops vs certification",
     h1: "Claude Code workshops vs assessed certification.",
     tldr:
@@ -288,6 +291,7 @@ export const COMPARE_PAGES: ComparePage[] = [
       rows: [
         ["What it is", "Hands-on training for engineering teams (claudeworkshop.com, claudeimplementation.com)", "Cohort training plus a proctored assessment"],
         ["Format", "Onsite, virtual or offsite. claudeimplementation.com lists a 2-day bootcamp for up to 12 developers", "Instructor-led cohort plus async modules"],
+        ["Duration", "A day or two; claudeimplementation.com lists a 2-day bootcamp", "Typically a 2 to 4 week cohort"],
         ["Ends with", "Not stated on the pages we checked", "A live repository task reviewed by a human assessor"],
         ["Credential", "Not stated on the pages we checked", "Credential with a verifiable ID"],
         ["Price", "Not published on the pages we checked", "Quoted per cohort"],
@@ -338,16 +342,16 @@ export const COMPARE_PAGES: ComparePage[] = [
     ],
     related: [
       { to: "/compare/claude-code-certification-alternatives", label: "All Claude Code certification alternatives" },
-      { to: "/certifications/claude-code", label: "The Claude Code track for teams" },
+      { to: "/certifications/claude-code", label: "Assessed Claude Code certification for teams" },
       { to: "/blog/should-companies-certify-claude-code-teams", label: "Should companies certify their Claude Code teams?" },
     ],
     sources: [CLAUDE_WORKSHOP, CLAUDE_IMPLEMENTATION],
   },
   {
     slug: "claude-code-certificates-vs-proctored-assessment",
-    metaTitle: "Claude Code Course Certificates vs a Proctored Assessment",
+    metaTitle: "Claude Code Certificate: What It Proves (and What It Can't)",
     metaDescription:
-      "What a Coursera or Udemy Claude Code certificate shows compared with a proctored, human-reviewed assessment: who each suits, what they cost and what a recruiter or client can rely on.",
+      "Coursera and Udemy Claude Code certificates prove you finished a course. Here's what an employer can and can't read from one, and what to add.",
     kicker: "Compare · Certificates vs assessment",
     h1: "Claude Code course certificates vs a proctored assessment.",
     tldr:
@@ -384,6 +388,18 @@ export const COMPARE_PAGES: ComparePage[] = [
           "It costs more and takes longer, and it's sold to organisations rather than individuals. If you're a learner, start with a course. If you're an employer or institution, ask what you need to rely on.",
         ],
       },
+      {
+        heading: "What each credential proves",
+        paragraphs: [
+          "Read a credential by what was checked, not by its name. Here's what each common type does and doesn't show an employer:",
+        ],
+        bullets: [
+          "Completion certificate (Udemy and most course platforms): the course was finished. No graded work, no proctor, no review of real work.",
+          "Graded course certificate (Coursera's Vanderbilt course): assignments were submitted and graded. Not proctored, and not done in the holder's own repository.",
+          "Vendor exam (Anthropic's CCDV-F): knowledge of the platform under proctored conditions. Not a hands-on task, and only open to partner organisations.",
+          "Proctored task with human review (Sthuthi): the holder directed the tool through a real task while observed, and an assessor reviewed their decisions. Carries a credential ID an employer can verify with us.",
+        ],
+      },
     ],
     bestFor: [
       { who: "A course certificate fits if", points: ["You're an individual learner", "You want a flexible, low-cost start", "A completion record is enough"] },
@@ -410,27 +426,29 @@ export const COMPARE_PAGES: ComparePage[] = [
       { to: "/compare/claude-code-certification-alternatives", label: "All Claude Code certification alternatives" },
       { to: "/compare/claude-code-courses-for-students", label: "Claude Code courses for students compared" },
       { to: "/blog/claude-code-certification-class-of-2027", label: "Will certification help the Class of 2027?" },
+      { to: "/certifications/claude-code-students", label: "Claude Code Foundations for students" },
     ],
     sources: [COURSERA],
   },
   {
     slug: "claude-code-courses-for-students",
-    metaTitle: "Claude Code Courses and Certificates for Students Compared",
+    metaTitle: "Claude Code Courses for Students: 5 Routes, Ranked by Proof",
     metaDescription:
-      "Free Anthropic courses, Coursera's Vanderbilt course, the Anthropic and CodePath college partnership, Anthropic's exams and Sthuthi's Foundations programme: what each offers students and what they can prove.",
+      "Free Anthropic courses, Coursera's Vanderbilt course, the CodePath partnership, Anthropic exams or an assessed programme: 5 student routes, ranked by proof.",
     kicker: "Compare · For students",
     h1: "Claude Code courses for students, compared.",
     tldr:
       "Students have good free options to learn Claude Code, and a few ways to show what they've learned. Anthropic's free courses teach the tool. Coursera's Vanderbilt course adds graded assignments and a certificate. CodePath puts Claude Code inside partner college courses. Anthropic's exams are partner-gated. Our Foundations programme is for institutions that want an assessed credential for a whole batch.",
     table: {
-      caption: "Facts checked against each provider's own page on 6 October 2026.",
-      headers: ["Route", "What it gives a student", "Access", "Assessed?"],
+      heading: "Claude Code courses compared: free, paid and assessed",
+      caption: "Facts checked against each provider's own page on 6 October 2026. Proof strength is our judgment of how much a recruiter can rely on the result.",
+      headers: ["Route", "What it gives a student", "Access", "Assessed?", "Proof strength"],
       rows: [
-        ["Anthropic Claude Code 101 and Claude Code in Action", "Learn the tool, workflows, CLAUDE.md, subagents, skills, MCP and hooks", "Free, open to anyone", "Course quiz, no proctor"],
-        ["Coursera, Vanderbilt University", "About 5 hours, shareable certificate", "Free to enrol; certificate is paid; needs a paid Claude Code subscription", "Two graded assignments"],
-        ["Anthropic and CodePath", "Claude Code used in AI engineering courses, including open-source work", "Through CodePath courses at partner colleges", "Coursework; Howard University offers credit"],
-        ["Anthropic CCDV-F exam", "Official developer credential", "Claude Partner Network organisations only", "Proctored exam"],
-        ["Sthuthi Foundations programme", "Foundations-level Claude Code skills and an assessed credential", "Through colleges and universities, in batches", "Lighter, scenario-based assessed task"],
+        ["Anthropic Claude Code 101 and Claude Code in Action", "Learn the tool, workflows, CLAUDE.md, subagents, skills, MCP and hooks", "Free, open to anyone", "Course quiz, no proctor", "Low: shows learning, not skill"],
+        ["Coursera, Vanderbilt University", "About 5 hours, shareable certificate", "Free to enrol; certificate is paid; needs a paid Claude Code subscription", "Two graded assignments", "Low to medium: graded work, no proctor"],
+        ["Anthropic and CodePath", "Claude Code used in AI engineering courses, including open-source work", "Through CodePath courses at partner colleges", "Coursework; Howard University offers credit", "Medium: academic coursework and credit"],
+        ["Anthropic CCDV-F exam", "Official developer credential", "Claude Partner Network organisations only", "Proctored exam", "High, but rarely open to students"],
+        ["Sthuthi Foundations programme", "Foundations-level Claude Code skills and an assessed credential", "Through colleges and universities, in batches", "Lighter, scenario-based assessed task", "Medium to high: assessed task, verifiable ID"],
       ],
     },
     sections: [

@@ -15,8 +15,8 @@ export function HomePage() {
   return (
     <>
       <Seo
-        title="Claude Code & AI Tool Certification | Sthuthi Technologies"
-        description="Proctored, verifiable AI-tool certification for engineering teams and students: Claude Code, Codex, Microsoft Copilot, Gemini, Cursor and custom tools."
+        title="AI Tool Certification for Engineering Teams | Sthuthi Technologies"
+        description="Train your engineers on the AI tools they already have open, then prove it: a proctored in-tool task, human review and a credential ID anyone can verify."
         path="/"
         structuredData={[
           {
@@ -28,7 +28,7 @@ export function HomePage() {
             url: SITE_URL,
             logo: `${SITE_URL}/brand/logo-mark-round.png`,
             description:
-              "Training and independent, proctored certification for AI coding and productivity tools such as Claude Code, Codex, Microsoft Copilot, Gemini and Cursor, for engineering teams and students.",
+              "Training and independent, proctored certification for AI coding and productivity tools such as Claude Code, Codex, GitHub Copilot, Gemini and Cursor, for engineering teams and students.",
             knowsAbout: ["Claude Code certification", "AI coding tool training", "AI tool proficiency assessment"],
             sameAs: [INSTAGRAM_URL],
             founder: {

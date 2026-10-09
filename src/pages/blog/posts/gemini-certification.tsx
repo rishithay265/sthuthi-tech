@@ -22,6 +22,25 @@ export function GeminiCertificationPost() {
         free K-12 educator badge).
       </p>
 
+      <div className="my-8 border border-border bg-card p-5">
+        <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-brand-orange">
+          Which "Gemini certification" do you mean? · Checked 9 October 2026
+        </p>
+        <ul className="mt-3 list-disc space-y-2 pl-5 text-[15px]">
+          <li>
+            <strong>For teachers:</strong> Gemini Certified Educator, a free, unproctored badge for classroom use.
+          </li>
+          <li>
+            <strong>For business and Workspace users:</strong> Google Cloud's Generative AI Leader exam ($99, proctored,
+            90 minutes) and Workspace with Gemini training. These cover generative AI broadly, not Gemini as a coding tool.
+          </li>
+          <li>
+            <strong>For developers:</strong> there's no Gemini-specific exam that tests how you use it on real code or
+            multimodal work.
+          </li>
+        </ul>
+      </div>
+
       <h2>The one real proctored exam: Generative AI Leader (GAIL)</h2>
       <p>
         Google Cloud's{" "}
@@ -157,13 +176,13 @@ export function GeminiCertificationPost() {
         is narrow and relevant but gated to Claude Partner Network
         members.{" "}
         <Link
-          to="/blog/microsoft-copilot-certification"
+          to="/blog/github-copilot-certification"
           className="text-brand-orange underline underline-offset-4"
         >
-          Microsoft's Copilot certifications
+          GitHub's Copilot certification (GH-300)
         </Link>{" "}
-        are open to the public but scoped to IT administration or generic
-        office scenarios. Google's version is open to the public too, but
+        is open to the public but tests knowledge of the tool, not judgment
+        on real code. Google's version is open to the public too, but
         splits the difference in a different way: the one exam broad
         enough to matter (GAIL) barely touches Gemini as a working tool,
         and the one exam actually named after Gemini is built for
@@ -204,7 +223,7 @@ export function GeminiCertificationPost() {
         >
           full list of published tracks
         </Link>{" "}
-        — Claude Code, Codex, Microsoft Copilot, and Cursor are covered the
+        — Claude Code, Codex, GitHub Copilot, and Cursor are covered the
         same way — or{" "}
         <Link
           to="/contact"

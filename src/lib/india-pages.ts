@@ -29,9 +29,9 @@ const ANTHROPIC_PARTNERS = {
 export const INDIA_PAGES: IndiaPage[] = [
   {
     slug: "engineering-colleges",
-    metaTitle: "Claude Code Certification for Engineering Colleges in India",
+    metaTitle: "AI Certification for Engineering Students in India (Class of 2027)",
     metaDescription:
-      "A Foundations-level Claude Code programme for Indian engineering colleges and placement cells: taught in batches, assessed, with a verifiable credential. Run from India on IST.",
+      "85% of Indian employers prefer graduates with GenAI skills (HirePro 2026). A verifiable Claude Code credential for the 2027 batch, run with placement cells.",
     kicker: "India · Engineering colleges",
     h1: "Claude Code certification for engineering colleges in India.",
     intro:
@@ -70,6 +70,20 @@ export const INDIA_PAGES: IndiaPage[] = [
         ],
       },
       {
+        heading: "An AI training program your placement cell can actually show",
+        paragraphs: [
+          "Most AI courses leave a placement cell with an attendance list. This programme leaves you with evidence: every student who passes gets a credential with a unique ID that a recruiter can check with us, and you get a batch report of who completed, who passed and each credential ID.",
+          "We plan the batch around your timetable, not ours. Live sessions run on IST in slots agreed with your department, with self-paced modules in between, so the programme fits alongside regular classes. Batch sizes are agreed with you; our company cohorts so far have ranged from 17 to 227 people.",
+          "Colleges that track value-added courses and placement support for NAAC or NIRF submissions can use the batch report and verified credentials as supporting records. We'll share a sample certificate and batch report on the scoping call.",
+        ],
+        bullets: [
+          "A batch report with completions, passes and credential IDs",
+          "Sessions scheduled around your academic calendar",
+          "A sample certificate before you commit",
+          "One point of contact for the Training and Placement Officer",
+        ],
+      },
+      {
         heading: "What it is, and what it isn't",
         paragraphs: [
           "It's an independent credential from Sthuthi Technologies, not an Anthropic certification, and it doesn't guarantee a job or a salary. It works best alongside a real project and strong programming fundamentals.",
@@ -91,6 +105,16 @@ export const INDIA_PAGES: IndiaPage[] = [
         question: "Which students is it for?",
         answer:
           "Computer science and engineering students who write or review code, ideally in their final or pre-final year so the credential is ready for placement season.",
+      },
+      {
+        question: "Will it fit our timetable?",
+        answer:
+          "Yes. Live sessions are scheduled on IST in slots agreed with your department, with self-paced modules in between, and we avoid exam weeks and placement drives.",
+      },
+      {
+        question: "What does the placement cell receive?",
+        answer:
+          "A batch report listing completions, passes and each student's credential ID, plus the credentials themselves, which recruiters can verify with us.",
       },
       {
         question: "Can students enrol individually?",
@@ -183,7 +207,8 @@ export const INDIA_PAGES: IndiaPage[] = [
       secondary: { label: "See the team programme", to: "/certifications/claude-code" },
     },
     related: [
-      { to: "/certifications/claude-code", label: "The Claude Code track for teams" },
+      { to: "/certifications/claude-code", label: "Corporate Claude Code training for teams" },
+      { to: "/india", label: "Claude Code certification in India" },
       { to: "/case-studies", label: "Client case studies" },
       { to: "/compare/sthuthi-vs-anthropic-claude-certification", label: "Sthuthi vs Anthropic's certification" },
     ],

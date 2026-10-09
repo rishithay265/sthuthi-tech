@@ -80,6 +80,36 @@ export function VibeCodingTaxPost() {
         are.
       </p>
 
+      <h2>The vibe coding tax, itemised</h2>
+      <div className="my-6 overflow-x-auto">
+        <table className="blog-table min-w-[560px]">
+          <thead>
+            <tr><th>Cost</th><th>Symptom</th><th>Fix</th></tr>
+          </thead>
+          <tbody>
+            {[
+              ["Maintenance debt", "Code nobody on the team can explain, slower changes later", "Require the author to explain every change before merge"],
+              ["Security risk", "Injection flaws, leaked secrets, unvetted dependencies", "A review checklist that targets the usual AI failure modes"],
+              ["Review load", "Bigger diffs landing faster than reviewers can read them", "Smaller scoped tasks and one review standard for all agent work"],
+              ["False confidence", "Usage dashboards look great while quality slips", "Measure delivery and quality against a baseline, not usage"],
+            ].map(([cost, symptom, fix]) => (
+              <tr key={cost}>
+                <td className="font-semibold text-foreground">{cost}</td>
+                <td>{symptom}</td>
+                <td>{fix}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        To see whether the tax is shrinking, track it: our guide to{" "}
+        <Link to="/blog/measure-claude-code-impact" className="text-brand-orange underline underline-offset-4">
+          measuring AI coding productivity
+        </Link>{" "}
+        shows which numbers to watch.
+      </p>
+
       <h2>The alternative to a policy memo</h2>
       <BlogImage imageKey="vibe-coding-tax/02-maintenance-task" />
       <p>

@@ -227,7 +227,9 @@ export function UsageVsProficiencyPost() {
       </p>
       <p>
         For a practical measurement setup, see{" "}
-        <Link to="/blog/measure-claude-code-impact" className="text-brand-orange underline underline-offset-4">how to measure Claude Code impact</Link>.
+        <Link to="/blog/measure-claude-code-impact" className="text-brand-orange underline underline-offset-4">how to measure Claude Code impact</Link>. To measure proficiency
+        rather than usage, see how an{" "}
+        <Link to="/ai-skills-assessment" className="text-brand-orange underline underline-offset-4">AI skills assessment for employees</Link> works.
       </p>
     </>
   )

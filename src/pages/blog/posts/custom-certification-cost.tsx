@@ -103,7 +103,7 @@ export function CustomCertificationCostPost() {
             published track
           </Link>{" "}
           already exists for the mainstream tool you're using — Claude Code,
-          Codex, Microsoft Copilot, Gemini, Cursor — and whether it's open to
+          Codex, GitHub Copilot, Gemini, Cursor — and whether it's open to
           any company or gated behind a partner network you're not in. A
           gated program isn't really an option; an open one usually beats
           building your own.
@@ -199,13 +199,18 @@ export function CustomCertificationCostPost() {
         <Link to="/certifications" className="text-brand-orange underline underline-offset-4">
           full list of tracks
         </Link>{" "}
-        covers Claude Code, Codex, Microsoft Copilot, Gemini, and Cursor —
+        covers Claude Code, Codex, GitHub Copilot, Gemini, and Cursor —
         and either way, if you're still not sure which side of the line
         you're on,{" "}
         <Link to="/contact" className="text-brand-orange underline underline-offset-4">
           ask us
         </Link>{" "}
-        before committing to either.
+        before committing to either. For a side-by-side view of published
+        routes, see{" "}
+        <Link to="/blog/claude-code-certification" className="text-brand-orange underline underline-offset-4">
+          what Claude Code certification costs in 2026
+        </Link>
+        .
       </p>
     </>
   )

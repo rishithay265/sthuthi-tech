@@ -15,10 +15,180 @@ export interface BlogPostMeta {
 
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
-    slug: "claude-code-rollout-playbook",
-    title: "Claude Code rollout playbook: a 90-day plan for engineering teams",
+    slug: "claude-code-best-practices",
+    title: "Claude Code Best Practices for Teams, From Our Assessors",
     description:
-      "Roll out Claude Code in 90 days: prepare guardrails and a baseline, pilot with 10\u201320 engineers, run an assessment checkpoint at day 60, then expand. Based on Anthropic's docs, DORA and METR.",
+      "Nine Claude Code best practices for engineering teams, from framing the task to reviewing the diff and staying accountable, grounded in Anthropic's docs.",
+    pillar: "Tool-Specific Playbooks",
+    publishedAt: "2026-10-09",
+    readingMinutes: 9,
+    faq: [
+      {
+        question: "What are the Claude Code best practices for teams?",
+        answer:
+          "Frame the task clearly, explore and plan before editing, give Claude a check it can run, keep a short shared CLAUDE.md in git, set permissions before running unattended, review the real diff for scope creep, check common security failures, manage context, and stay accountable for every change.",
+      },
+      {
+        question: "Should I always use plan mode in Claude Code?",
+        answer:
+          "No. Anthropic recommends planning when the approach is uncertain or the change spans several files, and skipping it for small changes you could describe in one sentence.",
+      },
+      {
+        question: "What should go in CLAUDE.md?",
+        answer:
+          "Things Claude can't work out from the code: build and test commands, style rules that differ from defaults, repository conventions and known gotchas. Keep it short, because Anthropic warns that bloated files get ignored.",
+      },
+      {
+        question: "How do teams make Claude Code use consistent?",
+        answer:
+          "Shared project rules in git, one review standard for every agent-written diff, a staged rollout with a baseline, and an assessment of who applies the practices under real conditions.",
+      },
+    ],
+  },
+  {
+    slug: "claude-certified-architect",
+    title: "Claude Certified Architect: Is It Worth It for Engineers?",
+    description:
+      "What the Claude Certified Architect exam covers, who it's for, and whether it shows you can ship with Claude Code. Straight answers before you book it.",
+    pillar: "Tool-Specific Playbooks",
+    publishedAt: "2026-10-09",
+    readingMinutes: 7,
+    faq: [
+      {
+        question: "What is the Claude Certified Architect exam?",
+        answer:
+          "Anthropic's architect certification, in two levels: Foundations (CCAR-F), launched in March 2026, and Professional (CCAR-P). Both are proctored by Pearson VUE and booked through the Claude Partner Network.",
+      },
+      {
+        question: "How hard is the Claude Certified Architect exam?",
+        answer:
+          "Foundations uses scenario-based questions that test practical judgment, and Anthropic recommends six months of hands-on work across the Claude API, Agent SDK, Claude Code and MCP. Professional recommends 3+ years in systems architecture as well.",
+      },
+      {
+        question: "What's the difference between Foundations and Professional?",
+        answer:
+          "Foundations covers five domains, from agentic architecture to context management, through production scenarios. Professional has 63 items across seven broader domains, including governance, evaluation and stakeholder communication, and costs $175.",
+      },
+      {
+        question: "How much does the Claude Certified Architect exam cost?",
+        answer:
+          "Professional costs $175 per attempt according to Anthropic's exam guide. Foundations is reported at $125 per attempt by prep providers citing Anthropic's July 2026 guide.",
+      },
+      {
+        question: "Is the Claude Certified Architect worth it?",
+        answer:
+          "Yes for people at Claude partner firms who design Claude systems for clients. Less so for engineers outside the partner network, or for teams that need to know how engineers work with Claude Code in their own repositories.",
+      },
+    ],
+  },
+  {
+    slug: "claude-certifications-explained",
+    title: "Claude Certification in 2026: Every Anthropic Exam Explained",
+    description:
+      "CCAR-F, CCDV-F and the rest of Anthropic's Claude exams: format, cost, eligibility and which one your role needs. Checked against Anthropic's own pages.",
+    pillar: "Tool-Specific Playbooks",
+    publishedAt: "2026-10-09",
+    readingMinutes: 9,
+    faq: [
+      {
+        question: "What certifications does Anthropic offer?",
+        answer:
+          "Four proctored exams: Claude Certified Associate \u2013 Foundations (CCAO-F), Claude Certified Developer \u2013 Foundations (CCDV-F), Claude Certified Architect \u2013 Foundations (CCAR-F) and Claude Certified Architect \u2013 Professional (CCAR-P).",
+      },
+      {
+        question: "Which Claude certification should I take first?",
+        answer:
+          "Non-developers should start with CCAO-F, engineers building on the Claude API with CCDV-F, and architects designing Claude systems with CCAR-F before moving on to CCAR-P.",
+      },
+      {
+        question: "How much do Anthropic certifications cost?",
+        answer:
+          "As of October 2026: $99 for CCAO-F, $125 for CCDV-F and CCAR-F, and $175 for CCAR-P, per attempt. Partner-tier discounts may apply at checkout.",
+      },
+      {
+        question: "Can anyone take the Claude exams?",
+        answer:
+          "No. Pearson VUE states certification is open to organisations in the Claude Partner Network, with registration through the Anthropic Partner Academy. Membership is free for organisations bringing Claude to market.",
+      },
+      {
+        question: "How long are Claude certifications valid?",
+        answer:
+          "12 months. Anthropic's guides describe a free, non-proctored renewal assessment if you renew on time.",
+      },
+    ],
+  },
+  {
+    slug: "claude-code-vs-github-copilot-for-teams",
+    title: "Claude Code vs GitHub Copilot: Agent or Pair Programmer?",
+    description:
+      "Claude Code drives whole tasks; GitHub Copilot pairs inside your editor. Which fits your team's workflow, review process and budget, and can they coexist?",
+    pillar: "Tool-Specific Playbooks",
+    publishedAt: "2026-10-09",
+    readingMinutes: 8,
+    faq: [
+      {
+        question: "Is Claude Code better than GitHub Copilot?",
+        answer:
+          "They started from different jobs. GitHub Copilot began as a pair programmer that helps while an engineer types; Claude Code began as an agent that takes on whole tasks. The better choice depends on whether your team needs inline help, task hand-offs, or both.",
+      },
+      {
+        question: "Can I use Claude in GitHub Copilot?",
+        answer:
+          "Yes. GitHub's documentation says Copilot Business and Enterprise organisations can enable Anthropic's Claude as a third-party coding agent on GitHub. The feature was in public preview as of October 2026.",
+      },
+      {
+        question: "Which is cheaper for a team?",
+        answer:
+          "At list price on 9 October 2026, GitHub Copilot Business was $19 per seat per month and a Claude Team standard seat was $20 per month billed annually. Both meter heavy agent use, so compare cost after a pilot.",
+      },
+      {
+        question: "What's the difference between an agent and autocomplete?",
+        answer:
+          "Autocomplete and chat suggest code while the engineer types, and the engineer decides each time. An agent works on a whole task across several files and returns a diff, which someone then has to review properly.",
+      },
+      {
+        question: "Should we switch from Copilot to Claude Code?",
+        answer:
+          "Usually not as a first step. Add agent work alongside Copilot for a pilot group, measure what ships and what breaks, then decide.",
+      },
+    ],
+  },
+  {
+    slug: "cursor-vs-claude-code-for-teams",
+    title: "Cursor vs Claude Code for Teams: Which One to Standardise On",
+    description:
+      "Editor-first or agent-first? How Cursor and Claude Code differ for a team on review load, governance and cost, and when running both makes sense.",
+    pillar: "Tool-Specific Playbooks",
+    publishedAt: "2026-10-09",
+    readingMinutes: 8,
+    faq: [
+      {
+        question: "Is Cursor better than Claude Code for a team?",
+        answer:
+          "Neither is better for every team. Cursor suits teams that work inside one editor and want to switch between model providers. Claude Code suits teams that work across the terminal, several IDEs and CI and have standardised on Anthropic's models.",
+      },
+      {
+        question: "Can you use Claude Code inside Cursor?",
+        answer:
+          "Yes. Anthropic publishes a Claude Code extension for Cursor, so engineers can keep Cursor as their editor and run Claude Code inside it.",
+      },
+      {
+        question: "Which is cheaper for a team, Cursor or Claude Code?",
+        answer:
+          "At list price on 9 October 2026, Cursor Teams was $40 per user per month and a Claude Team standard seat was $20 per month billed annually or $25 monthly. Both meter heavy usage, so the real cost depends on how much work engineers hand to the agent.",
+      },
+      {
+        question: "Should my team use both Cursor and Claude Code?",
+        answer:
+          "It can make sense when different groups work differently. Keep one set of shared project instructions, one review standard for every agent-written diff, and check after a month whether both subscriptions are being used.",
+      },
+    ],
+  },
+  {
+    slug: "claude-code-rollout-playbook",
+    title: "Claude Code Rollout Plan: A 90-Day Playbook for Eng Teams",
+    description:
+      "Prepare, pilot, assess, expand. A 90-day Claude Code rollout plan for engineering teams, with a day-60 assessment checkpoint before you scale.",
     pillar: "Building the Business Case",
     publishedAt: "2026-10-06",
     readingMinutes: 8,
@@ -42,9 +212,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: "measure-claude-code-impact",
-    title: "How to measure Claude Code impact: metrics that show shipped value",
+    title: "How to Measure AI Coding Productivity Without Vanity Metrics",
     description:
-      "Measure Claude Code impact across usage and cost, delivery and quality, against a baseline. Which OpenTelemetry metrics Claude Code exports, what to pair them with, and why lines of code mislead.",
+      "Usage dashboards say people use AI. They don't say anything shipped. The delivery, quality and cost metrics that show real AI coding productivity.",
     pillar: "Usage Isn't Proficiency",
     publishedAt: "2026-10-06",
     readingMinutes: 7,
@@ -68,9 +238,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: "cursor-vs-claude-code-vs-codex-for-teams",
-    title: "Cursor vs Claude Code vs Codex for teams: how to choose and standardise",
+    title: "Claude Code vs Codex vs Cursor: Pick One for Your Team",
     description:
-      "Cursor vs Claude Code vs Codex for engineering teams: where each runs, which models, project instructions, extensibility and admin controls, plus how to standardise review if you use more than one.",
+      "Three coding agents, one standard. Compare Claude Code, OpenAI Codex and Cursor on workflow fit, model strategy and governance before you buy seats.",
     pillar: "Tool-Specific Playbooks",
     publishedAt: "2026-10-06",
     readingMinutes: 8,
@@ -94,9 +264,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: "claude-code-review-checklist",
-    title: "Claude Code review checklist: how to review an agent-written diff before you merge",
+    title: "How to Review AI-Generated Code Before You Hit Merge",
     description:
-      "A 10-point Claude Code review checklist for scope, evidence, tests, dependencies, permissions, security and the real git diff, based on Anthropic's own guidance. Copy it into your PR template.",
+      "AI wrote the diff; you own the outcome. A practical review checklist for agent-written code: scope, tests, permissions and the bugs that look fine.",
     pillar: "The Vibe Coding Tax",
     publishedAt: "2026-10-06",
     readingMinutes: 8,
@@ -125,9 +295,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: "claude-certified-developer-foundations",
-    title: "Claude Certified Developer (CCDV-F): format, domains, cost and what it doesn't test",
+    title: "Claude Certified Developer (CCDV-F): What It Won't Test",
     description:
-      "Anthropic's CCDV-F exam: 53 items, 120 minutes, $125, a 720 pass mark and 12-month validity. Who can book it, the eight domains, how to prepare, and why Claude Code is only 3.1% of it.",
+      "The CCDV-F checks Claude API and ecosystem knowledge. It doesn't watch you ship in a repo. Format, domains, cost, and the gap your team should close.",
     pillar: "Tool-Specific Playbooks",
     publishedAt: "2026-10-06",
     readingMinutes: 7,
@@ -223,18 +393,18 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: "vibe-coding-tax",
-    title: "The vibe coding tax: what unmeasured AI usage is actually costing engineering teams",
+    title: "Vibe Coding Risks: The Hidden Tax on Your Engineering Team",
     description:
-      "Technical debt is up sharply since AI coding tools went mainstream. Here's what's driving it, and why letting a team loose on Claude Code or Copilot isn't the same as knowing they're good at it.",
+      "Vibe coding ships fast and breaks quietly. The maintenance, security and review costs teams pay later, and how to keep the speed without the tax.",
     pillar: "The Vibe Coding Tax",
     publishedAt: "2026-09-18",
     readingMinutes: 7,
   },
   {
     slug: "claude-code-certification",
-    title: "Is there a Claude Code certification? Here's what actually exists",
+    title: "Is There a Claude Code Certification? Yes, With a Catch",
     description:
-      "Anthropic does have an official Claude certification that covers Claude Code — but it's gated to Claude Partner Network member organizations. Here's what's actually available, and what to test for if you just need your own team checked.",
+      "Anthropic's CCDV-F exists, but it's gated to Claude Partner Network firms. What that means for you, the free alternatives, and what to test instead.",
     pillar: "Tool-Specific Playbooks",
     publishedAt: "2026-09-18",
     readingMinutes: 8,
@@ -262,28 +432,43 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     ],
   },
   {
-    slug: "microsoft-copilot-certification",
-    title: "Is there a Microsoft Copilot certification? Yes — here's what it actually checks",
+    slug: "github-copilot-certification",
+    title: "GitHub Copilot Certification (GH-300): What It Really Tests",
     description:
-      "Microsoft's Copilot certifications are real and open to the public, unlike some AI vendors' partner-gated programs. But they test IT administration or generic office scenarios, not whether your team handles your actual work well with Copilot.",
+      "Microsoft's GH-300 GitHub Copilot certification checks features and responsible use. Exam format, cost, and what it can't show about real codebase skill.",
     pillar: "Tool-Specific Playbooks",
-    publishedAt: "2026-09-18",
+    publishedAt: "2026-10-09",
     readingMinutes: 7,
     faq: [
       {
-        question: "Is there an official Microsoft Copilot certification?",
+        question: "Is there a GitHub Copilot certification?",
         answer:
-          "Yes. Microsoft 365 Certified: Copilot and Agent Administration Fundamentals (exam AB-900) is a proctored certification, and Microsoft Applied Skills offers lab-based credentials like \"Streamline business workflows with AI chat\" for Microsoft 365 Copilot.",
+          "Yes. GitHub's official certification is the GitHub Copilot exam (GH-300), a proctored, intermediate-level exam scheduled through Pearson VUE on Microsoft Learn and open to the public.",
       },
       {
-        question: "Do you need to be a Microsoft partner to take it?",
+        question: "What is the GH-300 exam?",
         answer:
-          "No. Unlike some other AI vendors' certification programs, Microsoft's Copilot certifications are open to the public — AB-900 is scheduled through Pearson VUE, and Applied Skills assessments run directly on Microsoft Learn.",
+          "GH-300 is GitHub's Copilot certification exam. It checks knowledge of Copilot's features, responsible use, data handling, prompt engineering and privacy settings, with 100 minutes to complete it.",
       },
       {
-        question: "Does passing AB-900 prove someone can use Copilot well day-to-day?",
+        question: "How much does GH-300 cost?",
         answer:
-          "No. AB-900 is scoped to IT administration — supporting, securing, and governing an AI-enabled Microsoft 365 environment — not to whether an employee drafts good documents, emails, or analysis with Copilot in their actual job.",
+          "Microsoft prices GH-300 by the country or region where the exam is proctored, so check the Microsoft Learn certification page for your location.",
+      },
+      {
+        question: "How do I prepare for GitHub Copilot certification?",
+        answer:
+          "Use Microsoft's GH-300 study guide, the GitHub Copilot Fundamentals learning paths and the free practice assessment on Microsoft Learn, and spend real time using Copilot in your editor.",
+      },
+      {
+        question: "Is GitHub Copilot certification worth it?",
+        answer:
+          "For an individual developer it's a recognised, public credential. For a team it checks knowledge of the tool, not how engineers judge Copilot's suggestions on your own code, so many companies add a practical assessment.",
+      },
+      {
+        question: "Is Microsoft 365 Copilot certification the same thing?",
+        answer:
+          "No. Microsoft 365 Copilot works in Word, Outlook, Excel and Teams and has separate credentials, such as the AB-900 administration exam. GH-300 is for GitHub Copilot, the coding assistant.",
       },
     ],
   },
@@ -310,9 +495,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: "ai-code-vulnerabilities",
-    title: "45% of AI-generated code has an OWASP vulnerability — is anyone checking yours?",
+    title: "AI-Generated Code Security Risks: 45% Had an OWASP Flaw",
     description:
-      "Veracode found 45% of AI-generated code fails OWASP security tests, unchanged in 2026. Here's what the data means for your AI code review process.",
+      "Veracode found security flaws in 45% of AI-generated code samples. The risks that show up most, and how review and least-privilege setups catch them.",
     pillar: "The Vibe Coding Tax",
     publishedAt: "2026-09-18",
     readingMinutes: 8,
@@ -363,9 +548,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: "codex-certification",
-    title: "Is there an OpenAI Codex certification? Here's what actually exists",
+    title: "Is There an OpenAI Codex Certification? What Exists in 2026",
     description:
-      "OpenAI has no official proctored Codex certification. Its one certification program is employer-pilot only and covers general ChatGPT use, not coding.",
+      "OpenAI has no proctored Codex certification, only webinars and quiz badges. What's on offer, and how teams test Codex skill in CI before they trust it.",
     pillar: "Tool-Specific Playbooks",
     publishedAt: "2026-09-18",
     readingMinutes: 5,
@@ -389,9 +574,9 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: "cursor-certification",
-    title: "Is there a Cursor certification? No — here's what Anysphere actually offers",
+    title: "Is There a Cursor Certification? No. Here's What Counts",
     description:
-      "Cursor has no official certification for developers. It has free tutorials, workshops, and a product security audit (AIUC-1) — not a competency check.",
+      "Anysphere doesn't offer an official Cursor certification. What it does offer (tutorials, workshops, an Ambassador program) and how teams prove Cursor skill instead.",
     pillar: "Tool-Specific Playbooks",
     publishedAt: "2026-09-18",
     readingMinutes: 5,
@@ -415,12 +600,29 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: "gemini-certification",
-    title: "Is there a Google Gemini certification? Here's what actually exists",
+    title: "Gemini Certification: Google's Educator Badge vs Dev Skills",
     description:
-      "Google's Generative AI Leader exam is proctored and public but barely touches Gemini. The one exam named after Gemini is a free, unproctored K-12 quiz.",
+      "Google's Gemini certifications target teachers and Workspace users, not code. What each badge covers, and where developers should look instead.",
     pillar: "Tool-Specific Playbooks",
     publishedAt: "2026-09-18",
     readingMinutes: 5,
+    faq: [
+      {
+        question: "Is there an official Gemini certification?",
+        answer:
+          "Not one that certifies Gemini as a working tool. Google Cloud's Generative AI Leader exam is proctored and public and covers generative AI broadly, and Gemini Certified Educator is a free, unproctored badge for teachers.",
+      },
+      {
+        question: "Is there a Gemini certification for developers?",
+        answer:
+          "No. As of October 2026 there's no Google exam that tests how a developer uses Gemini on real code or multimodal tasks.",
+      },
+      {
+        question: "How much does the Google Generative AI Leader exam cost?",
+        answer:
+          "$99. It's a 90-minute proctored exam delivered through Pearson VUE, online or at a test centre, and open to anyone.",
+      },
+    ]
   },
 ]
 

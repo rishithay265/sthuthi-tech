@@ -43,6 +43,17 @@ export function ClaudeCodeRolloutPlaybookPost() {
       </div>
 
       <BlogImage imageKey="claude-code-rollout-playbook/01-90-day-roadmap" />
+      <p>
+        Want the full plan with worksheets? Download the free{" "}
+        <a href="/resources/sthuthi-claude-code-rollout-playbook.pdf" download className={link}>
+          90-day rollout playbook (PDF)
+        </a>
+        , or{" "}
+        <Link to="/contact?reason=book-track&track=Claude%20Code" className={link}>
+          talk to us about running the pilot
+        </Link>
+        .
+      </p>
       <h2>Why the plan has an assessment checkpoint</h2>
       <p>
         Two findings make a checkpoint worth the effort. Google's{" "}
@@ -66,7 +77,7 @@ export function ClaudeCodeRolloutPlaybookPost() {
         rollout on how the pilot felt.
       </p>
 
-      <h2>Days 0–14: prepare</h2>
+      <h2>Days 0–14: how to prepare the rollout</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
           <strong>Write a short usage policy.</strong> Which repositories are
@@ -111,7 +122,7 @@ export function ClaudeCodeRolloutPlaybookPost() {
       </ul>
 
       <BlogImage imageKey="claude-code-rollout-playbook/02-guardrails-before-access" />
-      <h2>Days 15–45: pilot</h2>
+      <h2>Days 15–45: how to run the pilot</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
           <strong>Pick 10 to 20 engineers who work in live repositories,</strong>{" "}
@@ -145,7 +156,7 @@ export function ClaudeCodeRolloutPlaybookPost() {
       </ul>
 
       <BlogImage imageKey="claude-code-rollout-playbook/03-pilot-review-loop" />
-      <h2>Days 46–60: the assessment checkpoint</h2>
+      <h2>Days 46–60: how to run the assessment checkpoint</h2>
       <p>
         This is the step most rollouts skip. Check two things separately:
       </p>
@@ -159,7 +170,16 @@ export function ClaudeCodeRolloutPlaybookPost() {
             Claude Code certification track
           </Link>{" "}
           is built for exactly this checkpoint, with a proctored task in a live
-          repository reviewed by a human assessor.
+          repository reviewed by a human assessor. If you'd rather not run the
+          cohort yourself, see our{" "}
+          <Link to="/certifications/claude-code" className={link}>
+            Claude Code training for teams
+          </Link>
+          . Deciding between a kickoff workshop and an assessment? See{" "}
+          <Link to="/compare/assessed-certification-vs-claude-code-workshops" className={link}>
+            Claude Code workshops vs assessed certification
+          </Link>
+          .
         </li>
         <li>
           <strong>Delivery.</strong> Compare the pilot's numbers with your
@@ -175,7 +195,7 @@ export function ClaudeCodeRolloutPlaybookPost() {
       </ul>
 
       <BlogImage imageKey="claude-code-rollout-playbook/04-assessment-decision" />
-      <h2>Days 61–90: expand</h2>
+      <h2>Days 61–90: how to expand</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li><strong>Roll out by repository and role,</strong> not by licence count. Start where review practices and tests are strongest.</li>
         <li><strong>Use pilot engineers as reviewers and mentors</strong> for the next cohort.</li>

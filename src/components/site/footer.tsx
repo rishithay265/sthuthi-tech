@@ -16,6 +16,7 @@ const COLUMNS = [
       ]),
       { label: "Compare Claude Code options", to: "/compare" },
       { label: "Claude Code in India", to: "/india" },
+      { label: "AI skills assessment", to: "/ai-skills-assessment" },
       { label: "Custom programs", to: "/custom-certification" },
     ],
   },

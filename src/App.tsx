@@ -16,6 +16,7 @@ import { IndiaPageView } from "@/pages/india-page"
 import { CustomCertificationPage } from "@/pages/custom-certification"
 import { AboutPage } from "@/pages/about"
 import { ResourcesPage } from "@/pages/resources"
+import { AiSkillsAssessmentPage } from "@/pages/ai-skills-assessment"
 import { ClientsPage } from "@/pages/clients"
 import { ClientDetailPage } from "@/pages/client-detail"
 import { ContactPage } from "@/pages/contact"
@@ -45,6 +46,7 @@ function App() {
           <Route path="/custom-certification" element={<CustomCertificationPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/resources" element={<ResourcesPage />} />
+          <Route path="/ai-skills-assessment" element={<AiSkillsAssessmentPage />} />
           <Route path="/clients" element={<ClientsPage />} />
           <Route path="/case-studies" element={<CaseStudiesIndexPage />} />
           <Route path="/case-studies/:slug" element={<CaseStudyPage />} />

@@ -16,13 +16,13 @@ const OTEL: [string, string][] = [
   ["claude_code.active_time.total", "Active time in seconds"],
 ]
 
-const SCORECARD: [string, string, string][] = [
-  ["Adoption", "Active users, sessions per user", "Claude Code telemetry"],
-  ["Cost", "Cost per active engineer per month", "Claude Code telemetry"],
-  ["Flow", "Pull request cycle time, review turnaround", "Git host"],
-  ["Delivery", "Deployment frequency, lead time for changes", "CI/CD"],
-  ["Quality", "Change failure rate, rework, escaped defects", "Incidents, issue tracker"],
-  ["Skill", "Who can direct and review agent work safely", "An observed assessment"],
+const SCORECARD: [string, string, string, string][] = [
+  ["Adoption", "Active users, sessions per user", "Claude Code telemetry", "High usage isn't the same as value"],
+  ["Cost", "Cost per active engineer per month", "Claude Code telemetry", "Cheap but unused, or costly but shipping: read it with delivery"],
+  ["Flow", "Pull request cycle time, review turnaround", "Git host", "Faster reviews can mean lighter reviews"],
+  ["Delivery", "Deployment frequency, lead time for changes", "CI/CD", "Compare against a baseline, not last week"],
+  ["Quality", "Change failure rate, rework, escaped defects", "Incidents, issue tracker", "Quality problems show up weeks later"],
+  ["Skill", "Who can direct and review agent work safely", "An observed assessment", "Self-ratings are unreliable"],
 ]
 
 export function MeasureClaudeCodeImpactPost() {
@@ -119,14 +119,15 @@ export function MeasureClaudeCodeImpactPost() {
       <div className="my-6 overflow-x-auto">
         <table className="blog-table min-w-[560px]">
           <thead>
-            <tr><th>Layer</th><th>Measure</th><th>Source</th></tr>
+            <tr><th>Layer</th><th>Measure</th><th>Source</th><th>Trap to avoid</th></tr>
           </thead>
           <tbody>
-            {SCORECARD.map(([layer, measure, source]) => (
+            {SCORECARD.map(([layer, measure, source, trap]) => (
               <tr key={layer}>
                 <td className="font-semibold text-foreground">{layer}</td>
                 <td>{measure}</td>
                 <td>{source}</td>
+                <td>{trap}</td>
               </tr>
             ))}
           </tbody>
@@ -134,6 +135,19 @@ export function MeasureClaudeCodeImpactPost() {
       </div>
 
       <BlogImage imageKey="measure-claude-code-impact/03-impact-scorecard" />
+      <p>
+        Want this as a working spreadsheet? Download the free{" "}
+        <a href="/resources/sthuthi-claude-code-impact-scorecard.xlsx" download className="text-brand-orange underline underline-offset-4">
+          Claude Code impact scorecard (Excel)
+        </a>
+        . For a real example of a flow metric, The Payzon reported a 35% reduction in code review turnaround on its
+        payment gateway microservices within 30 days of its first cohort. That's a client-reported figure, published
+        with permission, and it's exactly the kind of number to check against your own baseline.{" "}
+        <Link to="/case-studies/the-payzon" className="text-brand-orange underline underline-offset-4">
+          Read the Payzon case study
+        </Link>
+        .
+      </p>
       <h2>How to set up a fair comparison</h2>
       <ol className="list-decimal space-y-2 pl-5">
         <li><strong>Take a baseline</strong> of the delivery and quality measures for several weeks before rollout.</li>

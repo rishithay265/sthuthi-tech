@@ -33,7 +33,7 @@ export function ClaudeCertifiedDeveloperFoundationsPost() {
         partner channel, and only 3.1% of it is about Claude Code itself.
       </p>
 
-      <h2>CCDV-F at a glance</h2>
+      <h2>CCDV-F exam format, domains and cost at a glance</h2>
       <div className="my-6 overflow-x-auto">
         <table className="blog-table">
           <tbody>
@@ -190,7 +190,7 @@ export function ClaudeCertifiedDeveloperFoundationsPost() {
         repositories, you need something that watches them do it. That's what
         our{" "}
         <Link to="/certifications/claude-code" className={link}>
-          Claude Code certification track
+          repository-based Claude Code assessment
         </Link>{" "}
         does: a proctored task in a live repository, reviewed by a human
         assessor. It's independent, it isn't issued by Anthropic, and it
@@ -198,6 +198,18 @@ export function ClaudeCertifiedDeveloperFoundationsPost() {
       </p>
 
       <BlogImage imageKey="claude-certified-developer-foundations/04-exam-versus-repository" />
+      <p>
+        Weighing the Architect exam instead? See{" "}
+        <Link to="/blog/claude-certified-architect" className={link}>
+          Claude Certified Architect: is it worth it for engineers?
+        </Link>
+        , or compare{" "}
+        <Link to="/blog/claude-certifications-explained" className={link}>
+          every Anthropic exam
+        </Link>
+        .
+      </p>
+
       <h2>Is the Claude Certified Developer exam worth it?</h2>
       <p>It's a strong choice if:</p>
       <ul className="list-disc space-y-2 pl-5">
