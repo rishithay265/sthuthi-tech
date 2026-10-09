@@ -39,8 +39,8 @@ export function CustomCertificationPage() {
   return (
     <>
       <Seo
-        title="Custom AI Certification Programs"
-        description="Sthuthi Technologies builds custom AI-tool certification tracks around your internal or proprietary tooling, with a rubric your engineering leads sign off on before it runs."
+        title="Custom AI Certification Program for Your Internal Tools"
+        description="Certify engineers on the tools you built: internal agents, private copilots, unreleased stacks under NDA. Your rubric, your branding, our assessors."
         path="/custom-certification"
         structuredData={{
           "@context": "https://schema.org",
@@ -110,7 +110,12 @@ export function CustomCertificationPage() {
               <Link to="/contact" className="text-brand-orange underline underline-offset-4">
                 contact page
               </Link>{" "}
-              and we'll see what we can share.
+              and we'll see what we can share. If your team only needs a
+              published tool, see our{" "}
+              <Link to="/certifications/claude-code" className="text-brand-orange underline underline-offset-4">
+                corporate Claude Code training
+              </Link>
+              .
             </p>
           </div>
 
@@ -122,6 +127,41 @@ export function CustomCertificationPage() {
               className="aspect-[4/5] w-full rotate-2"
             />
           </Reveal>
+        </div>
+      </section>
+
+      <section className="border-b border-border py-16 sm:py-20">
+        <div className="mx-auto max-w-3xl px-5 sm:px-8">
+          <h2 className="font-heading text-2xl font-extrabold tracking-tight sm:text-3xl">
+            What drives the cost of a custom certification program
+          </h2>
+          <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
+            We quote each custom track after a scoping call. Four things move the number most:
+          </p>
+          <ul className="mt-6 flex flex-col gap-4">
+            {[
+              ["How novel the tool is", "An internal agent with no public documentation takes longer to build a curriculum around than a fork of a known tool."],
+              ["Subject-matter-expert time", "Your engineers sign off the rubric, so the hours they can give shape the timeline."],
+              ["Pilot cohort size", "A small pilot keeps the first run cheap and shows whether the rubric works before you scale it."],
+              ["Curriculum depth", "Hands-on labs and a live assessment task take more to build than reading material and a scenario review."],
+            ].map(([title, body]) => (
+              <li key={title} className="border-l-2 border-brand-orange py-1 pl-4">
+                <p className="font-heading font-bold">{title}</p>
+                <p className="mt-1 text-[14px] leading-relaxed text-muted-foreground">{body}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 text-[14px] leading-relaxed text-muted-foreground">
+            For timelines and a published-track vs custom decision framework, read{" "}
+            <Link to="/blog/custom-certification-cost" className="text-brand-orange underline underline-offset-4">
+              what a custom AI certification costs
+            </Link>
+            , or{" "}
+            <Link to="/contact?reason=custom-track" className="text-brand-orange underline underline-offset-4">
+              start a scoping call
+            </Link>
+            .
+          </p>
         </div>
       </section>
     </>

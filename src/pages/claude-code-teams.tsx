@@ -47,10 +47,10 @@ const LEVELS = [
 ]
 
 const STEPS = [
-  { n: "01", title: "Scope the roster", body: "Tell us who is being certified, which repositories they work in and which level fits each role." },
-  { n: "02", title: "Run the cohort", body: "Instructor-led sessions on real code plus async modules for the parts that don't need a room." },
-  { n: "03", title: "Proctored assessment", body: "A task-based assessment inside the actual tool. A human assessor reviews every attempt, pass or fail." },
-  { n: "04", title: "Credential and verification", body: "Each pass gets a dated certificate with a unique ID that an employer or client can check with us." },
+  { n: "01", title: "Before: pick the pilot and record a baseline", body: "Choose 10 to 20 engineers who already work in live repositories, map each to a level, and record review time, rework and cycle time first." },
+  { n: "02", title: "Cohort: 2 to 4 weeks on real code", body: "Instructor-led sessions on your engineers' own workflow, plus async modules for the parts that don't need a room." },
+  { n: "03", title: "Assessment: proctored and human-reviewed", body: "A task-based assessment inside Claude Code. An assessor reviews every attempt, pass or fail, and each pass gets a credential with a unique ID." },
+  { n: "04", title: "After: compare and decide", body: "Compare against the baseline, then decide whether to expand by repository or role. Payzon booked a second cohort this way." },
 ]
 
 const COMPARE = [
@@ -58,6 +58,11 @@ const COMPARE = [
     name: "Anthropic's free courses",
     points: ["Claude Code 101, Claude Code in Action", "Self-paced, no proctor", "Ends in a completion badge"],
     cta: "Good first step",
+  },
+  {
+    name: "Course certificates",
+    points: ["Coursera (Vanderbilt), Udemy and similar", "Graded assignments or quizzes, no proctor", "Shows a course was finished"],
+    cta: "Proves completion, not skill",
   },
   {
     name: "Anthropic's CCDV-F exam",
@@ -99,6 +104,26 @@ const FAQ = [
       "Yes. The track is levelled Foundations, Practitioner and Expert, so a new hire and a five-year engineer aren't assessed against the same bar.",
   },
   {
+    question: "How long does corporate Claude Code training take?",
+    answer:
+      "A cohort typically runs 2 to 4 weeks. Our client cohorts so far have run from 12 days to about 4 weeks, depending on group size and level.",
+  },
+  {
+    question: "Is the training remote or on-site?",
+    answer:
+      "Remote by default, in small instructor-led groups scheduled around your team's working hours. On-site delivery is available if you want the assessment proctored in person.",
+  },
+  {
+    question: "Can the training use our own repositories?",
+    answer:
+      "Yes. Sessions and the assessment task are scoped around the repositories and workflows your engineers actually use, agreed with your tech leads before the cohort starts.",
+  },
+  {
+    question: "Do we need Anthropic partner status to certify our team?",
+    answer:
+      "No. Anthropic's own exams are booked through the Claude Partner Network. This track is independent and open to any company.",
+  },
+  {
     question: "How do we verify a credential?",
     answer:
       "Every certificate carries a unique credential ID. Send it to us through the contact form and we'll confirm it against our record.",
@@ -109,8 +134,8 @@ export function ClaudeCodeTeamsPage() {
   return (
     <>
       <Seo
-        title="Claude Code Certification Training for Engineering Teams"
-        description="Cohort training and a proctored, human-reviewed repository assessment for engineers using Claude Code. Independent credential with a verifiable ID, open to any company."
+        title="Claude Code Certification for Teams: 405 Employees Certified"
+        description="Proctored Claude Code certification inside a live repo, signed off by a human assessor. 405 employees at 4 organisations so far. Compare the 3 levels."
         path="/certifications/claude-code"
         image={`${SITE_URL}${claudeProgrammeImages["teams-hero"].src}`}
         imageAlt={claudeProgrammeImages["teams-hero"].alt}
@@ -124,6 +149,16 @@ export function ClaudeCodeTeamsPage() {
               "Cohort-based Claude Code training with a proctored in-repository assessment and a verifiable credential.",
             provider: { "@type": "Organization", name: "Sthuthi Technologies", sameAs: SITE_URL },
             audience: { "@type": "Audience", audienceType: "Software engineering teams" },
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "EducationalOccupationalCredential",
+            name: "Claude Code Certified Practitioner (Sthuthi Technologies)",
+            description:
+              "Independent credential issued after a proctored, human-reviewed Claude Code assessment in a live repository. Not issued by Anthropic.",
+            credentialCategory: "certificate",
+            competencyRequired: ["Task framing for Claude Code", "Reviewing agent-authored diffs", "Configuring permissions and guardrails"],
+            recognizedBy: { "@type": "Organization", name: "Sthuthi Technologies", url: SITE_URL },
           },
           {
             "@context": "https://schema.org",
@@ -182,6 +217,47 @@ export function ClaudeCodeTeamsPage() {
       </PageHeader>
 
       <CohortProof />
+      <section className="border-b border-border py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <Reveal className="max-w-2xl">
+            <h2 className="font-heading text-3xl font-extrabold tracking-tight sm:text-4xl">
+              Which Claude Code credential do you actually need?
+            </h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
+              Four real options. They answer different questions, so pick by the question you're asking.
+            </p>
+          </Reveal>
+          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {COMPARE.map((c, i) => (
+              <Reveal
+                key={c.name}
+                delayMs={i * 60}
+                className={`flex flex-col border p-6 ${c.highlight ? "border-brand-orange" : "border-border"}`}
+              >
+                <h3 className="font-heading font-bold">{c.name}</h3>
+                <ul className="mt-4 flex flex-1 flex-col gap-2.5">
+                  {c.points.map((point) => (
+                    <li key={point} className="flex gap-2.5 text-[14px] leading-relaxed text-muted-foreground">
+                      <CheckCircle weight="fill" className="mt-0.5 size-4 shrink-0 text-brand-orange" />
+                      {point}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-5 border-t border-border pt-4 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">
+                  {c.cta}
+                </p>
+              </Reveal>
+            ))}
+          </div>
+          <p className="mt-8 text-[14px] leading-relaxed text-muted-foreground">
+            Want the full picture? See{" "}
+            <Link to="/compare/sthuthi-vs-anthropic-claude-certification" className="text-brand-orange underline underline-offset-4">Sthuthi vs Anthropic's certification</Link>,{" "}
+            <Link to="/compare/assessed-certification-vs-claude-code-workshops" className="text-brand-orange underline underline-offset-4">assessed certification vs workshops</Link>, or{" "}
+            <Link to="/compare/claude-code-certification-alternatives" className="text-brand-orange underline underline-offset-4">all Claude Code certification alternatives</Link>.
+          </p>
+        </div>
+      </section>
+
       {PAYZON_STUDY && (
         <section aria-labelledby="team-testimonial-heading" className="border-b border-border py-16 sm:py-20">
           <div className="mx-auto max-w-6xl px-5 sm:px-8">
@@ -223,6 +299,50 @@ export function ClaudeCodeTeamsPage() {
         </div>
       </section>
 
+      <section className="border-b border-border py-16 sm:py-20">
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 sm:px-8 lg:grid-cols-2">
+          <Reveal>
+            <h2 className="font-heading text-3xl font-extrabold tracking-tight sm:text-4xl">
+              Claude Code training for teams that ends in a real test.
+            </h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
+              The training runs as a cohort. Live, instructor-led blocks of 90 minutes, in small groups, so the
+              instructor is looking at your engineers' real code rather than reading slides. Async modules cover the
+              parts that don't need a room, such as settings, permissions and the review checklist.
+            </p>
+            <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
+              Every cohort ends in the same place: a proctored task in a live repository, reviewed by a human assessor.
+              That's the difference from a workshop. You finish with evidence of what each engineer can do, not just
+              attendance. If you're planning a wider rollout, our{" "}
+              <Link to="/blog/claude-code-rollout-playbook" className="text-brand-orange underline underline-offset-4">
+                90-day Claude Code rollout playbook
+              </Link>{" "}
+              shows where the cohort fits.
+            </p>
+          </Reveal>
+          <Reveal delayMs={80}>
+            <h2 className="font-heading text-2xl font-extrabold tracking-tight sm:text-3xl">
+              Claude Code corporate training: 2 to 4 week cohorts on live code.
+            </h2>
+            <dl className="mt-6 border border-border">
+              {[
+                ["Duration", "Typically 2 to 4 weeks per cohort"],
+                ["Format", "90-minute live blocks plus async modules"],
+                ["Group size", "Small instructor-led groups"],
+                ["Delivery", "Remote by default; on-site on request"],
+                ["Scheduling", "Around your team's working hours"],
+                ["Material", "Your own repositories and workflows"],
+              ].map(([term, desc]) => (
+                <div key={term} className="flex items-center justify-between gap-4 border-b border-border px-4 py-3 text-[13px] last:border-b-0">
+                  <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">{term}</dt>
+                  <dd className="text-right font-medium">{desc}</dd>
+                </div>
+              ))}
+            </dl>
+          </Reveal>
+        </div>
+      </section>
+
       <section id="assessment" className="border-b border-border py-16 sm:py-20">
         <div className="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
@@ -231,7 +351,11 @@ export function ClaudeCodeTeamsPage() {
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
               Judgment calls, not a quiz about the tool. Each engineer works in a real repository while an assessor
-              watches how they scope, review and control the agent. Want to practise first? Use our{" "}
+              watches how they scope, review and control the agent. See the{" "}
+              <Link to="/blog/claude-code-best-practices" className="text-brand-orange underline underline-offset-4">
+                Claude Code best practices
+              </Link>{" "}
+              we check. Want to practise first? Use our{" "}
               <Link to="/blog/claude-code-review-checklist" className="text-brand-orange underline underline-offset-4">
                 Claude Code review checklist
               </Link>
@@ -273,26 +397,32 @@ export function ClaudeCodeTeamsPage() {
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <Reveal className="max-w-2xl">
             <h2 className="font-heading text-3xl font-extrabold tracking-tight sm:text-4xl">
-              Start with a pilot, not a company-wide commitment.
+              Certifying a whole team? Start with a 10 to 20 engineer pilot.
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
-              We suggest 10 to 20 engineers who already work in live repositories, with a baseline recorded first so
-              you can see what changed.{" "}
+              Start with a pilot, not a company-wide commitment. Record a baseline first so you can see what changed,
+              then expand by repository or role once the numbers are in. The{" "}
+              <Link to="/blog/claude-code-rollout-playbook" className="text-brand-orange underline underline-offset-4">
+                Claude Code rollout plan
+              </Link>{" "}
+              covers the full 90 days.{" "}
               <Link to="/blog/should-companies-certify-claude-code-teams" className="text-brand-orange underline underline-offset-4">
                 Here's how we'd measure it
               </Link>
               .
             </p>
           </Reveal>
-          <div className="mt-10 grid gap-px overflow-hidden border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+          <ol className="mt-10 grid gap-px overflow-hidden border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
             {STEPS.map((s, i) => (
-              <Reveal key={s.n} delayMs={i * 60} className="bg-background p-6">
-                <span className="font-mono text-sm text-brand-orange">{s.n}</span>
-                <h3 className="mt-2 font-heading font-bold">{s.title}</h3>
-                <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">{s.body}</p>
-              </Reveal>
+              <li key={s.n} className="bg-background">
+                <Reveal delayMs={i * 60} className="h-full p-6">
+                  <span className="font-mono text-sm text-brand-orange">{s.n}</span>
+                  <h3 className="mt-2 font-heading font-bold">{s.title}</h3>
+                  <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">{s.body}</p>
+                </Reveal>
+              </li>
             ))}
-          </div>
+          </ol>
           <div className="mt-8">
             <ProgrammeIllustration name="teams-pilot" className="mb-8" />
             <Button
@@ -307,47 +437,6 @@ export function ClaudeCodeTeamsPage() {
       </section>
 
       <section className="border-b border-border py-16 sm:py-20">
-        <div className="mx-auto max-w-6xl px-5 sm:px-8">
-          <Reveal className="max-w-2xl">
-            <h2 className="font-heading text-3xl font-extrabold tracking-tight sm:text-4xl">
-              Which Claude Code credential do you actually need?
-            </h2>
-            <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
-              Three real options. They answer different questions, so pick by the question you're asking.
-            </p>
-          </Reveal>
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {COMPARE.map((c, i) => (
-              <Reveal
-                key={c.name}
-                delayMs={i * 60}
-                className={`flex flex-col border p-6 ${c.highlight ? "border-brand-orange" : "border-border"}`}
-              >
-                <h3 className="font-heading font-bold">{c.name}</h3>
-                <ul className="mt-4 flex flex-1 flex-col gap-2.5">
-                  {c.points.map((point) => (
-                    <li key={point} className="flex gap-2.5 text-[14px] leading-relaxed text-muted-foreground">
-                      <CheckCircle weight="fill" className="mt-0.5 size-4 shrink-0 text-brand-orange" />
-                      {point}
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-5 border-t border-border pt-4 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">
-                  {c.cta}
-                </p>
-              </Reveal>
-            ))}
-          </div>
-          <p className="mt-8 text-[14px] leading-relaxed text-muted-foreground">
-            Want the full picture? See{" "}
-            <Link to="/compare/sthuthi-vs-anthropic-claude-certification" className="text-brand-orange underline underline-offset-4">Sthuthi vs Anthropic's certification</Link>,{" "}
-            <Link to="/compare/assessed-certification-vs-claude-code-workshops" className="text-brand-orange underline underline-offset-4">assessed certification vs workshops</Link>, or{" "}
-            <Link to="/compare/claude-code-certification-alternatives" className="text-brand-orange underline underline-offset-4">all Claude Code certification alternatives</Link>.
-          </p>
-        </div>
-      </section>
-
-      <section className="border-b border-border py-16 sm:py-20">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 sm:px-8 lg:grid-cols-[1fr_auto] lg:items-center">
           <Reveal className="border border-dashed border-border p-6 sm:p-8">
             <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-brand-orange">The credential</p>
@@ -357,6 +446,9 @@ export function ClaudeCodeTeamsPage() {
             <p className="mt-3 max-w-3xl text-[14px] leading-relaxed text-muted-foreground">
               Every certificate carries a unique ID in the format ST-TOOL-YEAR-SEQ, and the assessor who reviewed the
               attempt signs off on the record. A client or hiring manager can ask us to verify it.
+            </p>
+            <p className="mt-4 inline-block border border-border bg-card px-3 py-2 font-mono text-[13px]">
+              Example ID: ST-CC-2026-00417
             </p>
             <Link
               to="/contact?reason=verify-credential"

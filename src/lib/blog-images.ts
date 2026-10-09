@@ -2,12 +2,14 @@ import { FOLLOWUP_BLOG_IMAGES } from "./blog-images-followup"
 import { OCTOBER_BLOG_IMAGES } from "./blog-images-october"
 import { CLAUDE_GUIDE_IMAGES } from "./blog-images-claude-guides"
 import { TEAM_PLAYBOOK_IMAGES } from "./blog-images-team-playbooks"
+import { CONTENT_PLAN_IMAGES } from "./blog-images-content-plan"
 
 export const BLOG_IMAGES: Record<string, { src: string; alt: string; width: number; height: number }> = {
   ...FOLLOWUP_BLOG_IMAGES,
   ...TEAM_PLAYBOOK_IMAGES,
   ...CLAUDE_GUIDE_IMAGES,
   ...OCTOBER_BLOG_IMAGES,
+  ...CONTENT_PLAN_IMAGES,
   "should-companies-certify-claude-code-teams/featured": {
     "src": "/blog/business-case-for-certification/featured-teams-2027.png",
     "alt": "The Sthuthi guide moves a reviewed Claude Code change toward release while assessing team judgment.",
@@ -44,9 +46,9 @@ export const BLOG_IMAGES: Record<string, { src: string; alt: string; width: numb
     "width": 1200,
     "height": 630
   },
-  "microsoft-copilot-certification/featured": {
+  "github-copilot-certification/featured": {
     "src": "/blog/microsoft-copilot-certification/featured.png",
-    "alt": "Microsoft Copilot administration controls sit apart from document, email and spreadsheet workflows.",
+    "alt": "Copilot certifications differ in what they check: administering the tool versus applying it to real work.",
     "width": 1200,
     "height": 630
   },

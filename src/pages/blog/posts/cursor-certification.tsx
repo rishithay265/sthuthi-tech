@@ -4,6 +4,9 @@ import { BlogImage } from "@/components/site/blog-image"
 export function CursorCertificationPost() {
   return (
     <>
+      <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+        Facts checked: 9 October 2026
+      </p>
       <p>
         No — there is no official certification for Cursor. Anysphere, the
         company that makes it, publishes free tutorials and runs occasional
@@ -220,10 +223,10 @@ export function CursorCertificationPost() {
         and the prompts that produced it — rather than a quiz. It's a
         similar shape to how we approached{" "}
         <Link
-          to="/blog/microsoft-copilot-certification"
+          to="/blog/github-copilot-certification"
           className="text-brand-orange underline underline-offset-4"
         >
-          Microsoft Copilot
+          GitHub Copilot
         </Link>
         , adjusted for the fact that Cursor hands engineers much more
         end-to-end control than a pair-programming suggestion box does. See

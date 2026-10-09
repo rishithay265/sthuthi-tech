@@ -53,6 +53,34 @@ export function CursorVsClaudeCodeVsCodexForTeamsPost() {
         change quickly, so confirm the details that matter to you before you
         decide.
       </p>
+      <div className="my-8 grid gap-px overflow-hidden border border-border bg-border text-[14px] sm:grid-cols-3">
+        {[
+          { tool: "Claude Code", track: "/certifications/claude-code", h2h: [
+            { to: "/blog/cursor-vs-claude-code-for-teams", label: "Cursor vs Claude Code for teams" },
+            { to: "/blog/claude-code-vs-github-copilot-for-teams", label: "Claude Code vs GitHub Copilot" },
+          ] },
+          { tool: "Codex", track: "/certifications/codex", h2h: [
+            { to: "/blog/codex-certification", label: "Is there a Codex certification?" },
+          ] },
+          { tool: "Cursor", track: "/certifications/cursor", h2h: [
+            { to: "/blog/cursor-vs-claude-code-for-teams", label: "Cursor vs Claude Code for teams" },
+          ] },
+        ].map((col) => (
+          <div key={col.tool} className="bg-background p-4">
+            <p className="font-heading font-bold">{col.tool}</p>
+            <ul className="mt-2 space-y-1.5">
+              <li>
+                <Link to={col.track} className={link}>{col.tool} training for teams</Link>
+              </li>
+              {col.h2h.map((h) => (
+                <li key={h.to}>
+                  <Link to={h.to} className={link}>{h.label}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
 
       <h2>Choose by where your engineers work</h2>
       <p>
@@ -109,6 +137,30 @@ export function CursorVsClaudeCodeVsCodexForTeamsPost() {
       </ul>
 
       <BlogImage imageKey="cursor-vs-claude-code-vs-codex-for-teams/03-governance-checks" />
+      <h2>Best AI coding assistant for enterprise? Ask 3 questions first</h2>
+      <p>
+        There's no single best tool for every enterprise. Settle these three
+        things first and the shortlist usually picks itself:
+      </p>
+      <ol className="list-decimal space-y-2 pl-5">
+        <li>
+          <strong>Where does your team work?</strong> One editor points to
+          Cursor or GitHub Copilot; the terminal, several IDEs and CI point to
+          Claude Code or Codex.
+        </li>
+        <li>
+          <strong>Which models do you want?</strong> Several providers in one
+          place points to Cursor; a single provider points to that provider's
+          own agent.
+        </li>
+        <li>
+          <strong>What does governance need on day one?</strong> If you need
+          audit logs, SCIM and per-repository controls, price the enterprise
+          tier of whichever tool you choose, and agree permission defaults
+          before rollout.
+        </li>
+      </ol>
+
       <h2>How to standardise if you use more than one</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>

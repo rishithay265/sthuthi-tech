@@ -15,6 +15,23 @@ export function AiCodeVulnerabilitiesPost() {
         this," the data says stop waiting.
       </p>
 
+      <div className="my-8 border border-border bg-card p-5">
+        <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-brand-orange">
+          The top risks in AI-generated code
+        </p>
+        <ol className="mt-3 list-decimal space-y-2 pl-5 text-[15px]">
+          <li><strong>Cross-site scripting:</strong> passed only 15% of the time in Veracode's Spring 2026 run.</li>
+          <li><strong>Log injection:</strong> passed only 13% of the time in the same run.</li>
+          <li><strong>SQL injection and insecure cryptography:</strong> better, at 82% and 86% pass rates, but still not safe to skip in review.</li>
+          <li><strong>Hardcoded secrets:</strong> credentials committed straight into code, which GitGuardian found rising sharply in 2025.</li>
+          <li><strong>Unreviewed dependencies:</strong> new packages pulled in by the agent that nobody chose deliberately.</li>
+        </ol>
+        <p className="mt-3 text-[13px] text-muted-foreground">
+          Sources: Veracode 2025 GenAI Code Security Report (30 July 2025) and Spring 2026 update; GitGuardian State of
+          Secrets Sprawl 2026. Details and links below.
+        </p>
+      </div>
+
       <h2>What the vulnerability data actually shows</h2>
       <p>
         The source of the 45 percent figure is Veracode's{" "}

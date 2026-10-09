@@ -108,13 +108,25 @@ export function BusinessCaseForCertificationPost() {
       </p>
       <p>
         If you're certifying a team on a published, off-the-shelf track —
-        Claude Code, Codex, Microsoft Copilot, Gemini, or Cursor — the sizing
+        Claude Code, Codex, GitHub Copilot, Gemini, or Cursor — the sizing
         question is simple: how many people in the first cohort, and which
         track. Published tracks run as cohort-plus-async programs with an
         in-context assessment (an in-IDE task, a scenario review, or the
         equivalent), so the pilot cost is bounded by cohort size from day
         one — you're not committing to a headcount-wide rollout to find out
-        if it works.
+        if it works. Here's how a pilot works when you{" "}
+        <Link to="/certifications/claude-code" className="text-brand-orange underline underline-offset-4">
+          certify your team on Claude Code
+        </Link>
+        . Still choosing the tool itself? Start with the three questions in{" "}
+        <Link to="/blog/cursor-vs-claude-code-vs-codex-for-teams" className="text-brand-orange underline underline-offset-4">
+          choosing the best AI coding assistant for enterprise
+        </Link>
+        . Comparing providers? Use our six checks for{" "}
+        <Link to="/ai-skills-assessment" className="text-brand-orange underline underline-offset-4">
+          choosing an AI certification program for employees
+        </Link>
+        .
       </p>
       <p>
         If what you need to certify is an internal or proprietary tool — a

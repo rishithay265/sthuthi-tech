@@ -74,6 +74,11 @@ export function ComparePage() {
           </Reveal>
 
           <Reveal delayMs={60} className="prose-content mt-10 overflow-x-auto">
+            {page.table.heading && (
+              <h2 className="mb-4 font-heading text-xl font-bold tracking-tight text-foreground sm:text-2xl">
+                {page.table.heading}
+              </h2>
+            )}
             <table className="blog-table min-w-[640px]">
               <thead>
                 <tr>

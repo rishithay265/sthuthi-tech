@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import { SpotlightMascot } from "@/components/site/spotlight-mascot"
 import { Reveal } from "@/components/site/reveal"
 import { cn } from "@/lib/utils"
@@ -32,11 +33,15 @@ export function HowItWorks() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="max-w-2xl">
           <h2 className="font-heading text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Training that ends in a test, not a survey.
+            AI training for software engineers, proven in a proctored test.
           </h2>
           <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
-            Four stages, run the same way whether it's fifteen engineers or
-            an entire department.
+            Training that ends in a test, not a survey. Four stages, run the
+            same way whether it's fifteen engineers or an entire department.{" "}
+            <Link to="/certifications" className="text-brand-orange underline underline-offset-4">
+              See every track
+            </Link>
+            .
           </p>
         </Reveal>
 

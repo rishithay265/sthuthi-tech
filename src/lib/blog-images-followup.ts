@@ -83,19 +83,19 @@ export const FOLLOWUP_BLOG_IMAGES = {
     "width": 1000,
     "height": 750
   },
-  "microsoft-copilot-certification/01-open-credential-paths": {
+  "github-copilot-certification/01-open-credential-paths": {
     "src": "/blog/microsoft-copilot-certification/01-open-credential-paths.png",
-    "alt": "Microsoft Copilot credential paths distinguish a proctored administration exam from a practical office-work lab.",
+    "alt": "Microsoft 365 Copilot credential paths distinguish a proctored administration exam from a practical office-work lab.",
     "width": 1000,
     "height": 750
   },
-  "microsoft-copilot-certification/02-company-workflows": {
+  "github-copilot-certification/02-company-workflows": {
     "src": "/blog/microsoft-copilot-certification/02-company-workflows.png",
     "alt": "The Sthuthi guide adapts a generic Copilot lab brief to company documents, communications and reporting formats.",
     "width": 1000,
     "height": 750
   },
-  "microsoft-copilot-certification/03-contextual-rubric": {
+  "github-copilot-certification/03-contextual-rubric": {
     "src": "/blog/microsoft-copilot-certification/03-contextual-rubric.png",
     "alt": "The Sthuthi guide scores a Copilot work sample against a company-specific review rubric.",
     "width": 1000,

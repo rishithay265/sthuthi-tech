@@ -85,8 +85,8 @@ export function ClaudeCodeStudentsPage() {
   return (
     <>
       <Seo
-        title="Claude Code Foundations for Students and Colleges"
-        description="A Foundations-level Claude Code programme for colleges and universities, ending in an assessed, verifiable credential. Independent, not issued by Anthropic."
+        title="Claude Code for Students: A Credential Recruiters Can Verify"
+        description="A Foundations Claude Code programme for college batches: task framing, reading diffs, guardrails and explaining choices, ending in a credential with an ID."
         path="/certifications/claude-code-students"
         image={`${SITE_URL}${claudeProgrammeImages["students-hero"].src}`}
         imageAlt={claudeProgrammeImages["students-hero"].alt}

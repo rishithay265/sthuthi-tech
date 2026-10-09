@@ -16,6 +16,7 @@ export function getRoutes(): string[] {
     "/certifications/claude-code-students",
     ...TRACKS.map((t) => `/certifications/${t.slug}`),
     "/custom-certification",
+    "/ai-skills-assessment",
     "/india",
     ...INDIA_PAGES.map((p) => `/india/${p.slug}`),
     "/compare",

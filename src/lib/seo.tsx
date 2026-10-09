@@ -49,7 +49,9 @@ export function buildSeoTags({
   imageAlt = SITE_NAME,
   type = "website",
 }: SeoProps): SeoTags {
-  const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`
+  // Long, keyword-led titles drop the brand suffix so search results don't truncate them.
+  const fullTitle =
+    title.includes(SITE_NAME) || title.length + SITE_NAME.length + 3 > 65 ? title : `${title} | ${SITE_NAME}`
   const canonical = `${SITE_URL}${path}`
 
   const metas: SeoMeta[] = [

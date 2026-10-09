@@ -190,15 +190,30 @@ export function ClaudeCodeReviewChecklistPost() {
 - [ ] I reviewed git diff, including shell-made changes
 - [ ] I can explain every change without asking the agent`}
       </pre>
+      <p>
+        Want it on paper or in your repo? Download the{" "}
+        <a href="/resources/sthuthi-claude-code-review-checklist.pdf" download className={link}>
+          printable checklist (PDF)
+        </a>{" "}
+        or the{" "}
+        <a href="/resources/claude-code-review-pr-template.md" download className={link}>
+          ready-made PR template (.md)
+        </a>
+        , free from our{" "}
+        <Link to="/resources" className={link}>
+          resources page
+        </Link>
+        .
+      </p>
 
       <p>
         A checklist helps, but it only works if people apply it under time
         pressure. If you need to know which of your engineers do, that's what
-        our{" "}
+        our Claude Code certification checks: engineers are{" "}
         <Link to="/certifications/claude-code" className={link}>
-          Claude Code certification track
+          assessed on reviewing agent diffs
         </Link>{" "}
-        checks with a proctored task in a live repository. For the wider
+        in a proctored task in a live repository. For the wider
         argument, read{" "}
         <Link to="/blog/vibe-coding-tax" className={link}>
           the vibe coding tax

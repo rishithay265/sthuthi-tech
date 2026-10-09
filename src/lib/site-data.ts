@@ -123,20 +123,20 @@ export const TRACKS: TrackDetail[] = [
     ],
   },
   {
-    slug: "microsoft-copilot",
-    tool: "Microsoft Copilot",
-    logo: "copilot-logo.png",
+    slug: "github-copilot",
+    tool: "GitHub Copilot",
+    logo: "github-copilot-logo.png",
     focus: "Pair-programming inside existing codebases",
     levels: "Foundations",
     format: "Self-paced + live clinic",
     assessment: "Scenario review",
     summary:
-      "A shorter track for teams that already have Copilot switched on and want everyone using it the same, deliberate way.",
-    metaTitle: "Microsoft Copilot Certification Training for Teams",
+      "A shorter track for teams that already have GitHub Copilot switched on and want everyone using it the same, deliberate way.",
+    metaTitle: "GitHub Copilot Training for Teams: Self-Paced Plus Live Clinic",
     metaDescription:
-      "Cohort-based Microsoft Copilot certification for teams: context quality and accept-vs-edit judgment, ending in a scenario-review assessment scored against your own workflows.",
+      "GitHub Copilot training built for teams already in the editor: self-paced modules, a live clinic, and a scenario review that checks how people really use it.",
     whoFor: [
-      "Engineering teams standardising on Copilot as the default assistant",
+      "Engineering teams standardising on GitHub Copilot as the default assistant",
       "New hires being onboarded onto a Copilot-enabled codebase",
     ],
     syllabus: [
@@ -145,25 +145,25 @@ export const TRACKS: TrackDetail[] = [
       { title: "Assessment", body: "A scenario review: walk an assessor through five real suggestions and justify each call." },
     ],
     landscape: {
-      heading: "Where this sits next to Microsoft's own exams",
-      body: "Microsoft's Copilot certifications are real and genuinely open to the public — unlike some vendors' partner-gated programs — with AB-900 (Microsoft 365 Certified: Copilot and Agent Administration Fundamentals) proctored through Pearson VUE, plus lab-based Microsoft Applied Skills credentials on Microsoft Learn. But AB-900 is scoped to IT administration — supporting, securing, and governing an AI-enabled Microsoft 365 environment — not to whether an employee drafts good documents, emails, or analysis with Copilot in their actual job. This track tests that missing piece directly, against your team's own workflows.",
-      blogSlug: "microsoft-copilot-certification",
+      heading: "Where this sits next to GitHub's own exam",
+      body: "GitHub's own certification is real and open to the public: the GitHub Copilot exam (GH-300), an intermediate-level, proctored exam scheduled through Pearson VUE on Microsoft Learn. It checks knowledge of Copilot's features, responsible use, prompt engineering, data handling and privacy settings. What it doesn't do is watch an engineer decide whether to accept, edit or reject a suggestion in your codebase. This track tests that judgment directly, on your own code.",
+      blogSlug: "github-copilot-certification",
     },
     faq: [
       {
-        question: "Is this the same as Microsoft's AB-900 exam?",
+        question: "Is this the same as GitHub's GH-300 exam?",
         answer:
-          "No. AB-900 is a real, proctored, publicly available exam, but it's scoped to IT administration — supporting and governing Copilot, not day-to-day document, email, or analysis work. This track assesses that day-to-day usage directly, scored against your own company's workflows rather than generic office scenarios.",
+          "No. GH-300 is a real, proctored, publicly available exam that checks what someone knows about Copilot's features, responsible use and privacy settings. This track assesses how they actually use Copilot on your code: an assessor reviews the calls they make on real suggestions.",
       },
       {
-        question: "Do Microsoft Applied Skills credentials cover this instead?",
+        question: "Is this about Microsoft 365 Copilot?",
         answer:
-          "Applied Skills offers useful lab-based credentials like \"Streamline business workflows with AI chat,\" but they're generic scenarios, not your team's actual documents, emails, and reporting formats. This track adapts the assessment to your company's real work.",
+          "No. Microsoft 365 Copilot (in Word, Outlook, Excel and Teams) is a different product with its own credentials, such as the AB-900 administration exam. This track is for GitHub Copilot in the editor. If you need Microsoft 365 Copilot usage assessed against your own workflows, we can scope a custom track.",
       },
       {
         question: "What does the assessment actually test?",
         answer:
-          "A scenario review: the candidate walks an assessor through five real Copilot suggestions from their own work and justifies each call — accept as-is, edit, or reject — against a rubric built around your team's context.",
+          "A scenario review: the candidate walks an assessor through five real Copilot suggestions from their own work and justifies each call — accept as-is, edit, or reject — against a rubric built around your team's codebase.",
       },
     ],
   },
@@ -177,9 +177,9 @@ export const TRACKS: TrackDetail[] = [
     assessment: "In-IDE task assessment",
     summary:
       "Covers Gemini's multimodal range — reading a screenshot, a spreadsheet, and a codebase in the same task — which is where most teams under-use it.",
-    metaTitle: "Google Gemini Certification Training for Teams",
+    metaTitle: "Google Gemini Training for Teams: Code, Docs and Data",
     metaDescription:
-      "Cohort-based Gemini certification for teams: multimodal input design and source-checking, ending in a proctored mixed-input assessment with a verifiable credential.",
+      "Team training on Gemini for code, docs and data work, from Foundations to Practitioner, ending in a proctored mixed-input assessment with a verifiable credential.",
     whoFor: [
       "Cross-functional teams using Gemini across docs, sheets, and code",
       "Analysts and engineers who need to hand the same tool ambiguous, mixed-format input",
@@ -222,9 +222,9 @@ export const TRACKS: TrackDetail[] = [
     assessment: "In-IDE task assessment",
     summary:
       "Covers working in Cursor's Composer and Agent modes across a multi-file change — where the editor's own context choices matter as much as the model's.",
-    metaTitle: "Cursor Certification Training for Teams",
+    metaTitle: "Cursor Training for Teams: 2 Levels, One In-IDE Assessment",
     metaDescription:
-      "Cohort-based Cursor certification for engineering teams: context selection and the Composer-vs-manual boundary, ending in a proctored multi-file repository assessment.",
+      "Cursor training for teams working across a full codebase: Foundations to Practitioner, live cohorts, and a multi-file repository task an assessor reviews by hand.",
     whoFor: [
       "Engineers switching their default editor to Cursor",
       "Teams that need a shared standard for when to use Agent mode versus manual edits",
@@ -232,6 +232,7 @@ export const TRACKS: TrackDetail[] = [
     syllabus: [
       { title: "Context selection", body: "Choosing what Cursor should index and reference for a given change, and when the default context is wrong." },
       { title: "Composer vs. manual edits", body: "Recognising which changes are safe to hand to Composer end-to-end and which need line-by-line control." },
+      { title: "Delegation boundaries", body: "Setting a clear boundary for each task: what the agent may change, which files and commands are off limits, and the point where an engineer takes back control." },
       { title: "Assessment", body: "A multi-file repository task completed inside Cursor, reviewed for both the diff and the prompts that produced it." },
     ],
     landscape: {
@@ -249,6 +250,16 @@ export const TRACKS: TrackDetail[] = [
         question: "What is Cursor's AIUC-1 certification, and does it cover this?",
         answer:
           "AIUC-1 is a real, independently audited certification — by Schellman — but it certifies Cursor the product's security and reliability controls, not the competency of the people using it. This track is about your engineers, not the product.",
+      },
+      {
+        question: "Can a whole team go through Cursor training together?",
+        answer:
+          "Yes. Teams run as a cohort, with live sessions on their own codebase and async modules in between, so everyone ends up with the same rules for when to delegate to the agent and when to edit by hand.",
+      },
+      {
+        question: "How long does Cursor training for a team take?",
+        answer:
+          "A cohort typically runs 2 to 4 weeks, depending on team size and whether engineers are working towards Foundations or Practitioner.",
       },
       {
         question: "What does the assessment actually test?",

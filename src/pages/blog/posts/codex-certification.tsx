@@ -4,8 +4,11 @@ import { BlogImage } from "@/components/site/blog-image"
 export function CodexCertificationPost() {
   return (
     <>
+      <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+        Facts checked: 9 October 2026
+      </p>
       <p>
-        No — as of September 2026, OpenAI does not have an official,
+        No — as of October 2026, OpenAI does not have an official,
         proctored certification for Codex, its coding agent. There's free
         official training (live bootcamps and self-paced courses with
         quizzes), and there's a brand-new "OpenAI Certification" program —
@@ -150,13 +153,13 @@ export function CodexCertificationPost() {
         >
           it's gated to Claude Partner Network member organizations
         </Link>
-        . Microsoft's Copilot exams are{" "}
+        . GitHub's Copilot exam is{" "}
         <Link
-          to="/blog/microsoft-copilot-certification"
+          to="/blog/github-copilot-certification"
           className="text-brand-orange underline underline-offset-4"
         >
-          open to anyone, but scoped to IT administration or generic office
-          scenarios
+          open to anyone, but it tests knowledge of the tool rather than
+          judgment on real code
         </Link>
         . OpenAI is the odd one out: there's no Codex-specific credential
         at all, official or gated, and the closest thing to an "OpenAI

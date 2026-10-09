@@ -8,7 +8,7 @@ import { BLOG_IMAGES } from "@/lib/blog-images"
 import { BlogImage } from "@/components/site/blog-image"
 import { VibeCodingTaxPost } from "@/pages/blog/posts/vibe-coding-tax"
 import { ClaudeCodeCertificationPost } from "@/pages/blog/posts/claude-code-certification"
-import { MicrosoftCopilotCertificationPost } from "@/pages/blog/posts/microsoft-copilot-certification"
+import { GitHubCopilotCertificationPost } from "@/pages/blog/posts/github-copilot-certification"
 import { UsageVsProficiencyPost } from "@/pages/blog/posts/usage-vs-proficiency"
 import { AiCodeVulnerabilitiesPost } from "@/pages/blog/posts/ai-code-vulnerabilities"
 import { BusinessCaseForCertificationPost } from "@/pages/blog/posts/business-case-for-certification"
@@ -24,11 +24,21 @@ import { MeasureClaudeCodeImpactPost } from "@/pages/blog/posts/measure-claude-c
 import { CursorVsClaudeCodeVsCodexForTeamsPost } from "@/pages/blog/posts/cursor-vs-claude-code-vs-codex-for-teams"
 import { ShouldCompaniesCertifyClaudeCodeTeamsPost } from "@/pages/blog/posts/should-companies-certify-claude-code-teams"
 import { ClaudeCodeCertificationClassOf2027Post } from "@/pages/blog/posts/claude-code-certification-class-of-2027"
+import { CursorVsClaudeCodeForTeamsPost } from "@/pages/blog/posts/cursor-vs-claude-code-for-teams"
+import { ClaudeCodeVsGitHubCopilotForTeamsPost } from "@/pages/blog/posts/claude-code-vs-github-copilot-for-teams"
+import { ClaudeCertificationsExplainedPost } from "@/pages/blog/posts/claude-certifications-explained"
+import { ClaudeCertifiedArchitectPost } from "@/pages/blog/posts/claude-certified-architect"
+import { ClaudeCodeBestPracticesPost } from "@/pages/blog/posts/claude-code-best-practices"
 
 const POST_COMPONENTS: Record<string, ComponentType> = {
+  "claude-code-best-practices": ClaudeCodeBestPracticesPost,
+  "claude-certified-architect": ClaudeCertifiedArchitectPost,
+  "claude-certifications-explained": ClaudeCertificationsExplainedPost,
+  "claude-code-vs-github-copilot-for-teams": ClaudeCodeVsGitHubCopilotForTeamsPost,
+  "cursor-vs-claude-code-for-teams": CursorVsClaudeCodeForTeamsPost,
   "vibe-coding-tax": VibeCodingTaxPost,
   "claude-code-certification": ClaudeCodeCertificationPost,
-  "microsoft-copilot-certification": MicrosoftCopilotCertificationPost,
+  "github-copilot-certification": GitHubCopilotCertificationPost,
   "usage-vs-proficiency": UsageVsProficiencyPost,
   "ai-code-vulnerabilities": AiCodeVulnerabilitiesPost,
   "business-case-for-certification": BusinessCaseForCertificationPost,

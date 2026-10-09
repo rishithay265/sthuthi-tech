@@ -1,3 +1,15 @@
 {
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/certifications/microsoft-copilot",
+      "destination": "/certifications/github-copilot",
+      "permanent": true
+    },
+    {
+      "source": "/blog/microsoft-copilot-certification",
+      "destination": "/blog/github-copilot-certification",
+      "permanent": true
+    }
+  ]
 }
