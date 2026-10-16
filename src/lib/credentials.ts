@@ -48,7 +48,8 @@ export interface CredentialRecord {
   level: string
   issued: string // ISO date
   validUntil: string // ISO date
-  assessor: string
+  /** Trainer who ran the candidate's programme, as printed on the certificate */
+  trainer: string
   status: "active" | "revoked"
   /** Optional photo published with the holder's consent */
   photo?: string

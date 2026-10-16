@@ -12,7 +12,7 @@ record can only be found with the code printed on the certificate.
 
 Examples:
   python3 scripts/credentials/issue.py issue --name "Sangaraju Vikram Varma" \
-      --track CC --seq 1 --issued 2026-10-16 --assessor "Shalini Tomar" \
+      --track CC --seq 1 --issued 2026-10-16 --trainer "Rakesh" \
       --photo ~/Desktop/photo.jpg --publish-photo
   python3 scripts/credentials/issue.py revoke --id ST-CC-2026-00001 --reason "Issued in error"
 
@@ -39,7 +39,7 @@ SITE = "https://sthuthi-tech.com"
 TRACKS = {"CC": "Claude Code Certified Practitioner", "CX": "Codex Certified Practitioner"}
 VALIDITY_MONTHS = 15
 ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"  # no I, O, 0 or 1
-FIELDS = ["id", "code", "name", "track", "level", "issued", "valid_until", "assessor", "lookup", "photo_published", "status"]
+FIELDS = ["id", "code", "name", "track", "level", "issued", "valid_until", "trainer", "lookup", "photo_published", "status"]
 
 
 def lookup_key(cred_id: str, code: str) -> str:
@@ -123,7 +123,7 @@ def issue(args) -> None:
         "level": args.level,
         "issued": issued.isoformat(),
         "validUntil": until.isoformat(),
-        "assessor": args.assessor.strip(),
+        "trainer": args.trainer.strip(),
         "status": "active",
     }
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
@@ -138,7 +138,7 @@ def issue(args) -> None:
 
     rows.append({
         "id": cred_id, "code": code, "name": record["name"], "track": track, "level": args.level,
-        "issued": record["issued"], "valid_until": record["validUntil"], "assessor": record["assessor"],
+        "issued": record["issued"], "valid_until": record["validUntil"], "trainer": record["trainer"],
         "lookup": key, "photo_published": "yes" if "photo" in record else "no", "status": "active",
     })
     write_register(rows)
@@ -175,7 +175,7 @@ def main() -> None:
     i.add_argument("--track", required=True, help="CC (Claude Code) or CX (Codex)")
     i.add_argument("--seq", required=True, type=int, help="Sequence number within the track and year")
     i.add_argument("--issued", required=True, help="Issue date, YYYY-MM-DD")
-    i.add_argument("--assessor", required=True)
+    i.add_argument("--trainer", required=True, help="Trainer printed on the certificate")
     i.add_argument("--level", default="Practitioner")
     i.add_argument("--photo", help="Passport photo to show on the verify page")
     i.add_argument("--publish-photo", action="store_true", help="Confirm the holder consented to the photo being shown")

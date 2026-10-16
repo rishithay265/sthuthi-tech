@@ -239,8 +239,8 @@ function ResultPanel({ result }: { result: Result }) {
           </p>
         )}
         <p>
-          <span className="font-semibold">Assessor of record: </span>
-          <span className="text-muted-foreground">{record.assessor}</span>
+          <span className="font-semibold">Trainer: </span>
+          <span className="text-muted-foreground">{record.trainer}</span>
         </p>
         {state === "revoked" && record.revokedReason && (
           <p className="text-red-700 dark:text-red-400">Revoked: {record.revokedReason}</p>
