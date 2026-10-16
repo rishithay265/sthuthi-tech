@@ -3,6 +3,7 @@ import { Link, useSearchParams } from "react-router-dom"
 import { CheckCircle, Prohibit, ShieldWarning, WarningCircle } from "@phosphor-icons/react"
 import { Seo } from "@/lib/seo"
 import { PageHeader } from "@/components/site/page-header"
+import { LogoTile } from "@/components/site/logo-tile"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -204,18 +205,23 @@ function ResultPanel({ result }: { result: Result }) {
         {record.photo && (
           <img
             src={record.photo}
-            alt={`Photo of ${record.name} taken at assessment`}
+            alt={`${record.name}, credential holder`}
             width={140}
             height={180}
-            className="aspect-[7/9] w-32 shrink-0 border border-border object-cover"
+            className="aspect-[7/9] h-auto w-32 shrink-0 self-start border border-border object-cover"
           />
         )}
         <div className="min-w-0 flex-1">
           <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">Issued to</p>
           <p className="mt-1 font-heading text-2xl font-extrabold tracking-tight">{record.name}</p>
           <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">Credential</p>
-          <p className="mt-1 font-heading text-lg font-bold">{track?.title ?? record.track}</p>
-          {track && <p className="text-[14px] text-muted-foreground">{track.discipline}</p>}
+          <div className="mt-2 flex items-start gap-3">
+            {track && <LogoTile src={track.logo} alt={`${track.tool} logo`} className="h-12 w-20 shrink-0" imgClassName="p-1" />}
+            <div className="min-w-0">
+              <p className="font-heading text-lg font-bold">{track?.title ?? record.track}</p>
+              {track && <p className="text-[14px] text-muted-foreground">{track.discipline}</p>}
+            </div>
+          </div>
         </div>
       </div>
       <dl className="grid grid-cols-2 border-t border-border text-[13px] sm:grid-cols-4">

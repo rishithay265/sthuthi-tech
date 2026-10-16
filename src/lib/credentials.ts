@@ -16,6 +16,7 @@ export interface CredentialTrack {
   title: string
   discipline: string
   tool: string
+  logo: string
   trackPath: string
   assessed: string
 }
@@ -26,6 +27,7 @@ export const CREDENTIAL_TRACKS: Record<string, CredentialTrack> = {
     title: "Claude Code Certified Practitioner",
     discipline: "Agentic Software Engineering in Live Repositories",
     tool: "Claude Code",
+    logo: "/tools/claude-code-logo.png",
     trackPath: "/certifications/claude-code",
     assessed:
       "Directed Claude Code through a scoped task in a live repository and defended the review of the resulting diff to a human assessor.",
@@ -35,6 +37,7 @@ export const CREDENTIAL_TRACKS: Record<string, CredentialTrack> = {
     title: "Codex Certified Practitioner",
     discipline: "Agent-Assisted Engineering in Continuous Integration",
     tool: "OpenAI Codex",
+    logo: "/tools/codex-logo.png",
     trackPath: "/certifications/codex",
     assessed:
       "Triaged a failing CI pipeline with Codex and restored it without weakening or deleting tests, reviewed by a human assessor.",
