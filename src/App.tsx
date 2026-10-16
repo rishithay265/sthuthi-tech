@@ -17,6 +17,7 @@ import { CustomCertificationPage } from "@/pages/custom-certification"
 import { AboutPage } from "@/pages/about"
 import { ResourcesPage } from "@/pages/resources"
 import { AiSkillsAssessmentPage } from "@/pages/ai-skills-assessment"
+import { VerifyPage } from "@/pages/verify"
 import { ClientsPage } from "@/pages/clients"
 import { ClientDetailPage } from "@/pages/client-detail"
 import { ContactPage } from "@/pages/contact"
@@ -47,6 +48,7 @@ function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/resources" element={<ResourcesPage />} />
           <Route path="/ai-skills-assessment" element={<AiSkillsAssessmentPage />} />
+          <Route path="/verify" element={<VerifyPage />} />
           <Route path="/clients" element={<ClientsPage />} />
           <Route path="/case-studies" element={<CaseStudiesIndexPage />} />
           <Route path="/case-studies/:slug" element={<CaseStudyPage />} />

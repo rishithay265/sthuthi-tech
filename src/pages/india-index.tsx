@@ -153,7 +153,7 @@ export function IndiaIndexPage() {
             <ul className="mt-6 flex flex-col gap-3">
               {[
                 "Every credential has a unique ID in the format ST-TOOL-YEAR-SEQ.",
-                "HR teams can verify a credential with us during background checks.",
+                "HR teams can verify any credential instantly at sthuthi-tech.com/verify.",
                 "Holders can list the credential and its ID on their résumé and LinkedIn profile.",
                 "It's clearly labelled as independent, not an Anthropic certification.",
               ].map((item) => (

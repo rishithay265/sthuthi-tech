@@ -11,4 +11,8 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
+  server: {
+    // Separate projects and working folders live in this directory; don't watch them.
+    watch: { ignored: ['**/sthuthi-academy/**', '**/web-agency/**', '**/output/**', '**/credentials/**'] },
+  },
 })

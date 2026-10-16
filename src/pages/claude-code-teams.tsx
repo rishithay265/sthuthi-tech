@@ -126,7 +126,7 @@ const FAQ = [
   {
     question: "How do we verify a credential?",
     answer:
-      "Every certificate carries a unique credential ID. Send it to us through the contact form and we'll confirm it against our record.",
+      "Every certificate carries a unique credential ID, a verification code and a QR code. Scan the QR code or enter both values at sthuthi-tech.com/verify to see the holder, the credential and whether it is still valid.",
   },
 ]
 
@@ -451,7 +451,7 @@ export function ClaudeCodeTeamsPage() {
               Example ID: ST-CC-2026-00417
             </p>
             <Link
-              to="/contact?reason=verify-credential"
+              to="/verify"
               className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-brand-orange"
             >
               Verify a credential
