@@ -25,7 +25,7 @@ async function fetchCredential(path) {
     '-D', '-', '-o', '/dev/null',
     `https://sthuthi-tech.com${path}`,
   ], { maxBuffer: 1024 * 1024 });
-  const headerBlock = stdout.split('\r\n\r\n').pop() ?? '';
+  const headerBlock = stdout.split('\r\n\r\n').filter(Boolean).pop() ?? '';
   const lines = headerBlock.split('\r\n');
   const status = Number(lines[0]?.match(/^HTTP\/\S+\s+(\d+)/)?.[1]);
   const headers = new Map(lines.slice(1).map(line => {
