@@ -1,0 +1,13 @@
+{
+  "account": "355628740109",
+  "region": "ap-south-1",
+  "ecrRepository": "sthuthi-tech-production/main",
+  "cluster": "sthuthi-academy-production",
+  "service": "sthuthi-tech-production-main",
+  "taskFamily": "sthuthi-tech-production-main",
+  "containerName": "website",
+  "executionRoleArn": "arn:aws:iam::355628740109:role/SthuthiTechProductionWebsiteExecution",
+  "logGroup": "/ecs/sthuthi-tech-production-main",
+  "domains": ["sthuthi-tech.com", "www.sthuthi-tech.com"],
+  "githubRepository": "Helsinki-Code/sthuthi-tech"
+}

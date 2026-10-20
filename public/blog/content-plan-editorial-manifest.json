@@ -1,0 +1,290 @@
+{
+  "date": "2026-10-15",
+  "mode": "built-in-imagegen",
+  "images": [
+    {
+      "slug": "claude-code-best-practices",
+      "name": "featured",
+      "title": "DIRECT. CHECK. OWN IT.",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: featured cover, landscape 1200:630 aspect. Exact headline: \"DIRECT. CHECK. OWN IT.\". Scene: The guide directs a scoped repository task at a laptop; three large visual stages show a precise task brief, a reviewed diff with test evidence, and a human-approved merge. Bold editorial cover, not a screenshot.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-code-best-practices/featured",
+      "path": "public/blog/claude-code-best-practices/featured-editorial.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-de1ed4e5-b79f-40cf-9028-49487cd2c7fd.png",
+      "alt": "The Sthuthi guide directs a scoped Claude Code task, reviews test evidence and owns the merge decision.",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "slug": "claude-code-best-practices",
+      "name": "01-plan-before-change",
+      "title": "PLAN BEFORE CHANGE",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"PLAN BEFORE CHANGE\". Scene: The guide at a whiteboard maps Explore → Plan → Implement → Verify with repository cards. The read-only exploration and explicit task boundary are visually clear; no 90-day timeline.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-code-best-practices/01-plan-before-change",
+      "path": "public/blog/claude-code-best-practices/01-plan-before-change.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-b0c6c671-e3dd-4b14-b6ba-afbc17d2a07c.png",
+      "alt": "The Sthuthi guide plans repository exploration, implementation and verification before changing code.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "claude-code-best-practices",
+      "name": "02-review-evidence",
+      "title": "REVIEW THE EVIDENCE",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"REVIEW THE EVIDENCE\". Scene: The guide checks a real diff against a scope card, unchanged tests and a permissions lock; suspicious out-of-scope files remain outside the approval tray.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-code-best-practices/02-review-evidence",
+      "path": "public/blog/claude-code-best-practices/02-review-evidence.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-ea742904-9439-43af-bf0d-5f277964e9a2.png",
+      "alt": "The Sthuthi guide reviews a diff against scope, unchanged tests and permission boundaries.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "claude-code-best-practices",
+      "name": "03-context-and-accountability",
+      "title": "KEEP THE ENGINEER IN CONTROL",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"KEEP THE ENGINEER IN CONTROL\". Scene: The guide stops an agent drifting toward unrelated file folders, returns it to one scoped task card, then explains the reviewed change to a colleague. Labels only: Scope, Context, Explain.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-code-best-practices/03-context-and-accountability",
+      "path": "public/blog/claude-code-best-practices/03-context-and-accountability.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-a3ab4fd0-7099-4a19-a1e4-47ddbee3c53d.png",
+      "alt": "The Sthuthi guide corrects an agent's context drift and explains the reviewed change to a colleague.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "claude-certified-architect",
+      "name": "featured",
+      "title": "DESIGN KNOWLEDGE. REAL-WORLD JUDGMENT.",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: featured cover, landscape 1200:630 aspect. Exact headline: \"DESIGN KNOWLEDGE. REAL-WORLD JUDGMENT.\". Scene: The guide compares a system architecture blueprint with a live repository workbench, illustrating that knowledge exams and observed practical work demonstrate different things. No diploma, no official badge.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-certified-architect/featured",
+      "path": "public/blog/claude-certified-architect/featured-editorial.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-0a2dc411-fb32-40d7-9a5c-3659942596a5.png",
+      "alt": "The Sthuthi guide compares architecture design knowledge with observed repository work.",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "slug": "claude-certified-architect",
+      "name": "01-architecture-domains",
+      "title": "ARCHITECTURE IS MORE THAN CODE",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"ARCHITECTURE IS MORE THAN CODE\". Scene: The guide connects five equal conceptual modules labelled Architecture, Workflows, Prompts, Tools, Reliability around an agent-system blueprint. This is a conceptual map, not weighted exam data; no invented scores.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-certified-architect/01-architecture-domains",
+      "path": "public/blog/claude-certified-architect/01-architecture-domains.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-788faf26-713d-4ac7-964a-7c7206ed15fb.png",
+      "alt": "Five architecture concepts connect orchestration, workflows, prompts, tools and reliability.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "claude-certified-architect",
+      "name": "02-knowledge-and-practice",
+      "title": "KNOWLEDGE AND PRACTICE",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"KNOWLEDGE AND PRACTICE\". Scene: Two distinct panels: scenario questions and an architecture sketch, versus a repository diff, tests and human review. Guide bridges them. Labels: Design decisions; Observed work. Neither is depicted as replacing the other.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-certified-architect/02-knowledge-and-practice",
+      "path": "public/blog/claude-certified-architect/02-knowledge-and-practice.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-84c81137-318c-49c3-a6bc-31810cb8acaf.png",
+      "alt": "A scenario-based design decision and an observed repository task provide different kinds of evidence.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "claude-certifications-explained",
+      "name": "featured",
+      "title": "CHOOSE BY THE WORK YOU DO",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: featured cover, landscape 1200:630 aspect. Exact headline: \"CHOOSE BY THE WORK YOU DO\". Scene: The guide helps three professionals choose between business-use work, building an application and designing a system. Role-fit editorial scene with three workstations. No official badge or diploma, no pricing or exam count.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-certifications-explained/featured",
+      "path": "public/blog/claude-certifications-explained/featured-editorial.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-b4f2f7f3-3564-4055-a97e-1d562ea475c4.png",
+      "alt": "The Sthuthi guide matches business, application-building and system-design work to learning routes.",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "slug": "claude-certifications-explained",
+      "name": "01-role-fit",
+      "title": "MATCH THE ROUTE TO THE ROLE",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"MATCH THE ROUTE TO THE ROLE\". Scene: The guide sorts work samples into three clear trays: Business use, Application building, System design. A separate repository work sample is labelled Observed practice. These are different evidence types, not an invented mandatory exam sequence.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-certifications-explained/01-role-fit",
+      "path": "public/blog/claude-certifications-explained/01-role-fit.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-1c56ccab-b2c2-4e1f-9990-03377ddb8df8.png",
+      "alt": "The Sthuthi guide sorts work samples by business use, application building, system design and observed practice.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "claude-certifications-explained",
+      "name": "02-exam-and-work-sample",
+      "title": "EXAM KNOWLEDGE. WORK-SAMPLE EVIDENCE.",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"EXAM KNOWLEDGE. WORK-SAMPLE EVIDENCE.\". Scene: Guide beside two clear evidence boards: a proctored knowledge exam with scenario questions; a supervised repository task with diff, tests and explanation. Labels Knowledge and Practice. No certification badges, partnerships, fees or eligibility claims.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png"
+      ],
+      "key": "claude-certifications-explained/02-exam-and-work-sample",
+      "path": "public/blog/claude-certifications-explained/02-exam-and-work-sample.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-703db863-34cf-41a9-8721-ebfea26eb62c.png",
+      "alt": "Knowledge-exam questions sit beside repository diffs, tests and explanations as distinct evidence.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "claude-code-vs-github-copilot-for-teams",
+      "name": "featured",
+      "title": "ONE TEAM. TWO WORKFLOWS.",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: featured cover, landscape 1200:630 aspect. Exact headline: \"ONE TEAM. TWO WORKFLOWS.\". Scene: The guide compares a Claude Code task-driven terminal/repository workflow with a GitHub Copilot editor pairing workflow. Both converge on one reviewed pull request. Incorporate supplied Claude Code and GitHub Copilot logo references discreetly, not endorsement.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/github-copilot-logo.png"
+      ],
+      "key": "claude-code-vs-github-copilot-for-teams/featured",
+      "path": "public/blog/claude-code-vs-github-copilot-for-teams/featured-editorial.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-c740e13a-3d7d-402d-a1cd-e9f6e5f8a306.png",
+      "alt": "Claude Code and GitHub Copilot workflows converge on a reviewed pull request.",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "slug": "claude-code-vs-github-copilot-for-teams",
+      "name": "01-delegation-and-pairing",
+      "title": "DELEGATE A TASK. PAIR ON A CHANGE.",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"DELEGATE A TASK. PAIR ON A CHANGE.\". Scene: Two readable scenes: Claude Code receives a task brief then produces a multi-file diff; Copilot supports an engineer reviewing an editor change. Guide points to the different starting points. Both have human review. Do not imply Copilot cannot run agents.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/github-copilot-logo.png"
+      ],
+      "key": "claude-code-vs-github-copilot-for-teams/01-delegation-and-pairing",
+      "path": "public/blog/claude-code-vs-github-copilot-for-teams/01-delegation-and-pairing.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-8e6218cf-00bb-4bc6-8c1e-916c35771929.png",
+      "alt": "A scoped Claude Code task and Copilot-assisted editor pairing use different starting points with human review.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "claude-code-vs-github-copilot-for-teams",
+      "name": "02-shared-review",
+      "title": "DIFFERENT TOOLS. ONE REVIEW STANDARD.",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"DIFFERENT TOOLS. ONE REVIEW STANDARD.\". Scene: Two streams labelled Claude Code and GitHub Copilot enter the same human review checkpoint: Scope, Tests, Security. The guide checks evidence before the merge gate. No third tool or three-way comparison.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/github-copilot-logo.png"
+      ],
+      "key": "claude-code-vs-github-copilot-for-teams/02-shared-review",
+      "path": "public/blog/claude-code-vs-github-copilot-for-teams/02-shared-review.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-5f76fe8c-48cb-415f-a9b0-a1684859c901.png",
+      "alt": "Claude Code and GitHub Copilot changes pass the same scope, testing and security checkpoint.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "cursor-vs-claude-code-for-teams",
+      "name": "featured",
+      "title": "CHOOSE THE WORKFLOW. KEEP THE STANDARD.",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: featured cover, landscape 1200:630 aspect. Exact headline: \"CHOOSE THE WORKFLOW. KEEP THE STANDARD.\". Scene: The guide compares an editor-centred Cursor workstation with a task-centred Claude Code workflow spanning terminal, repository and CI; both lead to a human-reviewed change. Use supplied tool logos, editorial context only.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/cursor-logo.png"
+      ],
+      "key": "cursor-vs-claude-code-for-teams/featured",
+      "path": "public/blog/cursor-vs-claude-code-for-teams/featured-editorial.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-45fdf260-a2a1-4117-b99b-ffa6dbb68bf2.png",
+      "alt": "Cursor's editor-centred workflow and Claude Code's task-centred workflow lead to reviewed changes.",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "slug": "cursor-vs-claude-code-for-teams",
+      "name": "01-editor-and-task",
+      "title": "EDITOR-FIRST. TASK-FIRST.",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"EDITOR-FIRST. TASK-FIRST.\". Scene: Guide demonstrates two starting points: an editor with selected code and inline review labelled Cursor; a scoped task that moves across Terminal, IDE and CI labelled Claude Code. Both can make multi-file changes; no capability hierarchy.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/cursor-logo.png"
+      ],
+      "key": "cursor-vs-claude-code-for-teams/01-editor-and-task",
+      "path": "public/blog/cursor-vs-claude-code-for-teams/01-editor-and-task.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-1388065b-ced6-4746-9011-71e4a56d2253.png",
+      "alt": "The Sthuthi guide compares editor-first Cursor work with Claude Code tasks across terminal, IDE and CI.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "slug": "cursor-vs-claude-code-for-teams",
+      "name": "02-governance-review",
+      "title": "SET THE CONTROLS BEFORE ROLLOUT",
+      "prompt": "Use case: productivity-visual. Generate ONE finished original raster editorial illustration for the Sthuthi Technologies blog. References: character sheet is identity/style anchor (one guide only, short wavy black hair, orange blazer with small S mark, grey blouse, charcoal trousers); finished blog cover is style reference; brand logo is brand reference. Match illustrated hand-drawn editorial shading, clean confident charcoal outlines, paper #F5F3EE background, vivid orange #FF4F1F, charcoal #101820 and restrained grey-blue #5B6570. No green/red/blue interface accents, no photographic rendering, no shiny 3D, no placeholder grids, no gibberish code/text. Include small Sthuthi Technologies wordmark/logo from reference in safe upper margin; no invented official certification badges or partnership claims. Short bold Archivo-like headings, legible at article width. Content-rich purposeful illustration, generous breathing room and safe edges. No rounded panel montage or collage of multiple deliverables. Asset type: inline article illustration, landscape 4:3 aspect. Exact headline: \"SET THE CONTROLS BEFORE ROLLOUT\". Scene: The guide checks a shared organisation control board for Cursor and Claude Code. Four conceptual tiles labelled Access, Repository scope, Review, Audit evidence; permissions locks and review trays. No feature-tier claims or prices, no third coding tool.",
+      "refs": [
+        "/Users/vikky/Desktop/skill-dev/public/art/sthuthi-guide-character-sheet.png",
+        "/Users/vikky/Desktop/skill-dev/public/blog/claude-code-review-checklist/featured.png",
+        "/Users/vikky/Desktop/skill-dev/public/brand/logo-horizontal.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/claude-code-logo.png",
+        "/Users/vikky/Desktop/skill-dev/public/tools/cursor-logo.png"
+      ],
+      "key": "cursor-vs-claude-code-for-teams/02-governance-review",
+      "path": "public/blog/cursor-vs-claude-code-for-teams/02-governance-review.png",
+      "generatedSource": "/Users/vikky/.codex/generated_images/01a0af40-a5fd-71a0-916d-06aa6c7d97cb/exec-33724be2-faf1-4e7d-9b66-db54b4f65249.png",
+      "alt": "The Sthuthi guide checks access, repository scope, review and audit evidence before a two-tool rollout.",
+      "width": 1000,
+      "height": 750
+    }
+  ]
+}

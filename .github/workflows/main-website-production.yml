@@ -1,0 +1,119 @@
+name: Main website production
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - Dockerfile.main-website
+      - Dockerfile.main-website.dockerignore
+      - infra/main-website/**
+      - infra/iam/github-deploy-policy.json
+      - src/**
+      - public/**
+      - api/**
+      - scripts/prerender.mjs
+      - scripts/crawl-assets.mjs
+      - scripts/deploy-main-website-ecs.mjs
+      - scripts/verify-aws-main-site.mjs
+      - scripts/verify-main-website-production.mjs
+      - scripts/verify-production-credentials-cache.mjs
+      - package.json
+      - package-lock.json
+      - vite.config.ts
+      - tsconfig.json
+      - tsconfig.app.json
+      - tsconfig.node.json
+      - index.html
+      - .github/workflows/main-website-production.yml
+  workflow_dispatch:
+
+concurrency:
+  group: main-website-production
+  cancel-in-progress: false
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04-arm
+    env:
+      AWS_REGION: ${{ vars.AWS_REGION || 'ap-south-1' }}
+      AWS_ACCOUNT_ID: ${{ vars.AWS_ACCOUNT_ID || '355628740109' }}
+      ECR_REPOSITORY: ${{ vars.ECR_REPOSITORY || 'sthuthi-tech-production/main' }}
+      ECS_CLUSTER: ${{ vars.ECS_CLUSTER || 'sthuthi-academy-production' }}
+      ECS_SERVICE: ${{ vars.ECS_SERVICE || 'sthuthi-tech-production-main' }}
+      ECS_TASK_FAMILY: ${{ vars.ECS_TASK_FAMILY || 'sthuthi-tech-production-main' }}
+      ECS_CONTAINER_NAME: ${{ vars.ECS_CONTAINER_NAME || 'website' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install and test
+        run: |
+          npm ci
+          npm run build
+          npm run test:server
+          npm run test:main-site
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Login to Amazon ECR
+        id: ecr-login
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build and push image
+        id: build-image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: Dockerfile.main-website
+          platforms: linux/arm64
+          push: true
+          tags: |
+            ${{ steps.ecr-login.outputs.registry }}/${{ env.ECR_REPOSITORY }}:main-${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Deploy to ECS
+        id: ecs-deploy
+        env:
+          IMAGE_DIGEST: ${{ steps.build-image.outputs.digest }}
+        run: |
+          node scripts/deploy-main-website-ecs.mjs | tee deploy-result.json
+
+      - name: Wait for service stability
+        run: |
+          aws ecs wait services-stable \
+            --cluster "${{ env.ECS_CLUSTER }}" \
+            --services "${{ env.ECS_SERVICE }}" \
+            --region "${{ env.AWS_REGION }}"
+
+      - name: Production smoke tests
+        run: |
+          npm run test:production-smoke
+          node scripts/verify-production-credentials-cache.mjs
+
+      - name: Deployment summary
+        if: always()
+        run: |
+          if [ -f deploy-result.json ]; then
+            echo "## Main website deploy" >> "$GITHUB_STEP_SUMMARY"
+            echo '```json' >> "$GITHUB_STEP_SUMMARY"
+            cat deploy-result.json >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi

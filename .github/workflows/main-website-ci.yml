@@ -1,0 +1,32 @@
+name: Main website CI
+
+# Build and test pull requests. Never touches AWS; deploys happen only from main
+# via main-website-production.yml.
+on:
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: main-website-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install, build and test
+        run: |
+          npm ci
+          npm run build
+          npm run test:server
+          npm run test:main-site
