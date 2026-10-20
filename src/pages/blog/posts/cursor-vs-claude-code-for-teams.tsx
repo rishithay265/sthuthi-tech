@@ -100,7 +100,7 @@ export function CursorVsClaudeCodeForTeamsPost() {
         GitHub Actions or GitLab CI/CD, on a schedule, or triggered from Slack. That suits teams that want to hand off
         whole tasks, such as test backfills, dependency updates or first-pass reviews, and come back to a pull request.
       </p>
-      <BlogImage imageKey="cursor-vs-claude-code-vs-codex-for-teams/01-workflow-fit" />
+      <BlogImage imageKey="cursor-vs-claude-code-for-teams/01-editor-and-task" />
 
       <h2>What changes for your reviewers</h2>
       <p>
@@ -150,7 +150,7 @@ export function CursorVsClaudeCodeForTeamsPost() {
         The pattern is the same on both sides: single sign-on and analytics on the team plan, audit logs and SCIM on
         enterprise. If your security team needs audit logs from day one, budget for the enterprise tier of either.
       </p>
-      <BlogImage imageKey="cursor-vs-claude-code-vs-codex-for-teams/03-governance-checks" />
+      <BlogImage imageKey="cursor-vs-claude-code-for-teams/02-governance-review" />
 
       <h2>Seat cost for a team</h2>
       <p>

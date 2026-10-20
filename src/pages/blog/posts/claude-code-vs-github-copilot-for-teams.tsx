@@ -78,7 +78,7 @@ export function ClaudeCodeVsGitHubCopilotForTeamsPost() {
         from an issue or pull request. Claude Code, for its part, runs inside VS Code and JetBrains as well as the
         terminal. But the centre of gravity is still different, and that's what your team will feel day to day.
       </p>
-      <BlogImage imageKey="cursor-vs-claude-code-vs-codex-for-teams/01-workflow-fit" />
+      <BlogImage imageKey="claude-code-vs-github-copilot-for-teams/01-delegation-and-pairing" />
 
       <h2>Better together: Claude inside GitHub</h2>
       <p>
@@ -124,7 +124,7 @@ export function ClaudeCodeVsGitHubCopilotForTeamsPost() {
         </Link>{" "}
         covers both.
       </p>
-      <BlogImage imageKey="cursor-vs-claude-code-vs-codex-for-teams/04-one-review-standard" />
+      <BlogImage imageKey="claude-code-vs-github-copilot-for-teams/02-shared-review" />
 
       <h2>Cost for a team</h2>
       <div className="my-6 overflow-x-auto">

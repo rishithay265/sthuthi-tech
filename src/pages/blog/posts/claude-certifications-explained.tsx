@@ -128,7 +128,7 @@ export function ClaudeCertificationsExplainedPost() {
           </tbody>
         </table>
       </div>
-      <BlogImage imageKey="claude-certified-developer-foundations/01-access-and-fit" />
+      <BlogImage imageKey="claude-certifications-explained/01-role-fit" />
 
       <h2>The four exams in more detail</h2>
       <h3 className="mt-6 font-heading text-lg font-bold">Claude Certified Associate – Foundations (CCAO-F)</h3>
@@ -254,6 +254,8 @@ export function ClaudeCertificationsExplainedPost() {
         </Link>{" "}
         for the wider picture.
       </p>
+
+      <BlogImage imageKey="claude-certifications-explained/02-exam-and-work-sample" />
 
       <p className="mt-8 text-[13px] text-muted-foreground">
         Sources:{" "}

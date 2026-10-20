@@ -112,7 +112,7 @@ export function ClaudeCertifiedArchitectPost() {
         productivity tools, Claude Code in continuous integration, and structured data extraction. The guide stresses
         practical judgment about architecture, configuration and trade-offs, not just definitions.
       </p>
-      <BlogImage imageKey="claude-certified-developer-foundations/02-eight-domain-blueprint" />
+      <BlogImage imageKey="claude-certified-architect/01-architecture-domains" />
 
       <h2>What the Professional exam covers</h2>
       <p>The Professional guide lists seven domains:</p>
@@ -160,6 +160,8 @@ export function ClaudeCertifiedArchitectPost() {
         </Link>{" "}
         answers that directly, and it isn't limited to partner organisations.
       </p>
+
+      <BlogImage imageKey="claude-certified-architect/02-knowledge-and-practice" />
 
       <h2>Is it worth it?</h2>
       <ul className="list-disc space-y-2 pl-5">

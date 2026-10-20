@@ -63,7 +63,7 @@ export function ClaudeCodeBestPracticesPost() {
         the plan before code moves. Skip it for small, obvious changes: Anthropic's own rule of thumb is that if you can
         describe the diff in one sentence, you don't need a plan.
       </p>
-      <BlogImage imageKey="claude-code-rollout-playbook/01-90-day-roadmap" />
+      <BlogImage imageKey="claude-code-best-practices/01-plan-before-change" />
 
       <h2>3. Give Claude a way to check its own work</h2>
       <p>
@@ -107,7 +107,7 @@ export function ClaudeCodeBestPracticesPost() {
         </Link>{" "}
         turns this into ten checks you can paste into a pull request template.
       </p>
-      <BlogImage imageKey="cursor-vs-claude-code-vs-codex-for-teams/04-one-review-standard" />
+      <BlogImage imageKey="claude-code-best-practices/02-review-evidence" />
 
       <h2>7. Check the usual security failure modes</h2>
       <p>
@@ -138,6 +138,8 @@ export function ClaudeCodeBestPracticesPost() {
         "I liked that the certification treated the engineer as accountable for the outcome. That is exactly how these
         tools need to be adopted in serious technical environments."
       </blockquote>
+
+      <BlogImage imageKey="claude-code-best-practices/03-context-and-accountability" />
 
       <h2>Making these a team standard</h2>
       <p>

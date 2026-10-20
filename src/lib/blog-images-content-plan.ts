@@ -1,32 +1,18 @@
 export const CONTENT_PLAN_IMAGES: Record<string, { src: string; alt: string; width: number; height: number }> = {
-  "cursor-vs-claude-code-for-teams/featured": {
-    src: "/blog/cursor-vs-claude-code-for-teams/featured.png",
-    alt: "Cursor and Claude Code logos compared for a team standardising on one AI coding tool.",
-    width: 1200,
-    height: 630,
-  },
-  "claude-code-vs-github-copilot-for-teams/featured": {
-    src: "/blog/claude-code-vs-github-copilot-for-teams/featured.png",
-    alt: "Claude Code and GitHub Copilot compared as an agent and a pair programmer for engineering teams.",
-    width: 1200,
-    height: 630,
-  },
-  "claude-certifications-explained/featured": {
-    src: "/blog/claude-certifications-explained/featured.png",
-    alt: "Anthropic's four Claude certification exams listed by code for a 2026 comparison.",
-    width: 1200,
-    height: 630,
-  },
-  "claude-certified-architect/featured": {
-    src: "/blog/claude-certified-architect/featured.png",
-    alt: "Claude Certified Architect Foundations and Professional exams compared for engineers.",
-    width: 1200,
-    height: 630,
-  },
-  "claude-code-best-practices/featured": {
-    src: "/blog/claude-code-best-practices/featured.png",
-    alt: "Nine Claude Code best practices for engineering teams, from task framing to accountability.",
-    width: 1200,
-    height: 630,
-  },
+  "claude-code-best-practices/featured": {"src":"/blog/claude-code-best-practices/featured-editorial.png","alt":"The Sthuthi guide directs a scoped Claude Code task, reviews test evidence and owns the merge decision.","width":1200,"height":630},
+  "claude-code-best-practices/01-plan-before-change": {"src":"/blog/claude-code-best-practices/01-plan-before-change.png","alt":"The Sthuthi guide plans repository exploration, implementation and verification before changing code.","width":1000,"height":750},
+  "claude-code-best-practices/02-review-evidence": {"src":"/blog/claude-code-best-practices/02-review-evidence.png","alt":"The Sthuthi guide reviews a diff against scope, unchanged tests and permission boundaries.","width":1000,"height":750},
+  "claude-code-best-practices/03-context-and-accountability": {"src":"/blog/claude-code-best-practices/03-context-and-accountability.png","alt":"The Sthuthi guide corrects an agent's context drift and explains the reviewed change to a colleague.","width":1000,"height":750},
+  "claude-certified-architect/featured": {"src":"/blog/claude-certified-architect/featured-editorial.png","alt":"The Sthuthi guide compares architecture design knowledge with observed repository work.","width":1200,"height":630},
+  "claude-certified-architect/01-architecture-domains": {"src":"/blog/claude-certified-architect/01-architecture-domains.png","alt":"Five architecture concepts connect orchestration, workflows, prompts, tools and reliability.","width":1000,"height":750},
+  "claude-certified-architect/02-knowledge-and-practice": {"src":"/blog/claude-certified-architect/02-knowledge-and-practice.png","alt":"A scenario-based design decision and an observed repository task provide different kinds of evidence.","width":1000,"height":750},
+  "claude-certifications-explained/featured": {"src":"/blog/claude-certifications-explained/featured-editorial.png","alt":"The Sthuthi guide matches business, application-building and system-design work to learning routes.","width":1200,"height":630},
+  "claude-certifications-explained/01-role-fit": {"src":"/blog/claude-certifications-explained/01-role-fit.png","alt":"The Sthuthi guide sorts work samples by business use, application building, system design and observed practice.","width":1000,"height":750},
+  "claude-certifications-explained/02-exam-and-work-sample": {"src":"/blog/claude-certifications-explained/02-exam-and-work-sample.png","alt":"Knowledge-exam questions sit beside repository diffs, tests and explanations as distinct evidence.","width":1000,"height":750},
+  "claude-code-vs-github-copilot-for-teams/featured": {"src":"/blog/claude-code-vs-github-copilot-for-teams/featured-editorial.png","alt":"Claude Code and GitHub Copilot workflows converge on a reviewed pull request.","width":1200,"height":630},
+  "claude-code-vs-github-copilot-for-teams/01-delegation-and-pairing": {"src":"/blog/claude-code-vs-github-copilot-for-teams/01-delegation-and-pairing.png","alt":"A scoped Claude Code task and Copilot-assisted editor pairing use different starting points with human review.","width":1000,"height":750},
+  "claude-code-vs-github-copilot-for-teams/02-shared-review": {"src":"/blog/claude-code-vs-github-copilot-for-teams/02-shared-review.png","alt":"Claude Code and GitHub Copilot changes pass the same scope, testing and security checkpoint.","width":1000,"height":750},
+  "cursor-vs-claude-code-for-teams/featured": {"src":"/blog/cursor-vs-claude-code-for-teams/featured-editorial.png","alt":"Cursor's editor-centred workflow and Claude Code's task-centred workflow lead to reviewed changes.","width":1200,"height":630},
+  "cursor-vs-claude-code-for-teams/01-editor-and-task": {"src":"/blog/cursor-vs-claude-code-for-teams/01-editor-and-task.png","alt":"The Sthuthi guide compares editor-first Cursor work with Claude Code tasks across terminal, IDE and CI.","width":1000,"height":750},
+  "cursor-vs-claude-code-for-teams/02-governance-review": {"src":"/blog/cursor-vs-claude-code-for-teams/02-governance-review.png","alt":"The Sthuthi guide checks access, repository scope, review and audit evidence before a two-tool rollout.","width":1000,"height":750}
 }

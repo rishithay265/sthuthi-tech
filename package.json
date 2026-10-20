@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:server": "node --test infra/main-website/server.test.mjs",
+    "test:main-site": "node scripts/verify-aws-main-site.mjs",
+    "test:production-smoke": "node scripts/verify-main-website-production.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
