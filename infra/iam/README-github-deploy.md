@@ -48,7 +48,7 @@ Using the GitHub CLI:
 gh variable set AWS_ROLE_ARN --body 'arn:aws:iam::355628740109:role/SthuthiMainWebsiteGithubDeploy'
 ```
 
-Trust policy `sub` is limited to `repo:Helsinki-Code/sthuthi-tech:ref:refs/heads/main`, so only runs on `main` (pushes and manual dispatches) can assume the role; pull requests cannot. Adjust [`github-deploy-trust.json`](github-deploy-trust.json) if the repository moves.
+Trust policy `sub` is limited to `main` of this repo, in both the legacy and immutable-ID formats (this repo uses immutable subjects), so only runs on `main` (pushes and manual dispatches) can assume the role; pull requests cannot. Adjust [`github-deploy-trust.json`](github-deploy-trust.json) if the repository moves.
 
 ## 4. Automatic rollback (recommended, one-time)
 

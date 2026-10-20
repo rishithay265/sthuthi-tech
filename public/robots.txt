@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /legal/
+# Legal pages carry noindex in HTML; allow crawling so it can be read.
 
 Sitemap: https://sthuthi-tech.com/sitemap.xml
