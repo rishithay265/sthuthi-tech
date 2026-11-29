@@ -18,11 +18,12 @@ export function CookiePolicyPage() {
             title: "The short version",
             body: (
               <p>
-                This site runs one analytics tool — Google Analytics — and
-                stores one local preference in your browser. It doesn't run
-                advertising cookies or sell data to third parties. Both are
-                described below in full, not summarised behind a blanket
-                "we use cookies to improve your experience" banner.
+                This site runs one analytics tool (Google Analytics), one ad
+                measurement pixel (OpenAI Ads), and stores one local
+                preference in your browser. Checkout pages are run by Stripe.
+                We don't sell data to third parties. Each is described below
+                in full, not summarised behind a blanket "we use cookies to
+                improve your experience" banner.
               </p>
             ),
           },
@@ -49,6 +50,32 @@ export function CookiePolicyPage() {
                   Google's browser add-on
                 </a>
                 , or block it with any standard tracker/ad blocker.
+              </p>
+            ),
+          },
+          {
+            title: "OpenAI Ads measurement pixel",
+            body: (
+              <p>
+                Every page loads OpenAI's ad measurement pixel so we can see
+                whether ads we run on ChatGPT lead to bookings. It reports
+                page visits, and a conversion when you complete a purchase.
+                It may set its own cookies or browser storage to connect an
+                ad click with a later purchase. Our server also reports each
+                completed purchase to OpenAI with only an order reference,
+                never your name, email or payment details. You can block the
+                pixel with any standard tracker or ad blocker.
+              </p>
+            ),
+          },
+          {
+            title: "Stripe Checkout",
+            body: (
+              <p>
+                When you buy seats, you're sent to a payment page hosted by
+                Stripe, which sets its own cookies there for fraud prevention
+                and to complete the payment. Stripe's privacy policy applies
+                to that page.
               </p>
             ),
           },

@@ -99,7 +99,7 @@ export const INDIA_PAGES: IndiaPage[] = [
       {
         question: "How is it priced for colleges?",
         answer:
-          "We quote per batch, based on the number of students and the schedule. Tell us your batch size and semester, and we'll quote on a short call.",
+          "Student seats are from $99 per student and can be booked online. Indian colleges can also get an INR quote per batch, based on the number of students and the schedule: tell us your batch size and semester, and we'll quote on a short call.",
       },
       {
         question: "Which students is it for?",
@@ -198,7 +198,7 @@ export const INDIA_PAGES: IndiaPage[] = [
       {
         question: "How is it priced?",
         answer:
-          "We quote per cohort, based on headcount and levels. There's no published price list.",
+          "The Claude Code track is from $599 per engineer and can be booked online in USD. Indian companies can also get an INR quote per cohort, based on headcount and levels.",
       },
     ],
     cta: {

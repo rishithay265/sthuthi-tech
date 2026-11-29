@@ -46,7 +46,7 @@ export const COMPARE_VERIFIED_ON = "6 October 2026"
 /** Short, shared statement of Sthuthi's own limits, shown on every comparison page. */
 export const STHUTHI_LIMITS = [
   "Our credential is independent. Anthropic does not issue or endorse it, and it does not count toward Anthropic partner tiers.",
-  "We quote per cohort and don't publish a price list or pass rates.",
+  "Our Claude Code track is from $599 per engineer and can be booked online; larger cohorts are quoted. We don't publish pass rates.",
   "We are new. Our cohorts so far are with companies, not yet with colleges.",
 ]
 
@@ -115,7 +115,7 @@ export const COMPARE_PAGES: ComparePage[] = [
         ["Exam-prep courses", "Learning Tree (prepares you for Anthropic's exams)", "Prep only, no own credential", "Open registration; the exam itself needs partner access", "Not published"],
         ["Claude Code course certificate", "Coursera / Vanderbilt University", "Two graded assignments", "Anyone", "Free to enrol; certificate and Claude Code subscription are paid"],
         ["Team workshops and bootcamps", "claudeworkshop.com, claudeimplementation.com and others", "Not stated on the pages we checked", "Teams", "Not published on the pages we checked"],
-        ["Sthuthi Claude Code track", "Sthuthi Technologies (independent)", "Proctored live repository task, human-reviewed", "Any company or institution", "Quoted per cohort"],
+        ["Sthuthi Claude Code track", "Sthuthi Technologies (independent)", "Proctored live repository task, human-reviewed", "Any company or institution", "From $599 per engineer"],
       ],
     },
     sections: [
@@ -177,7 +177,7 @@ export const COMPARE_PAGES: ComparePage[] = [
       {
         question: "Which option is cheapest?",
         answer:
-          "Anthropic's courses are free, and Coursera lets you enrol for free and pay only for the certificate. For assessed options, CCDV-F costs $125 per exam, while our track is quoted per cohort.",
+          "Anthropic's courses are free, and Coursera lets you enrol for free and pay only for the certificate. For assessed options, CCDV-F costs $125 per exam, while our track is from $599 per engineer, including training, the assessment and the certificate.",
       },
       {
         question: "Can I combine these?",
@@ -208,7 +208,7 @@ export const COMPARE_PAGES: ComparePage[] = [
       rows: [
         ["Issuer", "Anthropic", "Sthuthi Technologies, independent"],
         ["Who can take it", "Exam and badge: Claude Partner Network organisations. Courses: anyone", "Any company or institution"],
-        ["Cost", "CCDV-F $125 per exam. Partner badge and courses free", "Quoted per cohort"],
+        ["Cost", "CCDV-F $125 per exam. Partner badge and courses free", "From $599 per engineer, including training"],
         ["What it covers", "CCDV-F: the wider Claude platform (API, Agent SDK, MCP, Claude Code). Badge: deploying Claude Code for clients", "Using Claude Code in a repository: task framing, diff review, permissions"],
         ["Assessment", "Proctored exam; capstone and scenario questions for the badge; quiz for courses", "Proctored live task in a repository, reviewed by a human assessor"],
         ["Counts toward Anthropic partner tiers", "Yes (Anthropic's own exams)", "No"],
@@ -243,7 +243,7 @@ export const COMPARE_PAGES: ComparePage[] = [
       {
         heading: "Where we fall short",
         paragraphs: [
-          "Our credential is newer and less widely recognised than Anthropic's. We don't publish pass rates or a price list. Our cohorts so far are with companies, and we have no placement or hiring data to offer.",
+          "Our credential is newer and less widely recognised than Anthropic's. We don't publish pass rates. Our cohorts so far are with companies, and we have no placement or hiring data to offer.",
         ],
       },
     ],
@@ -294,7 +294,7 @@ export const COMPARE_PAGES: ComparePage[] = [
         ["Duration", "A day or two; claudeimplementation.com lists a 2-day bootcamp", "Typically a 2 to 4 week cohort"],
         ["Ends with", "Not stated on the pages we checked", "A live repository task reviewed by a human assessor"],
         ["Credential", "Not stated on the pages we checked", "Credential with a verifiable ID"],
-        ["Price", "Not published on the pages we checked", "Quoted per cohort"],
+        ["Price", "Not published on the pages we checked", "From $599 per engineer, bookable online"],
         ["Best when", "You want a fast, intensive team session", "You need proof of what each engineer can do"],
       ],
     },
@@ -363,7 +363,7 @@ export const COMPARE_PAGES: ComparePage[] = [
         ["Example", "Coursera: Claude Code: Software Engineering with Generative AI Agents, from Vanderbilt University", "Sthuthi Claude Code track"],
         ["Length", "Coursera: about 5 hours, 6 modules, self-paced", "Cohort programme plus assessment"],
         ["Assessment", "Coursera: two graded assignments. Udemy courses typically issue a certificate of completion", "Proctored live repository task, human-reviewed"],
-        ["Cost", "Coursera: free to enrol; certificate and a Claude Code subscription are paid", "Quoted per cohort"],
+        ["Cost", "Coursera: free to enrol; certificate and a Claude Code subscription are paid", "From $599 per engineer; student batches from $99 per student"],
         ["Who it suits", "Individual learners, self-paced", "Companies and institutions certifying a group"],
         ["Verification", "Platform certificate link", "Credential ID checked with us"],
       ],

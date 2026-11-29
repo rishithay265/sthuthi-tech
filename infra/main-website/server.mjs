@@ -11,13 +11,34 @@ const redirects = new Map([
   ['/certifications/microsoft-copilot', '/certifications/github-copilot'],
   ['/blog/microsoft-copilot-certification', '/blog/github-copilot-certification'],
 ]);
-const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.ico': 'image/x-icon', '.woff': 'font/woff', '.woff2': 'font/woff2', '.pdf': 'application/pdf', '.mp4': 'video/mp4' };
+const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.csv': 'text/csv; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.ico': 'image/x-icon', '.woff': 'font/woff', '.woff2': 'font/woff2', '.pdf': 'application/pdf', '.mp4': 'video/mp4' };
 
-export async function createMainSiteServer({ directory, contactHandler, trustAlb = false, contactLimit = 5, now = Date.now }) {
+export async function createMainSiteServer({ directory, contactHandler, checkoutHandler, webhookHandler, trustAlb = false, contactLimit = 5, checkoutLimit = 30, now = Date.now }) {
   const root = await realpath(directory);
   await stat(resolve(root, 'index.html'));
   await stat(resolve(root, '404.html'));
-  const claims = new Map();
+  // Per-client request budgets, one map per endpoint, each a 15-minute window.
+  const budgets = { contact: new Map(), checkout: new Map() };
+  const overBudget = (name, client, limit) => {
+    const claims = budgets[name]; const at = now();
+    for (const [key, entry] of claims) if (entry.until <= at) claims.delete(key);
+    const previous = claims.get(client) ?? { count: 0, until: at + 900000 };
+    if (claims.size >= 10000 && !claims.has(client) || previous.count >= limit) return true;
+    previous.count++; claims.set(client, previous);
+    return false;
+  };
+  // Trusted only on private tasks accepting ingress exclusively from the
+  // configured ALB security group, with ALB XFF append mode verified.
+  const clientOf = req => {
+    const xff = req.headers['x-forwarded-for'];
+    const client = trustAlb && typeof xff === 'string' ? xff.split(',').at(-1).trim() : req.socket.remoteAddress;
+    return client && isIP(client) ? client : undefined;
+  };
+  const readBody = async (req, res, max) => {
+    let length = 0; const chunks = [];
+    for await (const chunk of req) { length += chunk.length; if (length <= max) chunks.push(chunk); else { json(res, 413, { ok: false }); req.resume(); return undefined; } }
+    return Buffer.concat(chunks);
+  };
   const json = (res, status, body) => { res.writeHead(status, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(body)); };
   const file = async (res, path, status, head, noStore = false) => {
     const actual = await realpath(path);
@@ -50,25 +71,42 @@ export async function createMainSiteServer({ directory, contactHandler, trustAlb
         if (req.method !== 'POST') { res.setHeader('allow', 'POST'); return json(res, 405, { ok: false }); }
         if (req.headers.origin !== canonical) return json(res, 403, { ok: false, error: 'Request origin is not permitted.' });
         if (!/^application\/json(?:\s*;|$)/i.test(req.headers['content-type'] ?? '')) return json(res, 415, { ok: false });
-        // Trusted only on private tasks accepting ingress exclusively from the
-        // configured ALB security group, with ALB XFF append mode verified.
-        const xff = req.headers['x-forwarded-for'];
-        const client = trustAlb && typeof xff === 'string' ? xff.split(',').at(-1).trim() : req.socket.remoteAddress;
-        if (!client || !isIP(client)) return json(res, 403, { ok: false });
-        const at = now();
-        for (const [key, entry] of claims) if (entry.until <= at) claims.delete(key);
-        const previous = claims.get(client) ?? { count: 0, until: at + 900000 };
-        if (claims.size >= 10000 && !claims.has(client) || previous.count >= contactLimit) return json(res, 429, { ok: false });
-        previous.count++; claims.set(client, previous);
-        let length = 0; const chunks = [];
-        for await (const chunk of req) { length += chunk.length; if (length <= 16384) chunks.push(chunk); else { json(res, 413, { ok: false }); req.resume(); return; } }
+        const client = clientOf(req);
+        if (!client) return json(res, 403, { ok: false });
+        if (overBudget('contact', client, contactLimit)) return json(res, 429, { ok: false });
+        const raw = await readBody(req, res, 16384);
+        if (!raw) return;
         let body;
-        try { body = JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch { return json(res, 400, { ok: false }); }
+        try { body = JSON.parse(raw.toString('utf8')); } catch { return json(res, 400, { ok: false }); }
         if (!body || Array.isArray(body) || typeof body !== 'object' || Object.entries(body).some(([key, value]) => !['name', 'email', 'company', 'reason', 'track', 'message', 'website'].includes(key) || typeof value !== 'string' || value.length > (key === 'message' ? 8000 : 500))) return json(res, 400, { ok: false });
         let status = 200; let ended = false;
         await contactHandler({ method: 'POST', body }, { status(code) { status = code; return this; }, json(value) { if (!ended) { ended = true; json(res, status, value); } } });
         if (!ended) json(res, 502, { ok: false, error: 'Contact delivery was not confirmed.' });
         return;
+      }
+      if (pathname === '/api/checkout' && checkoutHandler) {
+        if (req.method !== 'POST') { res.setHeader('allow', 'POST'); return json(res, 405, { ok: false }); }
+        if (req.headers.origin !== canonical) return json(res, 403, { ok: false, error: 'Request origin is not permitted.' });
+        if (!/^application\/json(?:\s*;|$)/i.test(req.headers['content-type'] ?? '')) return json(res, 415, { ok: false });
+        const client = clientOf(req);
+        if (!client) return json(res, 403, { ok: false });
+        if (overBudget('checkout', client, checkoutLimit)) return json(res, 429, { ok: false, error: 'Too many checkout attempts. Please wait a few minutes.' });
+        const raw = await readBody(req, res, 1024);
+        if (!raw) return;
+        let body;
+        try { body = JSON.parse(raw.toString('utf8')); } catch { return json(res, 400, { ok: false }); }
+        if (!body || Array.isArray(body) || typeof body !== 'object' || Object.keys(body).some(key => !['sku', 'quantity'].includes(key)) || typeof body.sku !== 'string' || body.sku.length > 64 || (body.quantity !== undefined && typeof body.quantity !== 'number')) return json(res, 400, { ok: false });
+        const result = await checkoutHandler({ sku: body.sku, quantity: body.quantity });
+        return json(res, result.status, result.body);
+      }
+      if (pathname === '/api/stripe-webhook' && webhookHandler) {
+        // Called by Stripe's servers: no Origin, authenticated by signature over the exact raw bytes.
+        if (req.method !== 'POST') { res.setHeader('allow', 'POST'); return json(res, 405, { ok: false }); }
+        const raw = await readBody(req, res, 1048576);
+        if (!raw) return;
+        const signature = req.headers['stripe-signature'];
+        const result = await webhookHandler({ rawBody: raw, signature: typeof signature === 'string' ? signature : undefined });
+        return json(res, result.status, result.body);
       }
       if (!['GET', 'HEAD'].includes(req.method)) { res.setHeader('allow', 'GET, HEAD'); return json(res, 405, { ok: false }); }
       if (redirects.has(pathname)) { res.writeHead(308, { location: redirects.get(pathname) + query }); return res.end(); }
@@ -96,8 +134,13 @@ export async function createMainSiteServer({ directory, contactHandler, trustAlb
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   for (const name of ['RESEND_API_KEY', 'CONTACT_FROM_EMAIL', 'CONTACT_TO_EMAIL', 'VERIFY_TO_EMAIL']) if (!process.env[name]) throw new Error(`Required server configuration is missing: ${name}`);
+  // Stripe keys are optional at startup: without them checkout answers 503 and
+  // the rest of the site keeps working.
+  if (!process.env.STRIPE_SECRET_KEY || !process.env.STRIPE_WEBHOOK_SECRET) console.error('Stripe is not configured: online checkout is disabled');
   const { default: contactHandler } = await import('../../api/contact.ts');
-  const server = await createMainSiteServer({ directory: process.env.STATIC_DIRECTORY ?? '/app/dist', contactHandler, trustAlb: process.env.TRUST_ALB === 'true' });
+  const { createCheckout: checkoutHandler } = await import('../../api/checkout.ts');
+  const { handleStripeWebhook: webhookHandler } = await import('../../api/stripe-webhook.ts');
+  const server = await createMainSiteServer({ directory: process.env.STATIC_DIRECTORY ?? '/app/dist', contactHandler, checkoutHandler, webhookHandler, trustAlb: process.env.TRUST_ALB === 'true' });
   const port = Number(process.env.PORT ?? 8080);
   if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Invalid server port');
   server.listen(port, '0.0.0.0');

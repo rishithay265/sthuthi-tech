@@ -341,4 +341,4 @@ export const CLIENTS: ClientMeta[] = [
   },
 ]
 
-export const LEGAL_UPDATED = "17 September 2026"
+export const LEGAL_UPDATED = "29 November 2026"

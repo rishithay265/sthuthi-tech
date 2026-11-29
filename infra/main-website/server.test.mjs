@@ -20,8 +20,14 @@ async function fixture(t, options = {}) {
   await writeFile(join(root, 'dist', 'credentials', 'test.jpg'), 'test-photo');
   await writeFile(join(root, 'private.txt'), 'must never be served');
   await symlink(join(root, 'private.txt'), join(root, 'dist', 'leak.txt'));
-  const submitted = [];
-  const server = await createMainSiteServer({ directory: join(root, 'dist'), contactHandler: async (req, res) => { submitted.push(req.body); res.status(200).json({ ok: true }); }, ...options });
+  const submitted = []; const checkouts = []; const webhooks = [];
+  const server = await createMainSiteServer({
+    directory: join(root, 'dist'),
+    contactHandler: async (req, res) => { submitted.push(req.body); res.status(200).json({ ok: true }); },
+    checkoutHandler: async input => { checkouts.push(input); return { status: 200, body: { ok: true, url: 'https://checkout.stripe.com/c/pay/test' } }; },
+    webhookHandler: async input => { webhooks.push(input); return { status: input.signature === 'good' ? 200 : 400, body: { ok: input.signature === 'good' } }; },
+    ...options,
+  });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   t.after(async () => { server.closeAllConnections(); await new Promise(resolve => server.close(resolve)); });
   const call = (path, { method = 'GET', headers = {}, body } = {}) => new Promise((resolve, reject) => {
@@ -30,7 +36,7 @@ async function fixture(t, options = {}) {
     });
     req.on('error', reject); req.end(body);
   });
-  return { call, submitted };
+  return { call, submitted, checkouts, webhooks };
 }
 const valid = { name: 'Test Person', email: 'test@example.com', company: 'Test', reason: 'book-track', message: 'A test enquiry only.' };
 const contact = (body = valid, headers = {}) => ({ method: 'POST', headers: { origin: 'https://sthuthi-tech.com', 'content-type': 'application/json', ...headers }, body: JSON.stringify(body) });
@@ -92,4 +98,36 @@ test('bounds contact requests and uses only the ALB-appended last address in exp
   assert.equal((await call('/api/contact', contact(valid, { 'x-forwarded-for': 'invalid' }))).status, 403);
   const oversized = await call('/api/contact', contact({ ...valid, message: 'x'.repeat(17000) }, { 'x-forwarded-for': '203.0.113.11' })); assert.equal(oversized.status, 413);
   assert.equal(submitted.length, 1);
+});
+
+const buy = (body = { sku: 'STH-CODEX-TEAMS', quantity: 3 }, headers = {}) => ({ method: 'POST', headers: { origin: 'https://sthuthi-tech.com', 'content-type': 'application/json', ...headers }, body: JSON.stringify(body) });
+test('checkout accepts only a sku and quantity from the site origin and passes no price through', async t => {
+  const { call, checkouts } = await fixture(t);
+  const ok = await call('/api/checkout', buy()); assert.equal(ok.status, 200); assert.equal(JSON.parse(ok.body).url, 'https://checkout.stripe.com/c/pay/test');
+  assert.deepEqual(checkouts, [{ sku: 'STH-CODEX-TEAMS', quantity: 3 }]);
+  assert.equal((await call('/api/checkout')).status, 405);
+  assert.equal((await call('/api/checkout', buy(undefined, { origin: 'https://attacker.invalid' }))).status, 403);
+  assert.equal((await call('/api/checkout', buy(undefined, { 'content-type': 'text/plain' }))).status, 415);
+  for (const body of [null, [], {}, { sku: 1 }, { sku: 'STH-CODEX-TEAMS', quantity: '3' }, { sku: 'STH-CODEX-TEAMS', unitAmount: 1 }, { sku: 'x'.repeat(65) }]) assert.equal((await call('/api/checkout', buy(body))).status, 400, JSON.stringify(body));
+  assert.equal((await call('/api/checkout', buy({ sku: 'x'.repeat(2000) }))).status, 413);
+  assert.equal(checkouts.length, 1);
+});
+test('bounds checkout attempts per client', async t => {
+  const { call, checkouts } = await fixture(t, { trustAlb: true, checkoutLimit: 2 });
+  const from = ip => buy(undefined, { 'x-forwarded-for': `9.9.9.9, ${ip}` });
+  assert.equal((await call('/api/checkout', from('203.0.113.20'))).status, 200);
+  assert.equal((await call('/api/checkout', from('203.0.113.20'))).status, 200);
+  assert.equal((await call('/api/checkout', from('203.0.113.20'))).status, 429);
+  assert.equal((await call('/api/checkout', from('203.0.113.21'))).status, 200);
+  assert.equal(checkouts.length, 3);
+});
+test('stripe webhook gets the exact raw bytes and signature, needs no origin, and caps size', async t => {
+  const { call, webhooks } = await fixture(t);
+  const payload = '{"id":"evt_1",  "type":"checkout.session.completed"}';
+  const ok = await call('/api/stripe-webhook', { method: 'POST', headers: { 'stripe-signature': 'good', 'content-type': 'application/json; charset=utf-8' }, body: payload });
+  assert.equal(ok.status, 200);
+  assert.ok(Buffer.isBuffer(webhooks[0].rawBody)); assert.equal(webhooks[0].rawBody.toString('utf8'), payload);
+  assert.equal((await call('/api/stripe-webhook', { method: 'POST', body: payload })).status, 400);
+  assert.equal((await call('/api/stripe-webhook')).status, 405);
+  assert.equal((await call('/api/stripe-webhook', { method: 'POST', headers: { 'stripe-signature': 'good' }, body: 'x'.repeat(1048577) })).status, 413);
 });

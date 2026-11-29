@@ -13,9 +13,12 @@ declare global {
 export function trackConversion(
   type: string,
   data: Record<string, string | number | boolean> = {},
+  /** Same ID as the server-side Conversions API event, so OpenAI counts the conversion once. */
+  eventId?: string,
 ) {
   if (typeof window === "undefined" || typeof window.oaiq !== "function") return
-  window.oaiq("measure", type, data)
+  if (eventId) window.oaiq("measure", type, data, { event_id: eventId })
+  else window.oaiq("measure", type, data)
 }
 
 // Falls back to the live Sthuthi Technologies GA4 property so analytics work

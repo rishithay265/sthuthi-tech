@@ -12,8 +12,11 @@ import { CohortProof } from "@/components/site/cohort-proof"
 import { ClosingCta } from "@/components/site/closing-cta"
 import { Button } from "@/components/ui/button"
 import { trackEvent } from "@/lib/analytics"
+import { BookSection } from "@/components/site/buy-box"
+import { formatUsd, productBySku, productJsonLd } from "@/lib/products"
 
 const CONTACT = "/contact?reason=book-track&track=Claude%20Code"
+const PRODUCT = productBySku("STH-CLAUDE-CODE-TEAMS")!
 const PAYZON_STUDY = getCaseStudyForClient("the-payzon")
 
 const PROBLEMS = [
@@ -96,7 +99,7 @@ const FAQ = [
   {
     question: "What does it cost?",
     answer:
-      "We quote per cohort, based on roster size and the levels involved, and give you a number on the scoping call. There's no obligation to go further after that call.",
+      "From $599 per engineer, including training, the proctored assessment and the certificate, plus applicable tax. You can book seats online on this page. Final price is quoted per cohort based on group size and level, so for a larger cohort or a mix of levels we give you a number on a scoping call, with no obligation to go further.",
   },
   {
     question: "Can new hires and senior engineers go through the same track?",
@@ -140,6 +143,7 @@ export function ClaudeCodeTeamsPage() {
         image={`${SITE_URL}${claudeProgrammeImages["teams-hero"].src}`}
         imageAlt={claudeProgrammeImages["teams-hero"].alt}
         structuredData={[
+          productJsonLd(PRODUCT),
           {
             "@context": "https://schema.org",
             "@type": "Course",
@@ -196,6 +200,9 @@ export function ClaudeCodeTeamsPage() {
             onClick={() => trackEvent("cta_click", { location: "claude_code_teams_hero", track: "Claude Code" })}
             render={<Link to={CONTACT}>Scope a Claude Code pilot</Link>}
           />
+          <a href="#book" className="inline-flex h-11 items-center border border-border bg-background px-5 text-[13px] font-semibold hover:bg-muted">
+            Book online from {formatUsd(PRODUCT.unitAmount)} per engineer
+          </a>
           <a
             href="#assessment"
             className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-foreground underline underline-offset-4"
@@ -217,6 +224,19 @@ export function ClaudeCodeTeamsPage() {
       </PageHeader>
 
       <CohortProof />
+      <BookSection
+        sku={PRODUCT.sku}
+        quoteHref={CONTACT}
+        location="claude_code_teams_book"
+        title="Book Claude Code seats for your team."
+        points={[
+          "Training, the proctored assessment and the certificate are included in the per-engineer price.",
+          "2 to 4 week cohort: 90-minute live instructor-led blocks plus async modules, on your own repositories.",
+          "Remote by default; on-site on request. Scheduled around your team's working hours.",
+          "After payment we agree each engineer's level (Foundations, Practitioner or Expert) and the cohort dates with you.",
+          "Certifying a whole team? Most start with a 10 to 20 engineer pilot.",
+        ]}
+      />
       <section className="border-b border-border py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <Reveal className="max-w-2xl">

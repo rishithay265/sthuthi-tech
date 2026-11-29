@@ -10,8 +10,11 @@ import { CohortProof } from "@/components/site/cohort-proof"
 import { ClosingCta } from "@/components/site/closing-cta"
 import { Button } from "@/components/ui/button"
 import { trackEvent } from "@/lib/analytics"
+import { BookSection } from "@/components/site/buy-box"
+import { productBySku, productJsonLd } from "@/lib/products"
 
 const CONTACT = "/contact?reason=book-track&track=Claude%20Code%20(students)"
+const PRODUCT = productBySku("STH-CLAUDE-CODE-STUDENTS")!
 
 type WhyLink = { label: string; to: string } | { label: string; href: string }
 
@@ -67,7 +70,7 @@ const FAQ = [
   {
     question: "How long does it run and how much does it cost?",
     answer:
-      "Schedule, batch size and fees are agreed with each institution, so we can fit your academic calendar. Tell us the size of the batch and we'll quote on a short call.",
+      "From $99 per student, including training, the proctored assessment and the certificate, plus applicable tax. Institutions can book student seats online on this page. Final price is quoted per cohort based on group size and level, and the schedule is agreed with each institution to fit your academic calendar.",
   },
   {
     question: "Can individual students sign up on their own?",
@@ -91,6 +94,7 @@ export function ClaudeCodeStudentsPage() {
         image={`${SITE_URL}${claudeProgrammeImages["students-hero"].src}`}
         imageAlt={claudeProgrammeImages["students-hero"].alt}
         structuredData={[
+          productJsonLd(PRODUCT),
           {
             "@context": "https://schema.org",
             "@type": "Course",
@@ -158,6 +162,18 @@ export function ClaudeCodeStudentsPage() {
       </PageHeader>
 
       <CohortProof />
+      <BookSection
+        sku={PRODUCT.sku}
+        quoteHref={CONTACT}
+        location="claude_code_students_book"
+        title="Book student seats for your batch."
+        points={[
+          "Booked by the institution or placement cell for its students; individual students can't sign up on their own.",
+          "Training, the assessed task and the verifiable credential are included in the per-student price.",
+          "Foundations level, with a lighter, scenario-based assessed task so a whole batch can go through it.",
+          "After payment we agree the batch, timetable and assessment plan with your institution before the programme begins.",
+        ]}
+      />
 
       <section className="border-b border-border py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">

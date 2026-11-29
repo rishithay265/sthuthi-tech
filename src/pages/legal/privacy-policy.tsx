@@ -57,8 +57,13 @@ export function PrivacyPolicyPage() {
                 assigned assessor and program lead. For enterprise cohorts,
                 we share pass/fail status and level with the sponsoring
                 employer's designated contact, since that's the reason the
-                employer enrolled the participant. We do not sell personal
-                data, and we do not share it with advertisers.
+                employer enrolled the participant. Payments on this website
+                are processed by Stripe, which receives your card and billing
+                details directly; we never see or store full card numbers. We
+                do not sell personal data, and we do not give advertisers
+                your name, email or anything you type into our forms. To
+                measure our ads, we tell OpenAI Ads when a purchase happens,
+                identified only by an order reference (see our Cookie Policy).
               </p>
             ),
           },

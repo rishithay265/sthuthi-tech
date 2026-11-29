@@ -6,11 +6,14 @@ import { Reveal } from "@/components/site/reveal"
 import { ClosingCta } from "@/components/site/closing-cta"
 import { CohortProof } from "@/components/site/cohort-proof"
 import { TRACKS } from "@/lib/site-data"
+import { BookSection } from "@/components/site/buy-box"
+import { productBySku, productJsonLd } from "@/lib/products"
 
 const link = "text-brand-orange underline underline-offset-4"
 const WORKERA =
   "https://www.prnewswire.com/news-releases/only-13-of-enterprise-employees-possess-the-critical-skills-to-understand-and-work-with-ai-agents-workera-report-finds-302777709.html"
 const CONTACT = "/contact?reason=book-track"
+const PRODUCT = productBySku("STH-AI-SKILLS-ASSESSMENT")!
 
 const METHOD = [
   { title: "A real task in the real tool", body: "Each person works inside the AI tool they use at work, on a scoped task built around their role, not a multiple-choice quiz about the tool." },
@@ -51,7 +54,7 @@ const FAQ = [
   },
   {
     question: "How much does it cost?",
-    answer: "We quote per cohort, based on headcount, tools and levels, and give you a number on the scoping call.",
+    answer: "From $199 per person assessed, plus applicable tax, and you can book online on this page. Final price is quoted per cohort based on headcount, tools and levels, so for a larger group we give you a number on the scoping call.",
   },
 ]
 
@@ -63,6 +66,7 @@ export function AiSkillsAssessmentPage() {
         description="Most employees misjudge their own AI skills. How a task-based, proctored AI skills assessment shows who can really use the tools, by role and level."
         path="/ai-skills-assessment"
         structuredData={[
+          productJsonLd(PRODUCT),
           {
             "@context": "https://schema.org",
             "@type": "Service",
@@ -182,6 +186,18 @@ export function AiSkillsAssessmentPage() {
       </section>
 
       <CohortProof />
+      <BookSection
+        sku={PRODUCT.sku}
+        quoteHref={CONTACT}
+        location="ai_skills_assessment_book"
+        title="Book AI skills assessments online."
+        points={[
+          "Each person does a proctored, role-based task inside the AI tool they already use, reviewed by a human assessor.",
+          "Claude Code, Codex, GitHub Copilot, Gemini and Cursor have published tracks; custom internal tools are scoped separately.",
+          "You get a result for each person, a credential with a unique ID for each pass, and a team summary.",
+          "After payment we agree tools, roles and levels with you before anyone is assessed.",
+        ]}
+      />
 
       <section className="border-b border-border py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-5 sm:px-8">

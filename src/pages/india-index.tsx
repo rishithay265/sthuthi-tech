@@ -22,7 +22,7 @@ const FAQ = [
   {
     question: "How much does Claude Code training cost in India?",
     answer:
-      "We quote in INR per cohort for companies and per batch for colleges, based on headcount and level. Student batches use the lighter Foundations programme, which is priced well below the engineering-team track.",
+      "List prices are in USD: from $599 per engineer for the Claude Code track and from $99 per student. We also quote in INR per cohort for companies and per batch for colleges, based on headcount and level.",
   },
   {
     question: "Is the training online?",
@@ -184,10 +184,11 @@ export function IndiaIndexPage() {
             </p>
           </Reveal>
           <Reveal delayMs={120}>
-            <h2 className="font-heading text-xl font-bold tracking-tight">Pricing in INR</h2>
+            <h2 className="font-heading text-xl font-bold tracking-tight">Pricing</h2>
             <p className="mt-3 text-[14px] leading-relaxed text-muted-foreground">
-              We quote in INR per cohort for companies and per batch for colleges, based on headcount and level. Student
-              batches use the Foundations programme, priced well below the engineering-team track.
+              List prices are in USD and can be booked online: the Claude Code track is from $599 per engineer, and
+              student batches are from $99 per student. We also quote in INR per cohort for companies and per batch
+              for colleges, based on headcount and level.
             </p>
           </Reveal>
         </div>

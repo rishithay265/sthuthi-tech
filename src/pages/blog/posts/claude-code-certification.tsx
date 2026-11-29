@@ -194,7 +194,7 @@ export function ClaudeCodeCertificationPost() {
               ["Anthropic Skilljar courses", "Free (completion badge, no proctor)", "Anyone with a free account"],
               ["Coursera course certificates", "Free to enrol; the certificate is paid", "Anyone"],
               ["Team workshops", "Quoted by each provider", "Companies"],
-              ["Sthuthi Claude Code track", "Quoted per cohort, based on roster size and level", "Any company"],
+              ["Sthuthi Claude Code track", "From $599 per engineer, including training; larger cohorts quoted", "Any company"],
             ].map(([route, cost, who]) => (
               <tr key={route} className="border-b border-border align-top">
                 <td className="py-2.5 pr-4 font-medium">{route}</td>

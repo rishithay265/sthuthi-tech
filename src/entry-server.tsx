@@ -29,6 +29,7 @@ export function getRoutes(): string[] {
     "/case-studies",
     ...CASE_STUDIES.map((c) => `/case-studies/${c.slug}`),
     "/contact",
+    "/checkout/success",
     "/blog",
     ...BLOG_POSTS.map((p) => `/blog/${p.slug}`),
     "/legal/privacy-policy",

@@ -7,12 +7,16 @@ import { LogoTile } from "@/components/site/logo-tile"
 import { Button } from "@/components/ui/button"
 import { trackEvent } from "@/lib/analytics"
 import { TRACKS } from "@/lib/site-data"
+import { BuyBox } from "@/components/site/buy-box"
+import { formatUsd, productByPath, productJsonLd } from "@/lib/products"
 
 export function CertificationDetailPage() {
   const { slug } = useParams()
   const track = TRACKS.find((t) => t.slug === slug)
 
   if (!track) return <Navigate to="/certifications" replace />
+  const product = productByPath(`/certifications/${track.slug}`)
+  const quoteHref = `/contact?reason=book-track&track=${encodeURIComponent(track.tool)}`
 
   return (
     <>
@@ -21,6 +25,7 @@ export function CertificationDetailPage() {
         description={track.metaDescription}
         path={`/certifications/${track.slug}`}
         structuredData={[
+          ...(product ? [productJsonLd(product)] : []),
           {
             "@context": "https://schema.org",
             "@type": "Course",
@@ -66,11 +71,16 @@ export function CertificationDetailPage() {
             nativeButton={false}
             onClick={() => trackEvent("cta_click", { location: "certification_detail", track: track.tool })}
             render={
-              <Link to={`/contact?reason=book-track&track=${encodeURIComponent(track.tool)}`}>
+              <Link to={quoteHref}>
                 Talk to us about a {track.tool} cohort
               </Link>
             }
           />
+          {product && (
+            <a href="#book" className="inline-flex h-11 items-center border border-border bg-background px-5 text-[13px] font-semibold hover:bg-muted">
+              Book online from {formatUsd(product.unitAmount)} per {product.unit}
+            </a>
+          )}
           <Button
             variant="outline"
             size="lg"
@@ -84,6 +94,9 @@ export function CertificationDetailPage() {
       <section className="border-b border-border py-16 sm:py-20">
         <div className="mx-auto grid max-w-6xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
+            {product && (
+              <div id="book" className="mb-8 scroll-mt-24"><BuyBox sku={product.sku} quoteHref={quoteHref} location="certification_detail" /></div>
+            )}
             <dl className="border border-border">
               {[
                 ["Levels", track.levels],

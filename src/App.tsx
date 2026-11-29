@@ -21,6 +21,7 @@ import { VerifyPage } from "@/pages/verify"
 import { ClientsPage } from "@/pages/clients"
 import { ClientDetailPage } from "@/pages/client-detail"
 import { ContactPage } from "@/pages/contact"
+import { CheckoutSuccessPage } from "@/pages/checkout-success"
 import { BlogIndexPage } from "@/pages/blog"
 import { BlogPostPage } from "@/pages/blog/post"
 import { PrivacyPolicyPage } from "@/pages/legal/privacy-policy"
@@ -54,6 +55,7 @@ function App() {
           <Route path="/case-studies/:slug" element={<CaseStudyPage />} />
           <Route path="/clients/:slug" element={<ClientDetailPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/checkout/success" element={<CheckoutSuccessPage />} />
           <Route path="/blog" element={<BlogIndexPage />} />
           <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/legal/privacy-policy" element={<PrivacyPolicyPage />} />

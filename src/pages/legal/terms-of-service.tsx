@@ -18,9 +18,10 @@ export function TermsOfServicePage() {
             title: "What we provide",
             body: (
               <p>
-                Sthuthi Technologies provides instructor-led and self-paced
-                training on third-party AI tools, followed by a proctored
-                assessment. We are not affiliated with Anthropic, OpenAI,
+                Sthuthi Technologies, LLC, a Delaware limited liability
+                company ("Sthuthi Technologies", "we"), provides
+                instructor-led and self-paced training on third-party AI
+                tools, followed by a proctored assessment. We are not affiliated with Anthropic, OpenAI,
                 GitHub, Microsoft, or Google, and our certifications are our
                 own independent assessment — not an official vendor
                 credential.
@@ -30,13 +31,35 @@ export function TermsOfServicePage() {
           {
             title: "Enrollment and payment",
             body: (
+              <>
+                <p>
+                  A cohort seat is confirmed once payment or a signed purchase
+                  order is received. Seats bought on this website are charged
+                  in US dollars at checkout through Stripe, at the listed
+                  per-seat price plus any applicable tax. After payment we
+                  agree each participant's level and the cohort dates with
+                  you. Larger cohorts, mixed levels and custom programs are
+                  quoted separately.
+                </p>
+                <p className="mt-3">
+                  Rescheduling a confirmed seat is free up to 5 business days
+                  before a cohort starts; after that, a one-time transfer to
+                  the next available cohort is offered at no extra cost.
+                </p>
+              </>
+            ),
+          },
+          {
+            title: "Cancellations and refunds",
+            body: (
               <p>
-                A cohort seat is confirmed once payment or a signed purchase
-                order is received. Rescheduling a confirmed seat is free up
-                to 5 business days before a cohort starts; after that, a
-                one-time transfer to the next available cohort is offered at
-                no extra cost. We don't offer refunds once a cohort has
-                started.
+                Cancel 14 or more days before your cohort's first session and
+                we refund the full amount you paid, to the original payment
+                method. Cancel less than 14 days before the start and we
+                don't refund, but you keep the one-time free transfer to the
+                next available cohort described above. We don't offer refunds
+                once a cohort has started. To cancel, reply to your booking
+                confirmation email or write to support@sthuthi-tech.com.
               </p>
             ),
           },
@@ -95,9 +118,10 @@ export function TermsOfServicePage() {
             title: "Governing law",
             body: (
               <p>
-                These terms are governed by the laws of India. Disputes are
-                subject to the exclusive jurisdiction of the courts where
-                Sthuthi Technologies is registered.
+                These terms are governed by the laws of the State of
+                Delaware, United States, without regard to its conflict-of-law
+                rules. Disputes are subject to the exclusive jurisdiction of
+                the state and federal courts located in Delaware.
               </p>
             ),
           },
