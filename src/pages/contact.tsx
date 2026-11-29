@@ -9,7 +9,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { NativeSelect, NativeSelectOption } from "@/components/ui/native-select"
-import { trackEvent } from "@/lib/analytics"
+import { trackConversion, trackEvent } from "@/lib/analytics"
 import { INSTAGRAM_HANDLE, INSTAGRAM_URL } from "@/lib/social"
 
 const REASONS = [
@@ -53,6 +53,11 @@ export function ContactPage() {
       }
 
       trackEvent("contact_form_submit", { reason: String(data.reason ?? "") })
+      // Booking a track or scoping a custom program is our enrollment conversion;
+      // credential-verification requests aren't.
+      if (data.reason === "book-track" || data.reason === "custom-track") {
+        trackConversion("subscription_created", { type: "plan_enrollment" })
+      }
       setStatus("success")
       form.reset()
     } catch {

@@ -2,7 +2,20 @@ declare global {
   interface Window {
     dataLayer?: unknown[]
     gtag?: (...args: unknown[]) => void
+    oaiq?: (...args: unknown[]) => void
   }
+}
+
+/**
+ * Sends a conversion to the OpenAI Ads pixel (installed in index.html).
+ * No-ops if the pixel snippet isn't on the page (e.g. during SSR/prerender).
+ */
+export function trackConversion(
+  type: string,
+  data: Record<string, string | number | boolean> = {},
+) {
+  if (typeof window === "undefined" || typeof window.oaiq !== "function") return
+  window.oaiq("measure", type, data)
 }
 
 // Falls back to the live Sthuthi Technologies GA4 property so analytics work
