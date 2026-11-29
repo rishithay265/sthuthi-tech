@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router-dom"
 import { CheckCircle } from "@phosphor-icons/react"
 import { Seo } from "@/lib/seo"
 import { Button } from "@/components/ui/button"
-import { trackConversion } from "@/lib/analytics"
+import { measure } from "@/lib/analytics"
 
 // Stripe Checkout returns here with ?session_id=cs_... after payment.
 // The order itself is fulfilled by api/stripe-webhook.ts, not by this page.
@@ -13,16 +13,45 @@ export function CheckoutSuccessPage() {
 
   useEffect(() => {
     if (!/^cs_(live|test)_[A-Za-z0-9]+$/.test(sessionId)) return
-    // Report once per purchase, even if the page is reloaded. The server sends
-    // the same conversion with the same event ID; OpenAI deduplicates them.
-    const key = `sthuthi-conversion-${sessionId}`
+    // Report order_created once per purchase, even if the page is reloaded.
+    // The server sends the same event with the same event ID (the session ID)
+    // and OpenAI keeps whichever arrives first, so this one carries the same
+    // value, fetched from /api/order-summary.
+    const key = `sthuthi-order-${sessionId}`
     try {
       if (sessionStorage.getItem(key)) return
-      sessionStorage.setItem(key, "1")
     } catch {
       /* storage unavailable: still report */
     }
-    trackConversion("subscription_created", { type: "plan_enrollment" }, sessionId)
+    let cancelled = false
+    fetch(`/api/order-summary?session_id=${encodeURIComponent(sessionId)}`)
+      .then((res) => (res.ok ? res.json() : undefined))
+      .then((order?: { ok: boolean; sku: string; name: string; quantity: number; unitAmount: number; amount: number; currency: string }) => {
+        if (cancelled || !order?.ok) return
+        try {
+          sessionStorage.setItem(key, "1")
+        } catch {
+          /* ignore */
+        }
+        measure(
+          "order_created",
+          {
+            type: "contents",
+            amount: order.amount,
+            currency: order.currency,
+            contents: [
+              { id: order.sku, name: order.name, content_type: "product", quantity: order.quantity, amount: order.unitAmount, currency: order.currency },
+            ],
+          },
+          sessionId,
+        )
+      })
+      .catch(() => {
+        /* the server-side event still reports the order */
+      })
+    return () => {
+      cancelled = true
+    }
   }, [sessionId])
 
   return (

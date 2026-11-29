@@ -6,19 +6,42 @@ declare global {
   }
 }
 
+export type PixelEvent = "checkout_started" | "order_created" | "lead_created"
+
 /**
- * Sends a conversion to the OpenAI Ads pixel (installed in index.html).
- * No-ops if the pixel snippet isn't on the page (e.g. during SSR/prerender).
+ * Sends an event to the OpenAI Ads pixel (installed in index.html).
+ * Amounts are integers in cents. Pass eventId when the server sends the same
+ * event too (order_created), so OpenAI counts it once.
+ * No-ops if the pixel isn't on the page (e.g. during SSR/prerender).
  */
-export function trackConversion(
-  type: string,
-  data: Record<string, string | number | boolean> = {},
-  /** Same ID as the server-side Conversions API event, so OpenAI counts the conversion once. */
-  eventId?: string,
-) {
+export function measure(event: PixelEvent, data: Record<string, unknown>, eventId?: string) {
   if (typeof window === "undefined" || typeof window.oaiq !== "function") return
-  if (eventId) window.oaiq("measure", type, data, { event_id: eventId })
-  else window.oaiq("measure", type, data)
+  if (eventId) window.oaiq("measure", event, data, { event_id: eventId })
+  else window.oaiq("measure", event, data)
+}
+
+/**
+ * The pixel's own first-party cookies: __oppref (ad-click ID) and __obref
+ * (browser reference). Forwarded to checkout so the server-side order_created
+ * event can be attributed to the ad click. Empty when the pixel hasn't set them.
+ */
+export function pixelRefs(): { oppref?: string; obref?: string } {
+  if (typeof document === "undefined") return {}
+  const read = (name: string) => {
+    try {
+      const match = document.cookie.split("; ").find((c) => c.startsWith(`${name}=`))
+      const value = match ? decodeURIComponent(match.slice(name.length + 1)) : ""
+      return value && value.length <= 512 ? value : undefined
+    } catch {
+      return undefined
+    }
+  }
+  const refs: { oppref?: string; obref?: string } = {}
+  const oppref = read("__oppref")
+  const obref = read("__obref")
+  if (oppref) refs.oppref = oppref
+  if (obref) refs.obref = obref
+  return refs
 }
 
 // Falls back to the live Sthuthi Technologies GA4 property so analytics work

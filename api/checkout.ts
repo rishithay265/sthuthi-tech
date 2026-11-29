@@ -1,5 +1,6 @@
 import Stripe from "stripe"
 import { MAX_SEATS, PRODUCTS, SITE_URL, productBySku } from "../src/lib/products.ts"
+import { ATTRIBUTION_KEYS } from "./conversions.ts"
 
 // POST /api/checkout  { sku, quantity }  →  { ok, url }
 //
@@ -41,7 +42,21 @@ function isMissingTermsUrl(err: unknown) {
   return err instanceof Stripe.errors.StripeError && /terms of service/i.test(err.message)
 }
 
-export async function createCheckout(input: { sku?: unknown; quantity?: unknown }): Promise<CheckoutResult> {
+export interface CheckoutInput {
+  sku?: unknown
+  quantity?: unknown
+  /** OpenAI pixel cookies (__oppref / __obref), forwarded for server-side attribution. */
+  oppref?: unknown
+  obref?: unknown
+  /** Set by the server from the request, never by the browser body. */
+  ip?: string
+  userAgent?: string
+}
+
+// Stripe metadata values are limited to 500 characters.
+const metaValue = (value: unknown) => (typeof value === "string" && value.trim() ? value.trim().slice(0, 500) : undefined)
+
+export async function createCheckout(input: CheckoutInput): Promise<CheckoutResult> {
   const product = typeof input.sku === "string" ? productBySku(input.sku) : undefined
   if (!product) return { status: 400, body: { ok: false, error: "Unknown product." } }
 
@@ -64,6 +79,14 @@ export async function createCheckout(input: { sku?: unknown; quantity?: unknown 
     }
 
     const metadata = { site: SITE_TAG, sku: product.sku }
+    // Attribution details for the server-side order_created event (api/conversions.ts).
+    const attribution: Record<string, string> = {}
+    for (const [key, value] of [
+      [ATTRIBUTION_KEYS.oppref, metaValue(input.oppref)],
+      [ATTRIBUTION_KEYS.obref, metaValue(input.obref)],
+      [ATTRIBUTION_KEYS.ip, metaValue(input.ip)],
+      [ATTRIBUTION_KEYS.ua, metaValue(input.userAgent)],
+    ] as const) if (value) attribution[key] = value
     const params: Stripe.Checkout.SessionCreateParams = {
       mode: "payment",
       line_items: [
@@ -90,7 +113,7 @@ export async function createCheckout(input: { sku?: unknown; quantity?: unknown 
           message: `I agree to the [Terms of Service](${TERMS_URL}), including the refund policy.`,
         },
       },
-      metadata,
+      metadata: { ...metadata, ...attribution },
       success_url: `${SITE_URL}/checkout/success?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${SITE_URL}${product.path}`,
     }

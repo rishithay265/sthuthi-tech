@@ -21,6 +21,7 @@
 !api/checkout.ts
 !api/stripe-webhook.ts
 !api/conversions.ts
+!api/order-summary.ts
 !infra/
 !infra/main-website/
 !infra/main-website/server.mjs

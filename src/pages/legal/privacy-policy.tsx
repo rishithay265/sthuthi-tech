@@ -62,8 +62,14 @@ export function PrivacyPolicyPage() {
                 details directly; we never see or store full card numbers. We
                 do not sell personal data, and we do not give advertisers
                 your name, email or anything you type into our forms. To
-                measure our ads, we tell OpenAI Ads when a purchase happens,
-                identified only by an order reference (see our Cookie Policy).
+                measure our ads on ChatGPT, we tell OpenAI Ads when a purchase
+                is completed: the order reference, product, seats and amount,
+                the ad-click and browser references set by OpenAI's pixel, an
+                irreversibly hashed (SHA-256) copy of the buyer's email
+                address, the billing country, region, city and postcode, and
+                the buyer's IP address and browser type. OpenAI never receives
+                the raw email address, name or card details. See our Cookie
+                Policy for the pixel itself.
               </p>
             ),
           },

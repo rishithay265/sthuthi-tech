@@ -26,6 +26,7 @@ async function fixture(t, options = {}) {
     contactHandler: async (req, res) => { submitted.push(req.body); res.status(200).json({ ok: true }); },
     checkoutHandler: async input => { checkouts.push(input); return { status: 200, body: { ok: true, url: 'https://checkout.stripe.com/c/pay/test' } }; },
     webhookHandler: async input => { webhooks.push(input); return { status: input.signature === 'good' ? 200 : 400, body: { ok: input.signature === 'good' } }; },
+    orderSummaryHandler: async id => ({ status: id === 'cs_test_ok' ? 200 : 404, body: { ok: id === 'cs_test_ok' } }),
     ...options,
   });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
@@ -104,7 +105,9 @@ const buy = (body = { sku: 'STH-CODEX-TEAMS', quantity: 3 }, headers = {}) => ({
 test('checkout accepts only a sku and quantity from the site origin and passes no price through', async t => {
   const { call, checkouts } = await fixture(t);
   const ok = await call('/api/checkout', buy()); assert.equal(ok.status, 200); assert.equal(JSON.parse(ok.body).url, 'https://checkout.stripe.com/c/pay/test');
-  assert.deepEqual(checkouts, [{ sku: 'STH-CODEX-TEAMS', quantity: 3 }]);
+  assert.equal(checkouts[0].sku, 'STH-CODEX-TEAMS'); assert.equal(checkouts[0].quantity, 3);
+  assert.equal(checkouts[0].ip, '127.0.0.1'); assert.equal(checkouts[0].oppref, undefined);
+  assert.ok(!('unitAmount' in checkouts[0]));
   assert.equal((await call('/api/checkout')).status, 405);
   assert.equal((await call('/api/checkout', buy(undefined, { origin: 'https://attacker.invalid' }))).status, 403);
   assert.equal((await call('/api/checkout', buy(undefined, { 'content-type': 'text/plain' }))).status, 415);
@@ -130,4 +133,19 @@ test('stripe webhook gets the exact raw bytes and signature, needs no origin, an
   assert.equal((await call('/api/stripe-webhook', { method: 'POST', body: payload })).status, 400);
   assert.equal((await call('/api/stripe-webhook')).status, 405);
   assert.equal((await call('/api/stripe-webhook', { method: 'POST', headers: { 'stripe-signature': 'good' }, body: 'x'.repeat(1048577) })).status, 413);
+});
+
+test('checkout forwards the pixel cookies and the request user agent, and bounds them', async t => {
+  const { call, checkouts } = await fixture(t);
+  const ok = await call('/api/checkout', buy({ sku: 'STH-CODEX-TEAMS', quantity: 1, oppref: 'opp_abc', obref: 'ob_123' }, { 'user-agent': 'TestAgent/1.0' }));
+  assert.equal(ok.status, 200);
+  assert.equal(checkouts[0].oppref, 'opp_abc'); assert.equal(checkouts[0].obref, 'ob_123'); assert.equal(checkouts[0].userAgent, 'TestAgent/1.0');
+  for (const body of [{ sku: 'STH-CODEX-TEAMS', oppref: 'x'.repeat(513) }, { sku: 'STH-CODEX-TEAMS', obref: 5 }, { sku: 'STH-CODEX-TEAMS', ip: '1.2.3.4' }]) assert.equal((await call('/api/checkout', buy(body))).status, 400, JSON.stringify(body).slice(0, 60));
+  assert.equal(checkouts.length, 1);
+});
+test('order summary is GET-only and passes just the session id', async t => {
+  const { call } = await fixture(t);
+  assert.equal((await call('/api/order-summary?session_id=cs_test_ok')).status, 200);
+  assert.equal((await call('/api/order-summary?session_id=cs_test_other')).status, 404);
+  assert.equal((await call('/api/order-summary?session_id=cs_test_ok', { method: 'POST' })).status, 405);
 });

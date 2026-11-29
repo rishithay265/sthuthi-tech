@@ -9,7 +9,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { NativeSelect, NativeSelectOption } from "@/components/ui/native-select"
-import { trackEvent } from "@/lib/analytics"
+import { measure, trackEvent } from "@/lib/analytics"
 import { INSTAGRAM_HANDLE, INSTAGRAM_URL } from "@/lib/social"
 
 const REASONS = [
@@ -53,6 +53,7 @@ export function ContactPage() {
       }
 
       trackEvent("contact_form_submit", { reason: String(data.reason ?? "") })
+      measure("lead_created", { type: "customer_action" })
       setStatus("success")
       form.reset()
     } catch {

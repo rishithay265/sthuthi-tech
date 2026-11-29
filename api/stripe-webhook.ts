@@ -1,13 +1,13 @@
 import type Stripe from "stripe"
 import { Resend } from "resend"
 import { SITE_TAG, stripeClient } from "./checkout.ts"
-import { sendEnrollmentConversion } from "./conversions.ts"
+import { buildOrderEvent, sendConversion } from "./conversions.ts"
 import { SITE_URL, formatUsd, productBySku } from "../src/lib/products.ts"
 
 // POST /api/stripe-webhook (raw body + Stripe-Signature header)
 //
 // Fulfils a paid Checkout Session: emails the team and the buyer, and reports
-// the enrollment conversion server-side (event ID = session ID, matching the
+// the order_created conversion server-side (event ID = session ID, matching the
 // browser pixel on /checkout/success). Sessions not tagged
 // metadata.site = "sthuthi-tech" belong to the other storefront on this Stripe
 // account and are acknowledged without doing anything.
@@ -127,9 +127,6 @@ async function fulfil(client: Stripe, session: Stripe.Checkout.Session) {
     if (buyerEmail.error) console.error("stripe webhook: buyer email failed", buyerEmail.error.message)
   }
 
-  await sendEnrollmentConversion({
-    eventId: session.id,
-    sourceUrl: `${SITE_URL}${product?.path ?? "/"}`,
-    timestampMs: session.created * 1000,
-  })
+  // Same event_id (session ID) as the browser's order_created on /checkout/success.
+  await sendConversion(buildOrderEvent(session, items.data))
 }

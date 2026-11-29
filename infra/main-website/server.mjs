@@ -13,12 +13,12 @@ const redirects = new Map([
 ]);
 const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.csv': 'text/csv; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.ico': 'image/x-icon', '.woff': 'font/woff', '.woff2': 'font/woff2', '.pdf': 'application/pdf', '.mp4': 'video/mp4' };
 
-export async function createMainSiteServer({ directory, contactHandler, checkoutHandler, webhookHandler, trustAlb = false, contactLimit = 5, checkoutLimit = 30, now = Date.now }) {
+export async function createMainSiteServer({ directory, contactHandler, checkoutHandler, webhookHandler, orderSummaryHandler, trustAlb = false, contactLimit = 5, checkoutLimit = 30, summaryLimit = 60, now = Date.now }) {
   const root = await realpath(directory);
   await stat(resolve(root, 'index.html'));
   await stat(resolve(root, '404.html'));
   // Per-client request budgets, one map per endpoint, each a 15-minute window.
-  const budgets = { contact: new Map(), checkout: new Map() };
+  const budgets = { contact: new Map(), checkout: new Map(), summary: new Map() };
   const overBudget = (name, client, limit) => {
     const claims = budgets[name]; const at = now();
     for (const [key, entry] of claims) if (entry.until <= at) claims.delete(key);
@@ -95,8 +95,19 @@ export async function createMainSiteServer({ directory, contactHandler, checkout
         if (!raw) return;
         let body;
         try { body = JSON.parse(raw.toString('utf8')); } catch { return json(res, 400, { ok: false }); }
-        if (!body || Array.isArray(body) || typeof body !== 'object' || Object.keys(body).some(key => !['sku', 'quantity'].includes(key)) || typeof body.sku !== 'string' || body.sku.length > 64 || (body.quantity !== undefined && typeof body.quantity !== 'number')) return json(res, 400, { ok: false });
-        const result = await checkoutHandler({ sku: body.sku, quantity: body.quantity });
+        // oppref/obref: the OpenAI pixel's own first-party cookies, forwarded for ad attribution.
+        const optionalRef = key => body[key] === undefined || (typeof body[key] === 'string' && body[key].length <= 512);
+        if (!body || Array.isArray(body) || typeof body !== 'object' || Object.keys(body).some(key => !['sku', 'quantity', 'oppref', 'obref'].includes(key)) || typeof body.sku !== 'string' || body.sku.length > 64 || (body.quantity !== undefined && typeof body.quantity !== 'number') || !optionalRef('oppref') || !optionalRef('obref')) return json(res, 400, { ok: false });
+        const userAgent = typeof req.headers['user-agent'] === 'string' ? req.headers['user-agent'].slice(0, 500) : undefined;
+        const result = await checkoutHandler({ sku: body.sku, quantity: body.quantity, oppref: body.oppref, obref: body.obref, ip: client, userAgent });
+        return json(res, result.status, result.body);
+      }
+      if (pathname === '/api/order-summary' && orderSummaryHandler) {
+        if (!['GET', 'HEAD'].includes(req.method)) { res.setHeader('allow', 'GET, HEAD'); return json(res, 405, { ok: false }); }
+        const client = clientOf(req);
+        if (!client) return json(res, 403, { ok: false });
+        if (overBudget('summary', client, summaryLimit)) return json(res, 429, { ok: false });
+        const result = await orderSummaryHandler(new URLSearchParams(query).get('session_id'));
         return json(res, result.status, result.body);
       }
       if (pathname === '/api/stripe-webhook' && webhookHandler) {
@@ -140,7 +151,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const { default: contactHandler } = await import('../../api/contact.ts');
   const { createCheckout: checkoutHandler } = await import('../../api/checkout.ts');
   const { handleStripeWebhook: webhookHandler } = await import('../../api/stripe-webhook.ts');
-  const server = await createMainSiteServer({ directory: process.env.STATIC_DIRECTORY ?? '/app/dist', contactHandler, checkoutHandler, webhookHandler, trustAlb: process.env.TRUST_ALB === 'true' });
+  const { getOrderSummary: orderSummaryHandler } = await import('../../api/order-summary.ts');
+  const server = await createMainSiteServer({ directory: process.env.STATIC_DIRECTORY ?? '/app/dist', contactHandler, checkoutHandler, webhookHandler, orderSummaryHandler, trustAlb: process.env.TRUST_ALB === 'true' });
   const port = Number(process.env.PORT ?? 8080);
   if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('Invalid server port');
   server.listen(port, '0.0.0.0');

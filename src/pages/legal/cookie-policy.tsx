@@ -58,13 +58,18 @@ export function CookiePolicyPage() {
             body: (
               <p>
                 Every page loads OpenAI's ad measurement pixel so we can see
-                whether ads we run on ChatGPT lead to bookings. It reports
-                page visits, and a conversion when you complete a purchase.
-                It may set its own cookies or browser storage to connect an
-                ad click with a later purchase. Our server also reports each
-                completed purchase to OpenAI with only an order reference,
-                never your name, email or payment details. You can block the
-                pixel with any standard tracker or ad blocker.
+                whether ads we run on ChatGPT lead to bookings. It reports when
+                you start a checkout, complete a purchase (product, seats and
+                amount) or send the contact form. It sets two first-party
+                cookies: <code>__oppref</code>, the ad-click reference from an
+                ad link (kept 30 days), and <code>__obref</code>, a random
+                browser reference (kept 365 days). When you buy, we pass those
+                two references to Stripe with your order, and our server
+                reports the completed purchase to OpenAI with them, a SHA-256
+                hash of your email address, your billing location, IP address
+                and browser type, never your raw email, name or payment
+                details. You can block the pixel with any standard tracker or
+                ad blocker.
               </p>
             ),
           },

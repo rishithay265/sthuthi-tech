@@ -2,7 +2,7 @@ import { useState } from "react"
 import { Link } from "react-router-dom"
 import { CheckCircle, Minus, Plus, ShieldCheck, WarningCircle } from "@phosphor-icons/react"
 import { Button } from "@/components/ui/button"
-import { trackEvent } from "@/lib/analytics"
+import { measure, pixelRefs, trackEvent } from "@/lib/analytics"
 import { MAX_SEATS, QUOTE_LINE, formatUsd, priceLine, productBySku } from "@/lib/products"
 
 interface BuyBoxProps {
@@ -34,11 +34,19 @@ export function BuyBox({ sku, quoteHref, location, className = "" }: BuyBoxProps
     setBusy(true)
     setError("")
     trackEvent("begin_checkout", { sku: product.sku, seats, value: (product.unitAmount * seats) / 100, currency: "USD", location })
+    measure("checkout_started", {
+      type: "contents",
+      amount: product.unitAmount * seats,
+      currency: "USD",
+      contents: [
+        { id: product.sku, name: product.title, content_type: "product", quantity: seats, amount: product.unitAmount, currency: "USD" },
+      ],
+    })
     try {
       const res = await fetch("/api/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ sku: product.sku, quantity: seats }),
+        body: JSON.stringify({ sku: product.sku, quantity: seats, ...pixelRefs() }),
       })
       const body = (await res.json().catch(() => ({}))) as { ok?: boolean; url?: string; error?: string }
       if (!res.ok || !body.ok || !body.url) {
